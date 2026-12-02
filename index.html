@@ -120,7 +120,7 @@ footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:v
   </h1>
   <p class="kicker">Market moves that matter, minus the scroll</p>
   <div class="strip" role="status"><b>Wednesday 2 December 2026</b><span>Updated 14:00 IST · 65 stories</span></div>
-  <p class="fresh"><b>Refreshed every weekday by 9:00 IST.</b> Hand-picked news, sorted by section, with a "For BLR" note on every story.</p>
+  <p class="fresh"><b>Refreshed every day by 9:00 IST.</b> Hand-picked news, sorted by section, with a "For BLR" note on every story.</p>
   <div class="layout">
     <aside id="side" aria-label="Sections">
       <button class="sidebtn" id="sidebtn" aria-expanded="false" aria-controls="panel">Sections <span id="cur"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
@@ -324,7 +324,7 @@ const card=(i,lead)=>`<article class="card${lead?" lead":""}">${lead?'<div class
 <div class="row"><b>For BLR</b><span>${esc(i.y)}</span></div>
 <a class="go" href="${esc(i.u)}" target="_blank" rel="noopener">Read the full story →</a></article>`;
 const head=(t,h)=>`<h2>${esc(t)}</h2><p class="hint">${esc(h)}</p>`;
-const none=`<p class="empty">Nothing new in this section today${st.india?" for India":""}. It refreshes every weekday morning.</p>`;
+const none=`<p class="empty">Nothing new in this section today${st.india?" for India":""}. It refreshes every morning.</p>`;
 const list=arr=>arr.length?arr.map(i=>card(i)).join(""):none;
 
 function chips(c,sub){const n=s=>ITEMS.filter(i=>vis(i)&&inSub(i,c.k,s)).length;
@@ -391,7 +391,7 @@ window.addEventListener("hashchange",()=>show(location.hash.slice(1),false));
  const M={january:0,february:1,march:2,april:3,may:4,june:5,july:6,august:7,september:8,october:9,november:10,december:11};
  const m=b.textContent.trim().match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);let ed="";
  if(m&&M[m[2].toLowerCase()]!==undefined){const d=new Date(Date.UTC(+m[3],M[m[2].toLowerCase()],+m[1])),s1=new Date(Date.UTC(2026,11,2));let n=0;
-  for(let t=new Date(s1);t<=d;t.setUTCDate(t.getUTCDate()+1)){const w=t.getUTCDay();if(w&&w<6)n++}if(n>0)ed=`Edition No. ${n} · `}
+  for(let t=new Date(s1);t<=d;t.setUTCDate(t.getUTCDate()+1)){n++}if(n>0)ed=`Edition No. ${n} · `}
  b.textContent="Bengaluru · "+b.textContent.trim();sp.innerHTML=`<span class="ed">${ed}</span>${esc(sp.textContent)}`;
  const items=ITEMS.slice(0,24).map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><span>•</span>`).join("");
  const tk=document.createElement("div");tk.className="ticker";tk.setAttribute("aria-label","Latest headlines");
