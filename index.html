@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Concourse @ BLR</title>
+<meta name="description" content="Market moves that matter, minus the scroll. A daily aviation, retail and F&amp;B brief for the BLR commercial team.">
+<meta property="og:title" content="The Concourse @ BLR">
+<meta property="og:description" content="Market moves that matter, minus the scroll.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%231b2225%22/%3E%3Crect y=%2226%22 width=%2213%22 height=%226%22 fill=%22%2304ADAA%22/%3E%3Crect x=%2213%22 y=%2226%22 width=%228%22 height=%226%22 fill=%22%23DB1E49%22/%3E%3Crect x=%2221%22 y=%2226%22 width=%227%22 height=%226%22 fill=%22%23FFD500%22/%3E%3Crect x=%2228%22 y=%2226%22 width=%224%22 height=%226%22 fill=%22%23C3372F%22/%3E%3Ctext x=%2216%22 y=%2220%22 font-size=%2214%22 font-family=%22sans-serif%22 font-weight=%22800%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a friendly morning brief anyone on the team can read in a few minutes, no jargon.
+   IDEA: an airport wayfinding sign: one teal strip, clear tabs you follow like gate signs.
+   PICTURE: the "In 60 seconds" list and the story cards are the page; nothing decorative.
+   COLOUR and TYPE: BLR logo palette: teal #04ADAA strip, deep teal tabs/links, magenta numbers, four-colour petal band; Plus Jakarta Sans.
+   LAYOUT: date strip, tab row, one reading column up to 860px; cards stack on phones. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1717);--ink:light-dark(#101418,#eef4f4);--mute:light-dark(#55606a,#a3b1b1);
+--line:light-dark(#e2e8e8,#223030);--card:light-dark(#f5f9f9,#152222);--sign:#04ADAA;--signink:#101418;
+--chip:light-dark(#eaf3f3,#1c2c2c);--on:light-dark(#00706E,#4fd6d3);--onInk:light-dark(#ffffff,#0f1717);
+--link:light-dark(#00706E,#4fd6d3);--in:light-dark(#00706E,#4fd6d3);--mag:#DB1E49;--yel:#FFD500;--red:#C3372F;--teal:#04ADAA}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link)}a:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:6px}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(18px,3vw,36px) max(4vw,16px) 40px}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.08;margin:0 0 6px;font-weight:800;text-wrap:balance}
+.kicker{font-size:18px;font-weight:700;margin:0 0 8px}
+.lede{color:var(--mute);margin:0 0 16px;max-width:60ch}
+.sign{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:0 0 14px;padding:16px 20px 22px;background:#1b2225;color:#fff;border-radius:10px;box-shadow:0 10px 24px -14px rgba(0,0,0,.55);font-size:clamp(28px,4.6vw,44px);line-height:1.05;font-weight:800;overflow:hidden}
+.sign::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(90deg,var(--teal) 0 40%,var(--mag) 40% 65%,var(--yel) 65% 88%,var(--red) 88%)}
+.picts{display:flex;gap:6px}.pict{width:44px;height:44px;border-radius:6px;background:#fff;color:#1b2225;display:grid;place-items:center}.pict svg{width:28px;height:28px}
+.name{flex:1 1 auto;white-space:nowrap}.code{display:inline-block;background:var(--yel);color:#101418;border-radius:6px;padding:2px 10px 4px;font-size:.62em;vertical-align:.18em;margin-left:4px}
+.arrow{width:48px;height:48px;color:#fff}.arrow svg{width:100%;height:100%}
+@media(max-width:600px){.arrow{position:absolute;top:14px;right:16px}.pict{width:34px;height:34px}.pict svg{width:22px;height:22px}.arrow{width:34px;height:34px}.sign{padding:14px 16px 20px}}
+.petals{height:6px;border-radius:3px;margin:0 0 18px;background:linear-gradient(90deg,var(--teal) 0 40%,var(--mag) 40% 65%,var(--yel) 65% 88%,var(--red) 88%)}
+.strip{background:var(--sign);color:var(--signink);border-radius:12px;padding:12px 18px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+.fresh{font-size:15px;color:var(--mute);margin:10px 0 0;max-width:70ch}.fresh b{color:var(--ink)}
+.strip b{font-size:20px;font-weight:800}.strip span{font-size:14px;font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;margin:14px 0 6px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;scroll-snap-align:start;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{background:var(--on);color:var(--onInk);border-color:var(--on)}
+h2{font-size:24px;line-height:1.2;margin:22px 0 4px;font-weight:800}
+.hint{color:var(--mute);font-size:15px;margin:0 0 14px}
+.sixty{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.sixty li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.sixty .n{width:30px;height:30px;border-radius:50%;background:var(--mag);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
+.sixty strong{display:block;line-height:1.35}.sixty p{margin:3px 0 0;color:var(--mute);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px}
+.card h3{font-size:19px;line-height:1.3;margin:0 0 6px;font-weight:800}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px;color:var(--mute);margin-bottom:10px}
+.tag{font-size:13px;font-weight:700;padding:2px 9px;border-radius:6px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.tag.in{color:var(--in)}
+.row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px;font-size:16px;margin:4px 0}
+.row b{font-size:14px;color:var(--mute);font-weight:700;padding-top:1px}
+.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;margin-top:4px}
+.wl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.wl:first-of-type{border-top:0}.wl b{white-space:nowrap}.wl em{display:block;font-style:normal;color:var(--mute);font-size:15px}
+ul.plain{padding-left:20px;margin:6px 0 0}ul.plain li{margin:4px 0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.links a{background:var(--chip);border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600;text-decoration:none}
+.more{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--on);background:var(--bg);color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;margin-top:4px}
+footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:600px){body{font-size:16px}.row{grid-template-columns:minmax(0,1fr);gap:0}.row b{padding-top:6px}.wl{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="sign" aria-label="The Concourse at BLR">
+    <span class="picts"><span class="pict"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></span><span class="pict"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6z" fill="currentColor"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></span><span class="pict"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 3v7a2 2 0 0 0 2 2v9M11 3v7a2 2 0 0 1-2 2M9 3v6"/><path d="M17 21V3c-2 1-3 4-3 8h3"/></svg></span></span>
+    <span class="name">The Concourse <span class="code">@&#8239;BLR</span></span>
+    <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+  </h1>
+  <p class="kicker">Market moves that matter, minus the scroll</p>
+  <p class="lede">A quick morning read on aviation, retail and F&amp;B. Start with "In 60 seconds", then open any tab for more.</p>
+  <div class="strip" role="status"><b>Wednesday 2 December 2026</b><span>Updated 10:55 IST · 15 stories</span></div>
+  <p class="fresh"><b>Refreshed every weekday by 9:00 IST.</b> Hand-picked from aviation, retail and F&amp;B sources, including The Moodie Davitt Report, with a "why it matters" note on every story, so you get the commercial angle without the scrolling.</p>
+  <nav aria-label="Sections"><div class="tabs" role="tablist" id="tabs"></div></nav>
+  <main id="view"><p class="hint">Loading today's brief…</p></main>
+  <footer>Curated daily from public news sources. Summaries are condensed and can miss nuance, so open the original article before quoting or forwarding. Times are IST; "~" means approximate.</footer>
+</div>
+<script>
+{
+const S=[
+{id:"ohare",t:"Chicago O'Hare opens bidding for 26 shops and restaurants",u:"https://www.trbusiness.com/regional-news/the-americas/chicago-ohare-seeks-proposals-for-26-fb-and-retail-concessions-in-new-concourses/286226",src:"TRBusiness",when:"1 Dec, 20:25",tags:["Retail & F&B"],india:false,
+w:"O'Hare is seeking operators for 26 F&B and retail units in its new Concourses D and L at Terminal 3. Bids are due 29 January 2027.",y:"A live example of how a big hub packages units and builds local-culture and small-business goals into a tender."},
+{id:"atl",t:"Atlanta airport's duty-free shops sat closed for a month",u:"https://www.ajc.com/news/2026/12/duty-free-stores-closed-atlanta-airport/",src:"Atlanta Journal-Constitution",when:"2 Dec, ~03:30",tags:["Retail & F&B"],india:false,
+w:"Duty Free Americas' lease ended on 30 October with no new operator ready, so the world's busiest airport had no duty free through the start of the holiday rush. Hudson has now reopened the shops as a temporary operator.",y:"Shows why contract handovers and interim-operator clauses need to be planned well before a term ends."},
+{id:"jfk",t:"JFK's new Terminal 6 opens with 100,000+ sq ft of shopping and dining",u:"https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/",src:"Moodie Davitt Report",when:"2 Dec, 02:12",tags:["Retail & F&B"],india:false,
+w:"Phase one of the US$4.2bn terminal opened with New York food names alongside retail brands, including Avolta's NYC Duty Free. The terminal is due for completion in 2028.",y:"The 'sense of place' approach, applied at scale in an international terminal."},
+{id:"traffic",t:"India's domestic air traffic fell 5.2% in October",u:"https://www.indianaviationnews.net/home/2026/12/domestic-air-traffic-declines-in-october-spicejet-records-worst-operational-performance.html",src:"Indian Aviation News",when:"1 Dec, 20:04",tags:["Airlines & traffic"],india:true,
+w:"Airlines carried 132.96 lakh domestic passengers in October, down from 140.28 lakh in September. IndiGo held 66.2% of the market, and SpiceJet cancelled 18% of its flights.",y:"With fewer passengers, spend per passenger matters more, and so do the minimum-guarantee terms in contracts."},
+{id:"mumbai",t:"IATA warns the Mumbai-to-Navi Mumbai airline shift could become diplomatic",u:"https://www.logisticsinsider.in/iata-warns-mumbai-navi-mumbai-shift-diplomatic/",src:"Logistics Insider",when:"1 Dec, 17:49",tags:["Rules & policy"],india:true,
+w:"In a 25 November letter, IATA asked India to restore historic slots for foreign airlines and review how slots are allocated. It cited slow cargo clearance at Navi Mumbai.",y:"How traffic gets split between an old and a new airport in one city sets a precedent for every Indian airport."},
+{id:"fog",t:"Fog season begins: Srinagar reopens after two days of disruption",u:"https://www.knskashmir.com/flight-operations-resume-at-srinagar-airport-after-two-days-of-disruption--first-flight-lands-safely-209631",src:"KNS",when:"2 Dec, 09:14",tags:["Operations"],india:true,
+w:"Flights resumed this morning after fog and runway-light damage grounded 22 flights on Monday. A Nagpur runway closure also diverted two Delhi flights on Tuesday.",y:"Plan for stranded-passenger F&B surges, longer outlet hours and delays that carry over from the north."},
+{id:"sia",t:"Singapore Airlines puts up to Rs 8,700 crore into Air India",u:"https://m.economictimes.com/industry/transportation/airlines-/-aviation/singapore-airlines-steps-up-air-india-backing-with-rs-8700-crore-infusion/articleshow/136333910.cms",src:"The Economic Times",when:"1 Dec, ~19:30",tags:["Airlines & traffic"],india:true,
+w:"This is SIA's share of a Rs 30,000 crore fundraise led by Tata, and it keeps SIA's stake at 25.1%. The money goes to reliability, new aircraft and growth.",y:"A better-funded Air India steadies a key airline for international traffic at Indian hubs."},
+{id:"bvn",t:"India's new aviation rulebook takes effect on 1 January",u:"https://www.pib.gov.in/FactsheetDetails.aspx?Id=151161&reg=6&lang=2",src:"PIB, Government of India",when:"1 Dec, ~23:30",tags:["Rules & policy"],india:true,
+w:"The Bharatiya Vayuyan Niyam, 2026 has 220 rules and replaces the Aircraft Rules of 1937. It covers licensing, leasing, safety and fare transparency.",y:"Follow-on circulars for airport operators are likely, so legal and compliance should read it."},
+{id:"mms",t:"India's first M&M'S store opens at Mumbai airport T2",u:"https://travel.economictimes.indiatimes.com/news/aviation/domestic/indias-first-mms-duty-free-experience-opens-at-mumbai-airport-terminal-2/136253859",src:"ET TravelWorld",when:"1 Dec, ~13:30",tags:["Retail & F&B"],india:true,
+w:"Ospree Duty Free and Mars Wrigley opened a 50 sq m branded store with pick-and-mix, personalised gifts and a Crocs collaboration. It is the seventh of its kind in the world.",y:"A peer airport betting on experiential confectionery, and a useful benchmark for international areas."},
+{id:"noida",t:"Noida airport traffic up 35% in October",u:"https://timesofindia.indiatimes.com/city/noida/noida-airport-footfall-bounces-back-in-festive-season-after-dip/articleshow/136347133.cms",src:"The Times of India",when:"2 Dec, ~09:55",tags:["Airlines & traffic"],india:true,
+w:"Domestic passengers rose to 75,482 from 55,890 in September, helped by festive travel. International flights are planned for February 2027.",y:"New airports are ramping up fast and will compete for airline capacity and brand partners."},
+{id:"lt",t:"Airlines ask Vietnam to delay its new Long Thanh airport",u:"https://e.vnexpress.net/news/news/traffic/vietnam-airlines-vietjet-seek-delay-to-long-thanh-airport-operations-5151352.html",src:"VnExpress International",when:"2 Dec, 09:21",tags:["Operations"],india:false,
+w:"Vietnam Airlines, Vietjet and Vietravel want the 24 December opening pushed back until roads, facilities and passenger services are ready.",y:"Opening dates drive shop and restaurant fit-out schedules, and the penalties attached to them."},
+{id:"mro",t:"India may speed up airport security clearances for foreign maintenance inspectors",u:"https://www.financialexpress.com/business/airlines-aviation/how-airport-entry-delays-threaten-india-dollar-4-billion-aircraft-maintenance-hub-ambition/4398512/",src:"Financial Express",when:"1 Dec, 14:27",tags:["Rules & policy"],india:true,
+w:"Slow airside entry permits are delaying audits and technician visits. About 85% of Indian aircraft maintenance still happens abroad.",y:"Airport-linked maintenance and land-lease plans depend on fixing this."},
+{id:"iraq",t:"Iraq Duty Free expands as sales pass pre-war levels",u:"https://www.gtrmag.com/blog/iraq-duty-free-expands-baghdad-stores-as-daily-sales-rise-15-above-prewar-levels",src:"Global Travel Retail Magazine",when:"2 Dec, ~00:30",tags:["Retail & F&B"],india:false,
+w:"Daily sales are 15% above pre-war levels, so the retailer is enlarging its Baghdad stores. It has also opened at Basrah.",y:"Shows how quickly duty free recovers once flights return."},
+{id:"hel",t:"Helsinki Airport launches an 'Emotional Baggage Drop'",u:"https://ftnnews.com/travel-news/aviation/helsinki-airport-has-a-new-baggage-drop-but-its-not-for-suitcases/",src:"Focus on Travel News",when:"2 Dec, 05:26",tags:["Passenger experience"],india:false,
+w:"Arriving visitors can write down their worries and have the note shredded. The feature launched on 30 November.",y:"A low-cost, shareable experience idea, and research says calmer passengers spend more."},
+{id:"ek",t:"Emirates now has Starlink Wi-Fi on 84 aircraft",u:"https://gulfnews.com/business/aviation/emirates-named-worlds-best-airline-for-inflight-entertainment-wins-award-for-starlink-innovation-1.500767657",src:"Gulf News",when:"1 Dec, ~18:30",tags:["Passenger experience"],india:false,
+w:"The rollout continues even though first-half profit fell 66%.",y:"Connected cabins give airlines a new channel for onboard shopping, which competes with airport retail."}
+];
+const TOP=["ohare","atl","traffic","mumbai","fog"];
+const SIXTY=[
+["Big airports are re-tendering their shops and restaurants.","O'Hare is bidding out 26 units (bids due 29 Jan) and JFK T6 just opened 100,000+ sq ft."],
+["Atlanta lost its duty free for a month during a contract handover.","A reminder to lock in handover and interim-operator terms early."],
+["India's domestic traffic dipped 5.2% in October.","Spend per passenger is now the main lever."],
+["International traffic between Indian airports is being reshuffled.","The Mumbai/Navi Mumbai slot dispute and SpiceJet's Dubai seats are both in play."],
+["Fog season has started in North India.","Expect disruption days. Plan F&B stock, staffing and opening hours."]
+];
+const WATCH=[["3 Dec","O'Hare pre-bid meeting","Concourses D and L"],["Dec–Feb","North India fog season","Watch for knock-on delays"],["24 Dec","Long Thanh, Vietnam: planned opening","Airlines want a delay"],["1 Jan 2027","India's new aviation rulebook takes effect","Bharatiya Vayuyan Niyam, 2026"],["29 Jan 2027","O'Hare tender deadline","26 shops and restaurants"],["Feb 2027","Noida airport international flights","Pending certification"],["Ongoing","Atlanta duty-free: permanent operator","Hudson is interim"],["Ongoing","SpiceJet's India–Dubai seats","About 20% of the bilateral, and rivals want them"],["3–4 Jun 2027","FAB 2027 Conference & Awards","Antalya Airport, Türkiye"]];
+const READS=[
+["Why spend per passenger hasn't come back","https://moodiedavittreport.com/guest-article-the-line-that-didnt-come-back/","Moodie Davitt Report","James Prescott uses 15 years of data to explain why traffic has recovered but spending hasn't: the end of daigou beauty buying, changing Chinese shoppers and Gen Z habits."],
+["What makes passengers feel good at airports","https://www.trbusiness.com/regional-news/international/aci-world-passenger-wellbeing-takes-centre-stage-in-2027/286059","TRBusiness","ACI's global survey finds 77% of passengers have positive feelings at airports. The 2027 priorities are clear communication, simple journeys and places to relax."],
+["SpiceJet's Dubai seats and who wants them","https://www.firstpost.com/business/spicejet-dubai-flight-rights-bilateral-seats-rivals-indian-aviation-14063824.html","Firstpost","SpiceJet holds about 13,000 weekly India–Dubai seats. Where they go next will shift Gulf traffic, and duty-free footfall, between airports."]
+];
+const MDR=[["JFK T6 shops and dining","https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/"],["O'Hare 26-unit tender","https://moodiedavittreport.com/chicago-ohare-airport-launches-tender-for-26-concessions-across-two-concourses/"],["Trader & Co, Sunshine Coast","https://moodiedavittreport.com/trader-co-debuts-at-sunshine-coast-airport-as-fb-and-retail-redevelopment-accelerates/"],["Butlers × ARI, Dublin","https://moodiedavittreport.com/butlers-chocolates-and-ari-put-irish-heritage-in-the-spotlight-with-fresh-concept-at-dublin-airport/"],["Juan Valdez 700th store, São Paulo","https://moodiedavittreport.com/juan-valdez-cafe-marks-700th-store-milestone-with-sao-paulo-guarulhos-airport-opening/"],["SSP openings in Asia Pacific","https://moodiedavittreport.com/a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening/"]];
+const MDRDAY=[
+["New York JFK Airport Terminal 6 opens with diverse, locally-inspired commercial blend","https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/","Airports","Phase one of the US$4.2bn terminal brings 100,000+ sq ft of shops and dining, including Avolta's NYC Duty Free."],
+["Chicago O'Hare Airport launches tender for 26 concessions across two concourses","https://moodiedavittreport.com/chicago-ohare-airport-launches-tender-for-26-concessions-across-two-concourses/","Tenders","F&B and retail units in Concourses D and L at T3. Bids are due 29 January 2027."],
+["Guest article: James Prescott on the line that didn't come back","https://moodiedavittreport.com/guest-article-the-line-that-didnt-come-back/","Analysis","Why spend per passenger lags traffic: daigou, Chinese shoppers and Gen Z, drawing on 15 years of data."],
+["Trader & Co debuts at Sunshine Coast Airport as F&B and retail redevelopment accelerates","https://moodiedavittreport.com/trader-co-debuts-at-sunshine-coast-airport-as-fb-and-retail-redevelopment-accelerates/","F&B","A new opening as the airport's terminal redevelopment picks up pace."],
+["Butlers Chocolates and ARI put Irish heritage in the spotlight with fresh concept at Dublin Airport","https://moodiedavittreport.com/butlers-chocolates-and-ari-put-irish-heritage-in-the-spotlight-with-fresh-concept-at-dublin-airport/","Retail","A local-heritage confectionery concept from a brand and its airport retailer."],
+["Juan Valdez Café marks 700th store milestone with São Paulo Guarulhos Airport opening","https://moodiedavittreport.com/juan-valdez-cafe-marks-700th-store-milestone-with-sao-paulo-guarulhos-airport-opening/","F&B","The coffee chain marks its 700th store with an airport opening."],
+["SSP accelerates Asia Pacific expansion with airport openings in New Zealand, Thailand and Indonesia","https://moodiedavittreport.com/a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening/","F&B","New SSP openings, including Roll'd Vietnamese street food at Auckland."],
+["Moët Hennessy targets 30 million travellers with Hennessy X.O campaign in Asia Pacific","https://moodiedavittreport.com/moet-hennessy-targets-30-million-travellers-with-hennessy-x-o-ooh-media-campaign-in-asia-pacific/","Brands & media","An airport out-of-home media campaign, which matters for advertising revenue too."],
+["Onboard Retail extends inflight services contract with Ryanair","https://moodiedavittreport.com/onboard-retail-extends-inflight-services-contract-with-ryanair/","Inflight","Onboard retail is the channel that competes with airport shopping."],
+["Paradies Lagardère appoints Alea LaRocque to senior business development role","https://moodiedavittreport.com/paradies-lagardere-appoints-alea-larocque-to-senior-business-development-role/","People","A senior business development appointment at a major North American concessionaire."],
+["People Moves: Thélios Americas TR Manager; Lagardère Travel Retail senior Netherlands role","https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/","People","The latest appointments across brands and retailers."],
+["WiTR+ and Lagardère Travel Retail draw more than 300 attendees to Paris leadership event","https://moodiedavittreport.com/witr-and-lagardere-travel-retail-draw-more-than-300-attendees-to-paris-leadership-event/","Industry","Women in Travel Retail leadership event in Paris."]
+];
+const TABS=[["today","Today"],["all","All news"],["india","India"],["retail","Retail & F&B"],["coming","Coming up"],["reads","Good reads"],["mdr","Moodie Davitt"],["awards","Awards"]];
+
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const card=n=>`<article class="card"><h3><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a></h3>
+<div class="meta"><span>${esc(n.src)} · ${esc(n.when)} IST</span>${n.india?'<span class="tag in">India</span>':""}${n.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
+<div class="row"><b>What happened</b><span>${esc(n.w)}</span></div>
+<div class="row"><b>Why it matters</b><span>${esc(n.y)}</span></div>
+<a class="go" href="${esc(n.u)}" target="_blank" rel="noopener">Read the full story →</a></article>`;
+const head=(t,h)=>`<h2>${esc(t)}</h2><p class="hint">${esc(h)}</p>`;
+const V={
+ today:()=>head("In 60 seconds","The five things worth knowing today.")+
+   `<ol class="sixty">${SIXTY.map(([a,b],i)=>`<li><span class="n">${i+1}</span><div><strong>${esc(a)}</strong><p>${esc(b)}</p></div></li>`).join("")}</ol>`+
+   head("Top stories","The details behind those five points.")+TOP.map(id=>card(S.find(n=>n.id===id))).join("")+
+   `<button class="more" data-go="all">See all ${S.length} stories</button> <button class="more" data-go="mdr">Today on Moodie Davitt (${MDRDAY.length})</button>`,
+ mdr:()=>head("From The Moodie Davitt Report",`${MDRDAY.length} headlines from the last 24 hours, the industry's go-to travel retail and airport commercial source.`)+
+   MDRDAY.map(([t,u,k,p])=>`<article class="card"><h3><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></h3><div class="meta"><span>Moodie Davitt Report · 1–2 Dec</span><span class="tag">${esc(k)}</span></div><p style="margin:0">${esc(p)}</p><a class="go" href="${esc(u)}" target="_blank" rel="noopener">Read on Moodie Davitt →</a></article>`).join("")+
+   `<a class="go" href="https://moodiedavittreport.com/" target="_blank" rel="noopener">Open moodiedavittreport.com →</a>`,
+ all:()=>head("All news",`${S.length} stories from the last 24 hours, newest topics first.`)+S.map(card).join(""),
+ india:()=>{const l=S.filter(n=>n.india);return head("India",`${l.length} stories about Indian airports, airlines and rules.`)+l.map(card).join("")},
+ retail:()=>{const l=S.filter(n=>n.tags.includes("Retail & F&B")||n.tags.includes("Passenger experience"));return head("Retail, F&B and passenger experience",`${l.length} stories on shops, restaurants, duty free and the passenger journey.`)+l.map(card).join("")},
+ coming:()=>head("Coming up","Dates, deadlines and situations to keep an eye on.")+`<div class="card">${WATCH.map(([d,h,e])=>`<div class="wl"><b>${esc(d)}</b><div>${esc(h)}<em>${esc(e)}</em></div></div>`).join("")}</div>`,
+ reads:()=>head("Good reads","Longer pieces worth 10 minutes when you have time.")+READS.map(([t,u,s,p])=>`<article class="card"><h3><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></h3><div class="meta"><span>${esc(s)} · 1 Dec</span></div><p style="margin:0">${esc(p)}</p><a class="go" href="${esc(u)}" target="_blank" rel="noopener">Read it →</a></article>`).join(""),
+ awards:()=>head("Awards: FAB and Moodie Davitt","The Airport Food & Beverage + Hospitality (FAB) Awards, run by The Moodie Davitt Report.")+
+   `<article class="card"><h3>Next up: FAB 2027, Antalya, Türkiye, 3–4 June 2027</h3><p style="margin:0">Hosted by Fraport TAV Antalya Airport. Bengaluru hosted the 2026 edition. Award entry dates haven't been announced yet.</p><a class="go" href="https://moodiedavittreport.com/antalya-airport-to-host-fab-2027-dates-set-for-3-4-june/" target="_blank" rel="noopener">Announcement →</a></article>
+   <article class="card"><h3>FAB 2026 results</h3><ul class="plain">
+   <li>Top award: Singapore Changi Airport.</li>
+   <li>Bengaluru (BLR) winners: Kenneth R Guldbjerg, Outstanding Contribution to Airport F&amp;B; Chef Vengopal Bharathan (Avolta), Airport Chef of the Year (joint); The Rameshwaram Café, Diversity &amp; Inclusion Initiative, Asia Pacific (joint).</li>
+   <li>Other Indian winners: hello Mercato! by Travel Food Services, Delhi (food hall, opening and innovation); Air India's Maharaja Lounge, Delhi T3 (lounge opening of the year); Semolina Kitchens, Mumbai and Navi Mumbai (casual dining).</li></ul>
+   <a class="go" href="https://moodiedavittreport.com/fab-2026-awards-winners-revealed-in-bengaluru-antalya-to-host-2027-event-2/" target="_blank" rel="noopener">Full winners list →</a></article>
+   <article class="card"><h3>Latest from The Moodie Davitt Report</h3><div class="links">${MDR.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div></article>`
+};
+const tabs=document.getElementById("tabs"),view=document.getElementById("view");
+tabs.innerHTML=TABS.map(([k,l])=>`<button class="tab" role="tab" id="t-${k}" data-go="${k}" aria-controls="view">${esc(l)}</button>`).join("");
+function show(k,push){
+  if(!V[k])k="today";
+  view.innerHTML=V[k]();
+  for(const b of tabs.querySelectorAll(".tab"))b.setAttribute("aria-selected",b.dataset.go===k);
+  const cur=document.getElementById("t-"+k);if(cur)cur.scrollIntoView({block:"nearest",inline:"nearest"});
+  if(push&&location.hash!=="#"+k){try{history.replaceState(null,"","#"+k)}catch(e){location.hash=k}}
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;show(b.dataset.go,true);window.scrollTo({top:0})});
+tabs.addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;const ks=TABS.map(t=>t[0]);const i=ks.indexOf(document.activeElement.dataset.go);if(i<0)return;const k=ks[(i+(e.key==="ArrowRight"?1:ks.length-1))%ks.length];show(k,true);document.getElementById("t-"+k).focus()});
+window.addEventListener("hashchange",()=>show(location.hash.slice(1),false));
+show(location.hash.slice(1),false);
+}
+</script>
+</body>
+</html>
