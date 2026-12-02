@@ -4,85 +4,106 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Concourse @ BLR</title>
-<meta name="description" content="Market moves that matter, minus the scroll. A daily aviation, retail and F&amp;B brief for the BLR commercial team.">
+<meta name="description" content="Market moves that matter, minus the scroll. A daily aviation, retail, F&amp;B, advertising and parking brief for the BLR commercial team.">
 <meta property="og:title" content="The Concourse @ BLR">
 <meta property="og:description" content="Market moves that matter, minus the scroll.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%231b2225%22/%3E%3Crect y=%2226%22 width=%2213%22 height=%226%22 fill=%22%2304ADAA%22/%3E%3Crect x=%2213%22 y=%2226%22 width=%228%22 height=%226%22 fill=%22%23DB1E49%22/%3E%3Crect x=%2221%22 y=%2226%22 width=%227%22 height=%226%22 fill=%22%23FFD500%22/%3E%3Crect x=%2228%22 y=%2226%22 width=%224%22 height=%226%22 fill=%22%23C3372F%22/%3E%3Ctext x=%2216%22 y=%2220%22 font-size=%2214%22 font-family=%22sans-serif%22 font-weight=%22800%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a friendly morning brief anyone on the team can read in a few minutes, no jargon.
-   IDEA: an airport wayfinding sign: one teal strip, clear tabs you follow like gate signs.
-   PICTURE: the "In 60 seconds" list and the story cards are the page; nothing decorative.
-   COLOUR and TYPE: BLR logo palette: teal #04ADAA strip, deep teal tabs/links, magenta numbers, four-colour petal band; Plus Jakarta Sans.
-   LAYOUT: date strip, tab row, one reading column up to 860px; cards stack on phones. */
+/* VOICE: a friendly morning brief anyone on the commercial team can read in minutes, no jargon.
+   IDEA: an airport newspaper: a terminal-sign nameplate over a broadsheet dateline, with a departures-style section index on the left.
+   PICTURE: the "In 60 seconds" list and story cards are the page; the sidebar is the section index.
+   COLOUR and TYPE: BLR logo palette: teal #04ADAA, magenta #DB1E49, yellow #FFD500, red #C3372F on white; Newsreader headlines, Plus Jakarta Sans text.
+   LAYOUT: masthead full width; below it a 250px sticky section sidebar and a reading column; on phones the sidebar folds into a sticky "Sections" bar. */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f1717);--ink:light-dark(#101418,#eef4f4);--mute:light-dark(#55606a,#a3b1b1);
---line:light-dark(#e2e8e8,#223030);--card:light-dark(#f5f9f9,#152222);--sign:#04ADAA;--signink:#101418;
+--line:light-dark(#e2e8e8,#223030);--card:light-dark(#f5f9f9,#152222);
 --chip:light-dark(#eaf3f3,#1c2c2c);--on:light-dark(#00706E,#4fd6d3);--onInk:light-dark(#ffffff,#0f1717);
 --link:light-dark(#00706E,#4fd6d3);--in:light-dark(#00706E,#4fd6d3);--mag:#DB1E49;--yel:#FFD500;--red:#C3372F;--teal:#04ADAA}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
-a{color:var(--link)}a:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:6px}
-.wrap{max-width:860px;margin:0 auto;padding:clamp(18px,3vw,36px) max(4vw,16px) 40px}
-h1{font-size:clamp(30px,4.4vw,44px);line-height:1.08;margin:0 0 6px;font-weight:800;text-wrap:balance}
-.kicker{font-size:18px;font-weight:700;margin:0 0 8px}
-.lede{color:var(--mute);margin:0 0 16px;max-width:60ch}
-.sign{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:0 0 14px;padding:16px 20px 22px;background:#1b2225;color:#fff;border-radius:10px;box-shadow:0 10px 24px -14px rgba(0,0,0,.55);font-size:clamp(28px,4.6vw,44px);line-height:1.05;font-weight:800;overflow:hidden}
+a{color:var(--link)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(16px,3vw,32px) max(4vw,16px) 40px}
+.sign{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:0 0 12px;padding:16px 20px 22px;background:#1b2225;color:#fff;border-radius:10px;box-shadow:0 10px 24px -14px rgba(0,0,0,.55);font-size:clamp(28px,4.6vw,44px);line-height:1.05;font-weight:800;overflow:hidden}
 .sign::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(90deg,var(--teal) 0 40%,var(--mag) 40% 65%,var(--yel) 65% 88%,var(--red) 88%)}
 .picts{display:flex;gap:6px}.pict{width:44px;height:44px;border-radius:6px;background:#fff;color:#1b2225;display:grid;place-items:center}.pict svg{width:28px;height:28px}
 .name{flex:1 1 auto;white-space:nowrap}.code{display:inline-block;background:var(--yel);color:#101418;border-radius:6px;padding:2px 10px 4px;font-size:.62em;vertical-align:.18em;margin-left:4px}
 .arrow{width:48px;height:48px;color:#fff}.arrow svg{width:100%;height:100%}
-@media(max-width:600px){.arrow{position:absolute;top:14px;right:16px}.pict{width:34px;height:34px}.pict svg{width:22px;height:22px}.arrow{width:34px;height:34px}.sign{padding:14px 16px 20px}}
-.petals{height:6px;border-radius:3px;margin:0 0 18px;background:linear-gradient(90deg,var(--teal) 0 40%,var(--mag) 40% 65%,var(--yel) 65% 88%,var(--red) 88%)}
-.strip{background:none;color:var(--ink);border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);box-shadow:0 -6px 0 -5px var(--ink) inset;padding:9px 2px 11px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 18px;align-items:baseline}
-.fresh{font-size:15px;color:var(--mute);margin:10px 0 0;max-width:70ch}.fresh b{color:var(--ink)}
-.strip b{font:700 19px/1.3 Newsreader,Georgia,serif}.strip span{font-size:14px;font-weight:600;color:var(--mute)}
-.ed{color:var(--ink)}
+.kicker{font-size:18px;font-weight:700;margin:0 0 10px}
+.strip{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:9px 2px 11px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 18px;align-items:baseline}
+.strip b{font:700 19px/1.3 Newsreader,Georgia,serif}.strip span{font-size:14px;font-weight:600;color:var(--mute)}.ed{color:var(--ink)}
+.fresh{font-size:15px;color:var(--mute);margin:8px 0 0}.fresh b{color:var(--ink)}
 .ticker{display:flex;align-items:stretch;background:#1b2225;color:#fff;border-radius:8px;overflow:hidden;margin:12px 0 0;font-size:14px;font-weight:600}
 .tlabel{flex:none;background:var(--yel);color:#101418;font-weight:800;padding:8px 12px;display:flex;align-items:center;gap:6px}
 .tlabel i{width:8px;height:8px;border-radius:50%;background:var(--mag);display:inline-block}
 .tview{overflow:hidden;flex:1;display:flex;align-items:center}
 .track{flex:none;display:flex;gap:34px;white-space:nowrap;padding:8px 0 8px 16px;width:max-content}.track>*{flex:none}
 .track a{color:#fff;text-decoration:none}.track a:hover{text-decoration:underline}.track span{color:var(--teal)}
-@media(prefers-reduced-motion:no-preference){.track{animation:tick 90s linear infinite}.ticker:hover .track{animation-play-state:paused}@keyframes tick{to{transform:translateX(-50%)}}}
+@media(prefers-reduced-motion:no-preference){.track{animation:tick 120s linear infinite}.ticker:hover .track{animation-play-state:paused}@keyframes tick{to{transform:translateX(-50%)}}}
 @media(prefers-reduced-motion:reduce){.tview{overflow-x:auto}}
-nav{position:relative;z-index:5;background:var(--bg);padding:12px 0;margin:14px 0 6px;border-bottom:1px solid var(--line)}
-.tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;white-space:nowrap}
-.tab[aria-selected=true]{background:var(--on);color:var(--onInk);border-color:var(--on)}
-h2{font:700 27px/1.15 Newsreader,Georgia,serif;margin:22px 0 4px}
+/* layout */
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;margin-top:20px;align-items:start}
+aside{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding-right:4px}
+.sidebtn{display:none}
+.panel{display:block}
+.toggle{display:flex;gap:8px;align-items:center;font-size:15px;font-weight:600;cursor:pointer;min-height:40px;margin-bottom:6px}
+.toggle input{width:18px;height:18px;accent-color:#00706E}
+.nvh{font-size:13px;font-weight:800;color:var(--mute);margin:16px 0 4px;padding-left:10px}
+.nv{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;min-height:40px;padding:6px 10px;border:0;border-radius:8px;background:none;color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.nv:hover{background:var(--chip)}
+.nv small{font-weight:600;color:var(--mute);font-size:13px}
+.nv.on{background:var(--on);color:var(--onInk)}.nv.on small{color:var(--onInk)}
+.subs{margin:2px 0 6px 12px;border-left:2px solid var(--line);padding-left:6px}
+.nv.sub{font-weight:600;font-size:14px;min-height:36px}
+.nv.zero{color:var(--mute)}
+/* content */
+main{max-width:780px}
+h2{font:700 30px/1.15 Newsreader,Georgia,serif;margin:0 0 4px}
 .hint{color:var(--mute);font-size:15px;margin:0 0 14px}
-.sixty{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.grp{font:700 20px/1.2 Newsreader,Georgia,serif;margin:22px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+.sixty{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:12px}
 .sixty li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .sixty .n{width:30px;height:30px;border-radius:50%;background:var(--mag);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
 .sixty strong{display:block;line-height:1.35}.sixty p{margin:3px 0 0;color:var(--mute);font-size:15px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px}
 .card h3{font:700 21px/1.25 Newsreader,Georgia,serif;margin:0 0 6px}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
 .card.lead{background:var(--bg);border:0;border-top:3px solid var(--ink);border-radius:0;padding:14px 0 6px}
 .card.lead h3{font-size:clamp(26px,3.6vw,34px);line-height:1.12}
 .kick{font-size:13px;font-weight:800;color:var(--mag);margin-bottom:4px}
-.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
-.meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px;color:var(--mute);margin-bottom:10px}
-.tag{font-size:13px;font-weight:700;padding:2px 9px;border-radius:6px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:14px;color:var(--mute);margin-bottom:10px}
+.tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
 .tag.in{color:var(--in)}
-.row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px;font-size:16px;margin:4px 0}
+.ap{flex:none;background:#1b2225;color:#fff;font-weight:800;font-size:12px;letter-spacing:.04em;border-radius:5px;padding:2px 7px;border-bottom:2px solid var(--yel)}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;font-size:16px;margin:4px 0}
 .row b{font-size:14px;color:var(--mute);font-weight:700;padding-top:1px}
-.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;margin-top:4px}
-.grp{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
-.phead{display:flex;align-items:center;gap:10px;margin-bottom:6px}.phead b{font-size:17px}
-.code2{flex:none;background:#1b2225;color:#fff;font-weight:800;font-size:14px;letter-spacing:.04em;border-radius:6px;padding:3px 8px;border-bottom:3px solid var(--yel)}
-.pitem{padding:12px 0 4px;border-top:1px solid var(--line)}.pitem:first-of-type{border-top:0}
-.pitem h4{font:700 19px/1.25 Newsreader,Georgia,serif;margin:0 0 4px}.pitem h4 a{color:var(--ink);text-decoration:none}.pitem h4 a:hover{text-decoration:underline}
+.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;margin-top:2px}
 .wl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .wl:first-of-type{border-top:0}.wl b{white-space:nowrap}.wl em{display:block;font-style:normal;color:var(--mute);font-size:15px}
 ul.plain{padding-left:20px;margin:6px 0 0}ul.plain li{margin:4px 0}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.links a{background:var(--chip);border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600;text-decoration:none}
-.more{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--on);background:var(--bg);color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;margin-top:4px}
+.more{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--on);background:var(--bg);color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;margin:4px 8px 0 0}
+.chips{display:none}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font:700 14px "Plus Jakarta Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--on);color:var(--onInk);border-color:var(--on)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:18px;color:var(--mute)}
 footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
-@media(max-width:600px){body{font-size:16px}.row{grid-template-columns:minmax(0,1fr);gap:0}.row b{padding-top:6px}.wl{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:899px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+ aside{position:sticky;top:0;z-index:20;max-height:none;overflow:visible;background:var(--bg);padding:8px 0;margin:0 -2px}
+ .sidebtn{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+ .sidebtn span{color:var(--mute);font-weight:600}
+ .sidebtn svg{width:20px;height:20px;transition:transform .2s}
+ aside.open .sidebtn svg{transform:rotate(180deg)}
+ .panel{display:none;margin-top:8px;padding:8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);max-height:70vh;overflow:auto;box-shadow:0 14px 30px -18px rgba(0,0,0,.5)}
+ aside.open .panel{display:block}
+ main{max-width:none}
+ .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;margin-bottom:4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+}
+@media(max-width:600px){body{font-size:16px}.arrow{position:absolute;top:14px;right:16px;width:34px;height:34px}.pict{width:34px;height:34px}.pict svg{width:22px;height:22px}.sign{padding:14px 16px 20px}
+ .row{grid-template-columns:minmax(0,1fr);gap:0}.row b{padding-top:6px}.wl{grid-template-columns:minmax(0,1fr);gap:2px}h2{font-size:26px}}
 </style>
 </head>
 <body>
@@ -93,46 +114,138 @@ footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:v
     <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
   </h1>
   <p class="kicker">Market moves that matter, minus the scroll</p>
-  <p class="lede">A quick morning read on aviation, retail and F&amp;B. Start with "In 60 seconds", then open any tab for more.</p>
-  <div class="strip" role="status"><b>Wednesday 2 December 2026</b><span>Updated 10:55 IST · 15 stories</span></div>
-  <p class="fresh"><b>Refreshed every weekday by 9:00 IST.</b> Hand-picked from aviation, retail and F&amp;B sources, including The Moodie Davitt Report, with a "why it matters" note on every story, so you get the commercial angle without the scrolling.</p>
-  <nav aria-label="Sections"><div class="tabs" role="tablist" id="tabs"></div></nav>
-  <main id="view"><p class="hint">Loading today's brief…</p></main>
+  <div class="strip" role="status"><b>Wednesday 2 December 2026</b><span>Updated 13:45 IST · 53 stories</span></div>
+  <p class="fresh"><b>Refreshed every weekday by 9:00 IST.</b> Hand-picked news, sorted by section, with a "For BLR" note on every story.</p>
+  <div class="layout">
+    <aside id="side" aria-label="Sections">
+      <button class="sidebtn" id="sidebtn" aria-expanded="false" aria-controls="panel">Sections <span id="cur"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="panel" id="panel"></div>
+    </aside>
+    <main id="view"><p class="hint">Loading today's brief…</p></main>
+  </div>
   <footer>Curated daily from public news sources. Summaries are condensed and can miss nuance, so open the original article before quoting or forwarding. Times are IST; "~" means approximate.</footer>
 </div>
 <script>
 {
-const S=[
-{id:"ohare",t:"Chicago O'Hare opens bidding for 26 shops and restaurants",u:"https://www.trbusiness.com/regional-news/the-americas/chicago-ohare-seeks-proposals-for-26-fb-and-retail-concessions-in-new-concourses/286226",src:"TRBusiness",when:"1 Dec, 20:25",tags:["Retail & F&B"],india:false,
-w:"O'Hare is seeking operators for 26 F&B and retail units in its new Concourses D and L at Terminal 3. Bids are due 29 January 2027.",y:"A live example of how a big hub packages units and builds local-culture and small-business goals into a tender."},
-{id:"atl",t:"Atlanta airport's duty-free shops sat closed for a month",u:"https://www.ajc.com/news/2026/12/duty-free-stores-closed-atlanta-airport/",src:"Atlanta Journal-Constitution",when:"2 Dec, ~03:30",tags:["Retail & F&B"],india:false,
-w:"Duty Free Americas' lease ended on 30 October with no new operator ready, so the world's busiest airport had no duty free through the start of the holiday rush. Hudson has now reopened the shops as a temporary operator.",y:"Shows why contract handovers and interim-operator clauses need to be planned well before a term ends."},
-{id:"jfk",t:"JFK's new Terminal 6 opens with 100,000+ sq ft of shopping and dining",u:"https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/",src:"Moodie Davitt Report",when:"2 Dec, 02:12",tags:["Retail & F&B"],india:false,
-w:"Phase one of the US$4.2bn terminal opened with New York food names alongside retail brands, including Avolta's NYC Duty Free. The terminal is due for completion in 2028.",y:"The 'sense of place' approach, applied at scale in an international terminal."},
-{id:"traffic",t:"India's domestic air traffic fell 5.2% in October",u:"https://www.indianaviationnews.net/home/2026/12/domestic-air-traffic-declines-in-october-spicejet-records-worst-operational-performance.html",src:"Indian Aviation News",when:"1 Dec, 20:04",tags:["Airlines & traffic"],india:true,
-w:"Airlines carried 132.96 lakh domestic passengers in October, down from 140.28 lakh in September. IndiGo held 66.2% of the market, and SpiceJet cancelled 18% of its flights.",y:"With fewer passengers, spend per passenger matters more, and so do the minimum-guarantee terms in contracts."},
-{id:"mumbai",t:"IATA warns the Mumbai-to-Navi Mumbai airline shift could become diplomatic",u:"https://www.logisticsinsider.in/iata-warns-mumbai-navi-mumbai-shift-diplomatic/",src:"Logistics Insider",when:"1 Dec, 17:49",tags:["Rules & policy"],india:true,
-w:"In a 25 November letter, IATA asked India to restore historic slots for foreign airlines and review how slots are allocated. It cited slow cargo clearance at Navi Mumbai.",y:"How traffic gets split between an old and a new airport in one city sets a precedent for every Indian airport."},
-{id:"fog",t:"Fog season begins: Srinagar reopens after two days of disruption",u:"https://www.knskashmir.com/flight-operations-resume-at-srinagar-airport-after-two-days-of-disruption--first-flight-lands-safely-209631",src:"KNS",when:"2 Dec, 09:14",tags:["Operations"],india:true,
-w:"Flights resumed this morning after fog and runway-light damage grounded 22 flights on Monday. A Nagpur runway closure also diverted two Delhi flights on Tuesday.",y:"Plan for stranded-passenger F&B surges, longer outlet hours and delays that carry over from the north."},
-{id:"sia",t:"Singapore Airlines puts up to Rs 8,700 crore into Air India",u:"https://m.economictimes.com/industry/transportation/airlines-/-aviation/singapore-airlines-steps-up-air-india-backing-with-rs-8700-crore-infusion/articleshow/136333910.cms",src:"The Economic Times",when:"1 Dec, ~19:30",tags:["Airlines & traffic"],india:true,
-w:"This is SIA's share of a Rs 30,000 crore fundraise led by Tata, and it keeps SIA's stake at 25.1%. The money goes to reliability, new aircraft and growth.",y:"A better-funded Air India steadies a key airline for international traffic at Indian hubs."},
-{id:"bvn",t:"India's new aviation rulebook takes effect on 1 January",u:"https://www.pib.gov.in/FactsheetDetails.aspx?Id=151161&reg=6&lang=2",src:"PIB, Government of India",when:"1 Dec, ~23:30",tags:["Rules & policy"],india:true,
-w:"The Bharatiya Vayuyan Niyam, 2026 has 220 rules and replaces the Aircraft Rules of 1937. It covers licensing, leasing, safety and fare transparency.",y:"Follow-on circulars for airport operators are likely, so legal and compliance should read it."},
-{id:"mms",t:"India's first M&M'S store opens at Mumbai airport T2",u:"https://travel.economictimes.indiatimes.com/news/aviation/domestic/indias-first-mms-duty-free-experience-opens-at-mumbai-airport-terminal-2/136253859",src:"ET TravelWorld",when:"1 Dec, ~13:30",tags:["Retail & F&B"],india:true,
-w:"Ospree Duty Free and Mars Wrigley opened a 50 sq m branded store with pick-and-mix, personalised gifts and a Crocs collaboration. It is the seventh of its kind in the world.",y:"A peer airport betting on experiential confectionery, and a useful benchmark for international areas."},
-{id:"noida",t:"Noida airport traffic up 35% in October",u:"https://timesofindia.indiatimes.com/city/noida/noida-airport-footfall-bounces-back-in-festive-season-after-dip/articleshow/136347133.cms",src:"The Times of India",when:"2 Dec, ~09:55",tags:["Airlines & traffic"],india:true,
-w:"Domestic passengers rose to 75,482 from 55,890 in September, helped by festive travel. International flights are planned for February 2027.",y:"New airports are ramping up fast and will compete for airline capacity and brand partners."},
-{id:"lt",t:"Airlines ask Vietnam to delay its new Long Thanh airport",u:"https://e.vnexpress.net/news/news/traffic/vietnam-airlines-vietjet-seek-delay-to-long-thanh-airport-operations-5151352.html",src:"VnExpress International",when:"2 Dec, 09:21",tags:["Operations"],india:false,
-w:"Vietnam Airlines, Vietjet and Vietravel want the 24 December opening pushed back until roads, facilities and passenger services are ready.",y:"Opening dates drive shop and restaurant fit-out schedules, and the penalties attached to them."},
-{id:"mro",t:"India may speed up airport security clearances for foreign maintenance inspectors",u:"https://www.financialexpress.com/business/airlines-aviation/how-airport-entry-delays-threaten-india-dollar-4-billion-aircraft-maintenance-hub-ambition/4398512/",src:"Financial Express",when:"1 Dec, 14:27",tags:["Rules & policy"],india:true,
-w:"Slow airside entry permits are delaying audits and technician visits. About 85% of Indian aircraft maintenance still happens abroad.",y:"Airport-linked maintenance and land-lease plans depend on fixing this."},
-{id:"iraq",t:"Iraq Duty Free expands as sales pass pre-war levels",u:"https://www.gtrmag.com/blog/iraq-duty-free-expands-baghdad-stores-as-daily-sales-rise-15-above-prewar-levels",src:"Global Travel Retail Magazine",when:"2 Dec, ~00:30",tags:["Retail & F&B"],india:false,
-w:"Daily sales are 15% above pre-war levels, so the retailer is enlarging its Baghdad stores. It has also opened at Basrah.",y:"Shows how quickly duty free recovers once flights return."},
-{id:"hel",t:"Helsinki Airport launches an 'Emotional Baggage Drop'",u:"https://ftnnews.com/travel-news/aviation/helsinki-airport-has-a-new-baggage-drop-but-its-not-for-suitcases/",src:"Focus on Travel News",when:"2 Dec, 05:26",tags:["Passenger experience"],india:false,
-w:"Arriving visitors can write down their worries and have the note shredded. The feature launched on 30 November.",y:"A low-cost, shareable experience idea, and research says calmer passengers spend more."},
-{id:"ek",t:"Emirates now has Starlink Wi-Fi on 84 aircraft",u:"https://gulfnews.com/business/aviation/emirates-named-worlds-best-airline-for-inflight-entertainment-wins-award-for-starlink-innovation-1.500767657",src:"Gulf News",when:"1 Dec, ~18:30",tags:["Passenger experience"],india:false,
-w:"The rollout continues even though first-half profit fell 66%.",y:"Connected cabins give airlines a new channel for onboard shopping, which competes with airport retail."}
+// Sections and their sub-sections. Each story's tags use "section/Sub-section".
+const TAX=[
+ {k:"retail",l:"Retail",d:"Duty free, fashion, jewellery, beauty, liquor and more.",subs:["Duty free","Fashion & apparel","Jewellery & accessories","Beauty & fragrance","Liquor","Confectionery & gifts","Pop-ups & experiences","Tenders & new terminals"]},
+ {k:"fnb",l:"F&B",d:"Cafés, restaurants, food halls and new openings.",subs:["Cafés & coffee","Dining & food halls","Tenders & new terminals"]},
+ {k:"lounges",l:"Lounges",d:"Airline, airport-run and independent lounges.",subs:["Airline lounges","Airport & independent lounges"]},
+ {k:"cabs",l:"Cabs & parking",d:"Pickups, ride-hailing, car parks and tariffs.",subs:["Cabs & pickups","Car parking"]},
+ {k:"ads",l:"Advertising",d:"Airport media, brand campaigns and sponsorships.",subs:["Airport media","Brand campaigns","Sponsorships"]},
+ {k:"digital",l:"Digital innovation",d:"Biometrics, digital retail and passenger tech.",subs:["Biometrics & fast processing","Digital retail","Passenger tech & experience"]},
+ {k:"peers",l:"Peer airports",d:"What other airports are doing, by region.",subs:["India","Asia Pacific","Middle East","Europe","Americas"]},
+ {k:"aviation",l:"Aviation & industry",d:"Airlines, traffic, rules and operations.",subs:["Airlines & traffic","Rules & policy","Operations"]}
+];
+// ap = airport code shown as a badge; india = Indian story
+const ITEMS=[
+{id:"ohare",t:"Chicago O'Hare opens bidding for 26 shops and restaurants",u:"https://www.trbusiness.com/regional-news/the-americas/chicago-ohare-seeks-proposals-for-26-fb-and-retail-concessions-in-new-concourses/286226",src:"TRBusiness",when:"1 Dec, 20:25",ap:"ORD",tags:["retail/Tenders & new terminals","fnb/Tenders & new terminals","peers/Americas"],
+ w:"O'Hare is seeking operators for 26 F&B and retail units in its new Concourses D and L at Terminal 3. Bids are due 29 January 2027.",y:"A live example of how a big hub packages units and builds local-culture and small-business goals into a tender."},
+{id:"atl",t:"Atlanta airport's duty-free shops sat closed for a month",u:"https://www.ajc.com/news/2026/12/duty-free-stores-closed-atlanta-airport/",src:"Atlanta Journal-Constitution",when:"2 Dec, ~03:30",ap:"ATL",tags:["retail/Duty free","peers/Americas"],
+ w:"Duty Free Americas' lease ended on 30 October with no new operator ready, so the world's busiest airport had no duty free through the start of the holiday rush. Hudson has now reopened the shops as a temporary operator.",y:"Shows why contract handovers and interim-operator clauses need to be planned well before a term ends."},
+{id:"jfk",t:"JFK's new Terminal 6 opens with 100,000+ sq ft of shopping and dining",u:"https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/",src:"Moodie Davitt Report",when:"2 Dec, 02:12",ap:"JFK",tags:["retail/Tenders & new terminals","fnb/Dining & food halls","peers/Americas"],
+ w:"Phase one of the US$4.2bn terminal opened with New York food names alongside retail brands, including Avolta's NYC Duty Free. The terminal is due for completion in 2028.",y:"The 'sense of place' approach, applied at scale in an international terminal."},
+{id:"blr080",t:"BLR's 080 International Lounge voted India's favourite airport lounge",u:"https://moodiedavittreport.com/bengaluru-airport-scores-double-success-in-conde-nast-traveller-india-awards/",src:"Moodie Davitt Report",when:"24 Nov",ap:"BLR",india:true,tags:["lounges/Airport & independent lounges"],
+ w:"In the Condé Nast Traveller India readers' awards, BLR's 080 International Lounge topped the lounge category and the airport ranked third among favourite international airports, behind Changi and Doha.",y:"Our own lounge is now a reader-voted national benchmark, which is a useful proof point in partner and brand conversations."},
+{id:"cxjfk",t:"Cathay Pacific opens its first New York lounge at JFK T6 on 15 December",u:"https://www.thestandard.com.hk/news/article/350196/Cathay-to-open-first-New-York-lounge-at-JFK-Terminal-6-on-Dec-15",src:"The Standard (HK)",when:"2 Dec",ap:"JFK",tags:["lounges/Airline lounges","peers/Americas"],
+ w:"The lounge opens as Cathay moves into JFK's new Terminal 6, along with its first premium check-in outside Hong Kong.",y:"New terminals pull in airline lounges and premium check-in, and that space planning shapes where the high-spend passengers dwell."},
+{id:"vinci",t:"VINCI Airports opens its own lounges in Japan, Costa Rica and Brazil",u:"https://www.internationalairportreview.com/vinci-airports-expands-airport-operated-lounges-with-new-openings-in-japan-costa-rica-and-brazil/2137132.article",src:"International Airport Review",when:"30 Nov",tags:["lounges/Airport & independent lounges"],
+ w:"The airport group has opened lounges it operates itself at Kansai, Guanacaste and Salvador, each designed around local culture, with more planned in Europe and Africa.",y:"Airport-run lounges keep the revenue in-house rather than leasing the space out. A model worth comparing with BLR's own approach."},
+{id:"hkgppg",t:"Hong Kong airport opens a landside lounge with live music and wellness",u:"https://www.futuretravelexperience.com/2026/12/hkia-unveils-new-plaza-premium-landside-lounge-focused-on-music-wellness-and-productivity/",src:"Future Travel Experience",when:"1 Dec",ap:"HKG",tags:["lounges/Airport & independent lounges","peers/Asia Pacific"],
+ w:"Plaza Premium's 750 sq m 'Rhythms' lounge in Terminal 2 is open to travellers and non-travellers alike, with a live-music zone, wellness area and private workspaces with showers.",y:"A landside lounge earns from meeters, greeters and early arrivals, not just departing passengers."},
+{id:"sea",t:"Seattle-Tacoma raises parking rates from 1 January",u:"https://www.portseattle.org/news/sea-airport-parking-rates-increase-january-1",src:"Port of Seattle",when:"1 Dec",ap:"SEA",tags:["cabs/Car parking","peers/Americas"],
+ w:"General parking goes from $37 to $42 a day and reserved from $47 to $52. The airport cites inflation, operating costs and competitor rates, and ties the revenue to capital projects.",y:"A clean template for announcing a parking increase: give the reasons, compare with competitors and show where the money goes."},
+{id:"mintcab",t:"Bengaluru airport cab fares 'getting costlier', say passengers and drivers",u:"https://www.livemint.com/news/india/uber-ola-mega-cabs-fares-at-bengaluru-kempegowda-airport-getting-costlier-here-s-what-passengers-cab-drivers-said-11795523243852.html",src:"Mint",when:"24 Nov",ap:"BLR",india:true,tags:["cabs/Cabs & pickups"],
+ w:"Passengers report 40–60 minute waits and being nudged to pricier options, while drivers say they wait up to three hours for a booking. A drivers' union alleges availability is being held back to lift fares.",y:"This is BLR, in the national press. Queue times and fare complaints at our pickup zones are a reputational and commercial issue."},
+{id:"kencab",t:"The Ken: Uber has become the price benchmark for BLR airport rides",u:"https://the-ken.com/tradetricks/ubers-love-for-airport-rides-is-hurting-you/",src:"The Ken (subscribers)",when:"1 Dec",ap:"BLR",india:true,tags:["cabs/Cabs & pickups"],
+ w:"Rival apps try to undercut Uber's airport fares while drivers hold out in the lots for better ones, so queues persist despite more competition.",y:"Read it alongside the Mint story: how pickup zones and operator terms are set shapes both passenger experience and our revenue."},
+{id:"bomt2",t:"Mumbai T2 reshuffles cab pickups and premium parking",u:"https://timesofindia.indiatimes.com/city/mumbai/confusion-at-t2-as-uber-vip-swap-slots-other-aggregators-lose-ground/articleshow/136231914.cms",src:"The Times of India",when:"~28 Nov",ap:"BOM",india:true,tags:["cabs/Cabs & pickups","cabs/Car parking","peers/India"],
+ w:"Uber's pickup has moved to P6 and VIP parking to P4, and Ola and Rapido have lost their booths. App cabs now make up about 40% of T2 traffic, and both cab users and premium parkers are complaining.",y:"How pickup space is split between aggregators and premium parking is a revenue lever and a flashpoint. Get the communication right before any change."},
+{id:"nmicab",t:"Navi Mumbai restricts Rapido pickups, and Ola may be next",u:"https://timesofindia.indiatimes.com/city/mumbai/rapido-pickup-restrictions-add-to-cab-woes-of-passengers-at-nmia-ola-next/articleshow/136231993.cms",src:"The Times of India",when:"~28 Nov",ap:"NMI",india:true,tags:["cabs/Cabs & pickups"],
+ w:"Arriving passengers face peak fares that sometimes double, confusing pickup rules and limited buses and shuttles.",y:"A new airport learning the hard way that ground transport shapes first impressions."},
+{id:"ixecab",t:"Mangaluru MP wants taxi pickup charges set like Bengaluru's",u:"https://www.thehindu.com/news/cities/Mangalore/mp-writes-to-civil-aviation-minister-on-pick-up-charges-for-taxis-at-mangaluru-airport/article71728081.ece",src:"The Hindu",when:"21 Nov",ap:"IXE",india:true,tags:["cabs/Cabs & pickups"],
+ w:"After pickup charges rose without notice, the local MP asked the aviation minister for a structure like Kempegowda's, and taxi operators threatened a strike.",y:"BLR's commercial vehicle fee structure is being held up as the fair benchmark, which is useful context in any tariff review."},
+{id:"hennessy",t:"Hennessy X.O takes over 150+ airport and travel media sites across Asia Pacific",u:"https://moodiedavittreport.com/moet-hennessy-targets-30-million-travellers-with-hennessy-x-o-ooh-media-campaign-in-asia-pacific/",src:"Moodie Davitt Report",when:"1 Dec",tags:["ads/Brand campaigns","retail/Liquor"],
+ w:"Moët Hennessy is running a November–December out-of-home campaign across airports, downtown duty free and rail stations in Korea, Singapore, Hong Kong, Macau, Hainan, Kuala Lumpur and Taiwan, aiming to reach over 30 million travellers.",y:"Luxury spirits brands buy airport media in bursts around duty free. A combined media-plus-store package for BLR's international areas is an easy sell."},
+{id:"estee",t:"Estée Lauder launches destination editions with airport activations",u:"https://moodiedavittreport.com/estee-lauder-puts-a-local-stamp-on-advanced-night-repair-with-asia-pacific-trex-campaign/",src:"Moodie Davitt Report",when:"26 Nov",tags:["retail/Beauty & fragrance","ads/Brand campaigns"],
+ w:"Limited-edition Advanced Night Repair bottles themed on Korea, Japan, Singapore and Thailand, backed by in-store activations with postcards and lucky draws at key airports.",y:"A ready-made pitch: a 'Bengaluru edition' with a launch activation at BLR."},
+{id:"stanchart",t:"Standard Chartered brands passenger work hubs at Hong Kong airport",u:"https://finance.yahoo.com/media-advertising/articles/standard-chartered-becomes-first-introduce-040000351.html",src:"Yahoo Finance (JCDecaux release)",when:"~25 Nov",ap:"HKG",tags:["ads/Sponsorships","peers/Asia Pacific"],
+ w:"Through JCDecaux, the bank has fitted its branding into 'Skylife' work hubs near the gates: places to work, charge and relax before a flight.",y:"Sponsored amenities go beyond screens. Bengaluru's banks and tech firms could own useful spaces near the gates."},
+{id:"jcduk",t:"JCDecaux UK sells airport media on 'attention', not just footfall",u:"https://www.trbusiness.com/regional-news/international/jcdecaux-uk-rolls-out-new-attention-aligned-ad-offering-for-tr-brands/285617",src:"TRBusiness",when:"15 Nov",ap:"LHR",tags:["ads/Airport media","peers/Europe"],
+ w:"A JCDecaux study found travellers spend about 10% of their journey looking at out-of-home ads. Placements are now packaged by attention, including 3D digital screens near Heathrow's duty free.",y:"Attention data justifies premium rates for sites near duty free. Worth asking our media partner for similar measurement."},
+{id:"dicon",t:"Dubai Airports honours its advertising partner JCDecaux Dicon",u:"https://moodiedavittreport.com/jcdecaux-highlights-strength-of-dubai-airports-partnership-with-spirit-of-excellence-award/",src:"Moodie Davitt Report",when:"26 Nov",ap:"DXB",tags:["ads/Airport media","peers/Middle East"],
+ w:"Dubai Airports gave its long-standing media concessionaire a Spirit of Excellence Award for service quality, innovation and collaboration.",y:"DXB treats its media concessionaire as a partner, a useful benchmark for running the airport–media relationship."},
+{id:"auh",t:"Abu Dhabi airport lets departing passengers walk through passport control",u:"https://m.economictimes.com/nri/visit/uae-launches-smart-airport-corridor-at-abu-dhabi-airport-ending-passport-control-stops/articleshow/136283783.cms",src:"The Economic Times",when:"30 Nov",ap:"AUH",tags:["digital/Biometrics & fast processing","peers/Middle East"],
+ w:"A biometric 'Smart Corridor' at Zayed International verifies identity as passengers walk through, with no stop at immigration gates, for any airline or destination.",y:"Faster processing means more dwell time airside, which is the time passengers spend in shops and restaurants."},
+{id:"tpa",t:"Tampa introduces CLEAR+ lanes and automated eGates",u:"https://www.futuretravelexperience.com/2026/11/tampa-international-airport-introduces-dedicated-clear-lanes-and-automated-egates/",src:"Future Travel Experience",when:"30 Nov",ap:"TPA",tags:["digital/Biometrics & fast processing","peers/Americas"],
+ w:"Dedicated biometric lanes and automated gates to speed up screening (based on the headline).",y:"Another airport turning queue time into dwell time, the same logic as Digi Yatra at BLR."},
+{id:"nce",t:"Nice Airport launches an online duty-free shop for pre-ordering",u:"https://www.trbusiness.com/regional-news/europe/nice-airport-launches-online-shopping-platform-with-moment/285727",src:"TRBusiness",when:"18 Nov",ap:"NCE",tags:["digital/Digital retail","retail/Duty free","peers/Europe"],
+ w:"With Moment, Nice lets passengers buy from about 7,000 Aelia Duty Free products up to 30 days before departure, for pickup at the gate or a VIP lounge.",y:"Pre-order captures spend from passengers who would otherwise rush past the shops. A clear option for BLR's duty-free partners."},
+{id:"zrh",t:"Zurich Airport trials self-driving wheelchairs",u:"https://www.futuretravelexperience.com/2026/11/zurich-airport-to-trial-self-driving-wheelchairs-to-support-passengers-with-reduced-mobility/",src:"Future Travel Experience",when:"29 Nov",ap:"ZRH",tags:["digital/Passenger tech & experience","peers/Europe"],
+ w:"Four autonomous wheelchairs will run between the assistance area and the gates for three years, alongside existing staff.",y:"Passenger tech that frees up staff and time. Mobility-assisted passengers can then use shops and F&B too."},
+{id:"hel",t:"Helsinki Airport launches an 'Emotional Baggage Drop'",u:"https://ftnnews.com/travel-news/aviation/helsinki-airport-has-a-new-baggage-drop-but-its-not-for-suitcases/",src:"Focus on Travel News",when:"2 Dec, 05:26",ap:"HEL",tags:["digital/Passenger tech & experience","peers/Europe"],
+ w:"Since 30 November, arriving visitors can write down their worries and have the note shredded, a wellbeing idea tied to Finland's happiness branding.",y:"A low-cost, shareable experience idea, and research says calmer passengers spend more."},
+{id:"ek",t:"Emirates now has Starlink Wi-Fi on 84 aircraft",u:"https://gulfnews.com/business/aviation/emirates-named-worlds-best-airline-for-inflight-entertainment-wins-award-for-starlink-innovation-1.500767657",src:"Gulf News",when:"1 Dec, ~18:30",tags:["digital/Passenger tech & experience","aviation/Airlines & traffic"],
+ w:"The rollout continues even though first-half profit fell 66%.",y:"Connected cabins give airlines a new channel for onboard shopping, which competes with airport retail."},
+{id:"choices",t:"Dutch jewellery brand Choices by DL debuts at Changi",u:"https://www.trbusiness.com/regional-news/asia-pacific/choices-by-dl-makes-travel-retail-debut-at-changi-airport/285954",src:"TRBusiness",when:"25 Nov",ap:"SIN",tags:["retail/Jewellery & accessories","peers/Asia Pacific"],
+ w:"The brand's mix-and-match fine jewellery, where shoppers combine stones, frames and bases, has opened in Changi's Terminals 1 and 2 through Gassan.",y:"Personalised jewellery suits gifting travellers. A category gap worth checking in BLR's international mix."},
+{id:"macallan",t:"The Macallan builds giant Christmas trees at Heathrow T5",u:"https://www.gtrmag.com/blog/the-macallan-launches-first-global-travel-retail-christmas-tree-activation-at-heathrow-t5",src:"Global Travel Retail Magazine",when:"~27 Nov",ap:"LHR",tags:["retail/Liquor","ads/Brand campaigns","peers/Europe"],
+ w:"Two five-metre trees promote travel-exclusive whiskies and gift-wrapping until 11 January 2027, with tastings at the Macallan boutique.",y:"Festive brand installations double as advertising and retail. A format to offer brands for BLR's peak season."},
+{id:"tullamore",t:"Tullamore D.E.W. lets travellers blend their own whiskey at Dublin",u:"https://www.gtrmag.com/blog/tullamore-d-e-w-launches-personalized-whiskey-blending-experience-at-dublin-airport",src:"Global Travel Retail Magazine",when:"1 Dec",ap:"DUB",tags:["retail/Liquor","retail/Pop-ups & experiences","peers/Europe"],
+ w:"A personalised whiskey-blending experience makes its travel retail debut (based on the headline).",y:"Personalisation turns a liquor shelf into an experience people talk about."},
+{id:"brisbane",t:"Brisbane adds Adidas, Rip Curl and more in a major retail expansion",u:"https://www.futuretravelexperience.com/2026/11/brisbane-airport-unveils-major-retail-expansion-as-part-of-5-billion-future-bne-transformation/",src:"Future Travel Experience",when:"29 Nov",ap:"BNE",tags:["retail/Fashion & apparel","retail/Tenders & new terminals","peers/Asia Pacific"],
+ w:"Over a dozen new and refreshed stores are opening across both terminals as part of a $5bn redevelopment, including Adidas's first airport store, Rip Curl and Koko Black.",y:"Sportswear and lifestyle brands are moving into airports. Worth a look for BLR's fashion and apparel mix."},
+{id:"kose",t:"KOSÉ plans permanent travel retail spaces in North America",u:"https://www.gtrmag.com/blog/kose-travel-retail-plans-permanent-north-american-travel-retail-spaces-as-western-expansion-gathers-pace",src:"Global Travel Retail Magazine",when:"1 Dec",tags:["retail/Beauty & fragrance"],
+ w:"The Japanese beauty group is moving from pop-ups to permanent airport spaces as it expands westward (based on the headline).",y:"J-beauty and K-beauty demand is growing. A category to watch in BLR's beauty line-up."},
+{id:"mms",t:"India's first M&M'S store opens at Mumbai airport T2",u:"https://travel.economictimes.indiatimes.com/news/aviation/domestic/indias-first-mms-duty-free-experience-opens-at-mumbai-airport-terminal-2/136253859",src:"ET TravelWorld",when:"1 Dec, ~13:30",ap:"BOM",india:true,tags:["retail/Confectionery & gifts","retail/Pop-ups & experiences","peers/India"],
+ w:"Ospree Duty Free and Mars Wrigley opened a 50 sq m branded store with pick-and-mix, personalised gifts and a Crocs collaboration, the seventh of its kind worldwide.",y:"A peer airport betting on experiential confectionery, a useful benchmark for BLR's international areas."},
+{id:"butlers",t:"Butlers Chocolates and ARI open an Irish heritage concept at Dublin",u:"https://moodiedavittreport.com/butlers-chocolates-and-ari-put-irish-heritage-in-the-spotlight-with-fresh-concept-at-dublin-airport/",src:"Moodie Davitt Report",when:"1 Dec",ap:"DUB",tags:["retail/Confectionery & gifts","peers/Europe"],
+ w:"A local-heritage confectionery concept from a brand and its airport retailer (based on the headline).",y:"Local food gifts are a strong sense-of-place play. Think Mysore pak and Coorg coffee at BLR."},
+{id:"hp",t:"Harry Potter pop-up store opens at Jewel Changi",u:"https://alvinology.com/2026/11/29/harry-potter-mahou-dokoro-opens-first-singapore-pop-up-store-at-jewel-changi-airport-this-december/",src:"Alvinology",when:"29 Nov",ap:"SIN",tags:["retail/Pop-ups & experiences","peers/Asia Pacific"],
+ w:"Japan's Harry Potter Mahou Dokoro opens its first overseas pop-up at Jewel, from 2 December 2026 to 28 February 2027, with themed sets, exclusive merchandise and a spend-based gift.",y:"A time-limited licensed pop-up drives repeat visits over the holidays, a format BLR could use landside."},
+{id:"shilla",t:"The Shilla Duty Free teams up with Sanrio at Changi",u:"https://themalaysianreserve.com/2026/11/25/the-shilla-duty-free-singapore-teams-up-with-sanrio-characters-for-the-first-time-bringing-festive-fun-collectables-and-shopping-rewards-to-changi-airport/",src:"The Malaysian Reserve",when:"25 Nov",ap:"SIN",tags:["retail/Duty free","peers/Asia Pacific"],
+ w:"A festive character collaboration with collectables and shopping rewards (based on the headline).",y:"Character tie-ins are Changi's go-to holiday play for lifting spend per passenger."},
+{id:"shinsegae",t:"Shinsegae Duty Free sues Incheon Airport over a ₩100bn penalty",u:"https://biz.chosun.com/en/en-retail/2026/11/30/FGG5J3CJFZATJOMWQLBDXBTLX4/",src:"ChosunBiz",when:"30 Nov",ap:"ICN",tags:["retail/Duty free","peers/Asia Pacific"],
+ w:"Shinsegae wants part of the penalty it paid for exiting its duty-free concession refunded. Hotel Shilla has filed a similar ₩106.5bn suit, and the two paid about ₩190bn in penalties last year after sales fell.",y:"A live test of how far concession exit penalties hold up in court, which is useful context for any penalty-clause review."},
+{id:"iraq",t:"Iraq Duty Free expands as sales pass pre-war levels",u:"https://www.gtrmag.com/blog/iraq-duty-free-expands-baghdad-stores-as-daily-sales-rise-15-above-prewar-levels",src:"Global Travel Retail Magazine",when:"2 Dec, ~00:30",ap:"BGW",tags:["retail/Duty free","peers/Middle East"],
+ w:"Daily sales are 15% above pre-war levels, so the retailer is enlarging its Baghdad stores. It has also opened at Basrah.",y:"Shows how quickly duty free recovers once flights return."},
+{id:"pdl",t:"Avolta brings Dubai-born PDL Coffee Co. to DXB",u:"https://www.trbusiness.com/regional-news/middle-east/avolta-to-bring-pdl-coffee-co-to-dubai-international/286187",src:"TRBusiness",when:"30 Nov",ap:"DXB",tags:["fnb/Cafés & coffee","peers/Middle East"],
+ w:"The local speciality coffee brand makes its airport debut in DXB Terminal 3 in March 2027, through Avolta.",y:"The operator partners with a local brand rather than the airport signing it directly. A model to consider for Bengaluru favourites."},
+{id:"seja",t:"SEJA Coffee expands to Incheon Airport",u:"https://www.gtrmag.com/blog/seja-coffee-launches-black-americano-and-expands-to-incheon-international-airport",src:"Global Travel Retail Magazine",when:"1 Dec",ap:"ICN",tags:["fnb/Cafés & coffee","peers/Asia Pacific"],
+ w:"A Korean coffee brand opening at Incheon alongside a new product launch (based on the headline).",y:"Another home-grown brand winning airport space, in line with the global shift to local F&B."},
+{id:"juan",t:"Juan Valdez Café opens its 700th store at São Paulo Guarulhos",u:"https://moodiedavittreport.com/juan-valdez-cafe-marks-700th-store-milestone-with-sao-paulo-guarulhos-airport-opening/",src:"Moodie Davitt Report",when:"1 Dec",ap:"GRU",tags:["fnb/Cafés & coffee","peers/Americas"],
+ w:"The Colombian coffee chain marks a milestone store with an airport opening (based on the headline).",y:"National coffee brands use airports as flagships, much as Indian coffee brands could at BLR."},
+{id:"trader",t:"Trader & Co opens at Sunshine Coast Airport as its redevelopment speeds up",u:"https://moodiedavittreport.com/trader-co-debuts-at-sunshine-coast-airport-as-fb-and-retail-redevelopment-accelerates/",src:"Moodie Davitt Report",when:"1 Dec",tags:["fnb/Dining & food halls"],
+ w:"A new F&B opening from Lagardère as the airport's terminal redevelopment picks up pace (based on the headline).",y:"Regional airports are upgrading F&B quickly, raising passenger expectations everywhere."},
+{id:"ssp",t:"SSP opens new airport outlets in New Zealand, Thailand and Indonesia",u:"https://moodiedavittreport.com/a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening/",src:"Moodie Davitt Report",when:"1 Dec",tags:["fnb/Dining & food halls"],
+ w:"Openings include Vietnamese street-food brand Roll'd at Auckland's international departures and a Northern Thai café concept.",y:"SSP's Asia Pacific push shows the appetite for regional street-food concepts. South Indian street food fits BLR."},
+{id:"del",t:"Delhi airport warns passengers of SpiceJet cancellations",u:"https://www.indianaviationnews.net/home/2026/12/delhi-airport-warns-of-spicejet-flight-cancellations-amid-operational-challenges.html",src:"Indian Aviation News",when:"1 Dec",ap:"DEL",india:true,tags:["peers/India","aviation/Airlines & traffic"],
+ w:"Delhi issued an advisory asking SpiceJet passengers to check flight status with the airline, without saying how many flights are affected.",y:"SpiceJet's troubles hit every Indian hub. Expect gaps in the schedule, and possibly in footfall, at BLR too."},
+{id:"bomslots",t:"IATA protests Mumbai's cancellation of West Asian airlines' summer 2027 slots",u:"https://avi-go.com/news/articles/47eccfabde6e49a49ebdb0584798897c",src:"AviNews",when:"1 Dec",ap:"BOM",india:true,tags:["peers/India","aviation/Rules & policy"],
+ w:"Mumbai has pulled summer 2027 slots from West Asian airlines, linked to IndiGo and Air India moving flights to Navi Mumbai. IATA says this breaks global slot rules.",y:"If Gulf carriers lose Mumbai slots, some of that demand could look for other Indian gateways, including BLR."},
+{id:"nmi4m",t:"Navi Mumbai crosses 4 million passengers in under 11 months",u:"https://www.ndtv.com/india-news/navi-mumbai-international-airport-crosses-4-million-passenger-milestone-ahead-of-its-first-anniversary-12377532",src:"NDTV",when:"25 Nov",ap:"NMI",india:true,tags:["peers/India"],
+ w:"Since opening on 25 December 2025, NMIA has handled about 4.1 million passengers, almost all domestic, and now serves 45 domestic and 2 international destinations.",y:"A fast-growing new airport competing for airlines, brands and concession partners."},
+{id:"nmicargo",t:"Emirates, Lufthansa and others suspend freighter flights at Navi Mumbai",u:"https://indianexpress.com/article/cities/mumbai/emirates-lufthansa-suspend-navi-mumbai-airport-cargo-flights-delays-infra-10986633/",src:"The Indian Express",when:"1 Dec",ap:"NMI",india:true,tags:["peers/India","aviation/Operations"],
+ w:"Eight airlines have paused freighter operations, citing missing cargo facilities, slow procedures and higher costs.",y:"Opening before the supporting facilities are ready costs business, and the same applies to commercial fit-out."},
+{id:"hyd",t:"Hyderabad more than doubles cargo container storage",u:"https://www.itln.in/aviation/hyderabad-airport-boosts-uld-storage-capacity-by-over-140-12842742",src:"ITLN",when:"~27 Nov",ap:"HYD",india:true,tags:["peers/India"],
+ w:"GMR Hyderabad Air Cargo upgraded its storage from 33 to 80 container (ULD) positions without adding terminal space, with a focus on pharma.",y:"HYD is pitching itself as the south's cargo hub, a direct competitor to BLR."},
+{id:"traffic",t:"India's domestic air traffic fell 5.2% in October",u:"https://www.indianaviationnews.net/home/2026/12/domestic-air-traffic-declines-in-october-spicejet-records-worst-operational-performance.html",src:"Indian Aviation News",when:"1 Dec, 20:04",india:true,tags:["aviation/Airlines & traffic"],
+ w:"Airlines carried 132.96 lakh domestic passengers in October, down from 140.28 lakh in September. IndiGo held 66.2% of the market, and SpiceJet cancelled 18% of its flights.",y:"With fewer passengers, spend per passenger matters more, and so do the minimum-guarantee terms in contracts."},
+{id:"mumbai",t:"IATA warns the Mumbai-to-Navi Mumbai airline shift could become diplomatic",u:"https://www.logisticsinsider.in/iata-warns-mumbai-navi-mumbai-shift-diplomatic/",src:"Logistics Insider",when:"1 Dec, 17:49",india:true,tags:["aviation/Rules & policy"],
+ w:"In a 25 November letter, IATA asked India to restore historic slots for foreign airlines and review how slots are allocated. It cited slow cargo clearance at Navi Mumbai.",y:"How traffic gets split between an old and a new airport in one city sets a precedent for every Indian airport."},
+{id:"fog",t:"Fog season begins: Srinagar reopens after two days of disruption",u:"https://www.knskashmir.com/flight-operations-resume-at-srinagar-airport-after-two-days-of-disruption--first-flight-lands-safely-209631",src:"KNS",when:"2 Dec, 09:14",india:true,tags:["aviation/Operations"],
+ w:"Flights resumed this morning after fog and runway-light damage grounded 22 flights on Monday. A Nagpur runway closure also diverted two Delhi flights on Tuesday.",y:"Plan for stranded-passenger F&B surges, longer outlet hours and delays that carry over from the north."},
+{id:"sia",t:"Singapore Airlines puts up to Rs 8,700 crore into Air India",u:"https://m.economictimes.com/industry/transportation/airlines-/-aviation/singapore-airlines-steps-up-air-india-backing-with-rs-8700-crore-infusion/articleshow/136333910.cms",src:"The Economic Times",when:"1 Dec, ~19:30",india:true,tags:["aviation/Airlines & traffic"],
+ w:"This is SIA's share of a Rs 30,000 crore fundraise led by Tata, and it keeps SIA's stake at 25.1%. The money goes to reliability, new aircraft and growth.",y:"A better-funded Air India steadies a key airline for international traffic at Indian hubs."},
+{id:"bvn",t:"India's new aviation rulebook takes effect on 1 January",u:"https://www.pib.gov.in/FactsheetDetails.aspx?Id=151161&reg=6&lang=2",src:"PIB, Government of India",when:"1 Dec, ~23:30",india:true,tags:["aviation/Rules & policy"],
+ w:"The Bharatiya Vayuyan Niyam, 2026 has 220 rules and replaces the Aircraft Rules of 1937. It covers licensing, leasing, safety and fare transparency.",y:"Follow-on circulars for airport operators are likely, so legal and compliance should read it."},
+{id:"noida",t:"Noida airport traffic up 35% in October",u:"https://timesofindia.indiatimes.com/city/noida/noida-airport-footfall-bounces-back-in-festive-season-after-dip/articleshow/136347133.cms",src:"The Times of India",when:"2 Dec, ~09:55",india:true,tags:["aviation/Airlines & traffic"],
+ w:"Domestic passengers rose to 75,482 from 55,890 in September, helped by festive travel. International flights are planned for February 2027.",y:"New airports are ramping up fast and will compete for airline capacity and brand partners."},
+{id:"lt",t:"Airlines ask Vietnam to delay its new Long Thanh airport",u:"https://e.vnexpress.net/news/news/traffic/vietnam-airlines-vietjet-seek-delay-to-long-thanh-airport-operations-5151352.html",src:"VnExpress International",when:"2 Dec, 09:21",tags:["aviation/Operations"],
+ w:"Vietnam Airlines, Vietjet and Vietravel want the 24 December opening pushed back until roads, facilities and passenger services are ready.",y:"Opening dates drive shop and restaurant fit-out schedules, and the penalties attached to them."},
+{id:"mro",t:"India may speed up airport security clearances for foreign maintenance inspectors",u:"https://www.financialexpress.com/business/airlines-aviation/how-airport-entry-delays-threaten-india-dollar-4-billion-aircraft-maintenance-hub-ambition/4398512/",src:"Financial Express",when:"1 Dec, 14:27",india:true,tags:["aviation/Rules & policy"],
+ w:"Slow airside entry permits are delaying audits and technician visits. About 85% of Indian aircraft maintenance still happens abroad.",y:"Airport-linked maintenance and land-lease plans depend on fixing this."}
 ];
 const TOP=["ohare","atl","traffic","mumbai","fog"];
 const SIXTY=[
@@ -149,7 +262,6 @@ const READS=[
 ["What makes passengers feel good at airports","https://www.trbusiness.com/regional-news/international/aci-world-passenger-wellbeing-takes-centre-stage-in-2027/286059","TRBusiness","ACI's global survey finds 77% of passengers have positive feelings at airports. The 2027 priorities are clear communication, simple journeys and places to relax."],
 ["SpiceJet's Dubai seats and who wants them","https://www.firstpost.com/business/spicejet-dubai-flight-rights-bilateral-seats-rivals-indian-aviation-14063824.html","Firstpost","SpiceJet holds about 13,000 weekly India–Dubai seats. Where they go next will shift Gulf traffic, and duty-free footfall, between airports."]
 ];
-const MDR=[["JFK T6 shops and dining","https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/"],["O'Hare 26-unit tender","https://moodiedavittreport.com/chicago-ohare-airport-launches-tender-for-26-concessions-across-two-concourses/"],["Trader & Co, Sunshine Coast","https://moodiedavittreport.com/trader-co-debuts-at-sunshine-coast-airport-as-fb-and-retail-redevelopment-accelerates/"],["Butlers × ARI, Dublin","https://moodiedavittreport.com/butlers-chocolates-and-ari-put-irish-heritage-in-the-spotlight-with-fresh-concept-at-dublin-airport/"],["Juan Valdez 700th store, São Paulo","https://moodiedavittreport.com/juan-valdez-cafe-marks-700th-store-milestone-with-sao-paulo-guarulhos-airport-opening/"],["SSP openings in Asia Pacific","https://moodiedavittreport.com/a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening/"]];
 const MDRDAY=[
 ["New York JFK Airport Terminal 6 opens with diverse, locally-inspired commercial blend","https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/","Airports","Phase one of the US$4.2bn terminal brings 100,000+ sq ft of shops and dining, including Avolta's NYC Duty Free."],
 ["Chicago O'Hare Airport launches tender for 26 concessions across two concourses","https://moodiedavittreport.com/chicago-ohare-airport-launches-tender-for-26-concessions-across-two-concourses/","Tenders","F&B and retail units in Concourses D and L at T3. Bids are due 29 January 2027."],
@@ -164,68 +276,49 @@ const MDRDAY=[
 ["People Moves: Thélios Americas TR Manager; Lagardère Travel Retail senior Netherlands role","https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/","People","The latest appointments across brands and retailers."],
 ["WiTR+ and Lagardère Travel Retail draw more than 300 attendees to Paris leadership event","https://moodiedavittreport.com/witr-and-lagardere-travel-retail-draw-more-than-300-attendees-to-paris-leadership-event/","Industry","Women in Travel Retail leadership event in Paris."]
 ];
-const PEERS=[
-{code:"DEL",name:"Delhi Indira Gandhi International",region:"India",items:[
- {t:"Delhi airport warns passengers of SpiceJet cancellations",u:"https://www.indianaviationnews.net/home/2026/12/delhi-airport-warns-of-spicejet-flight-cancellations-amid-operational-challenges.html",src:"Indian Aviation News",when:"1 Dec",w:"Delhi issued an advisory asking SpiceJet passengers to check flight status with the airline, without saying how many flights are affected.",y:"SpiceJet's troubles hit every Indian hub. Expect gaps in the schedule, and possibly in footfall, wherever it flies, including BLR."}]},
-{code:"BOM",name:"Mumbai Chhatrapati Shivaji Maharaj International",region:"India",items:[
- {t:"IATA protests Mumbai's cancellation of West Asian airlines' summer 2027 slots",u:"https://avi-go.com/news/articles/47eccfabde6e49a49ebdb0584798897c",src:"AviNews",when:"1 Dec",w:"Mumbai has pulled summer 2027 slots from West Asian airlines, linked to IndiGo and Air India moving flights to Navi Mumbai. IATA says this breaks global slot rules.",y:"If Gulf carriers lose Mumbai slots, some of that international demand could look for other Indian gateways, including BLR."}]},
-{code:"NMI",name:"Navi Mumbai International",region:"India",items:[
- {t:"Navi Mumbai crosses 4 million passengers in under 11 months",u:"https://www.ndtv.com/india-news/navi-mumbai-international-airport-crosses-4-million-passenger-milestone-ahead-of-its-first-anniversary-12377532",src:"NDTV",when:"25 Nov",w:"Since opening on 25 December 2025, NMIA has handled about 4.1 million passengers, almost all domestic, and now serves 45 domestic and 2 international destinations, including a new Jeddah route.",y:"A fast-growing new airport competing for airlines, brands and concession partners. Worth tracking how it fills its retail and F&B space."},
- {t:"Emirates, Lufthansa and others suspend freighter flights at Navi Mumbai",u:"https://indianexpress.com/article/cities/mumbai/emirates-lufthansa-suspend-navi-mumbai-airport-cargo-flights-delays-infra-10986633/",src:"The Indian Express",when:"1 Dec",w:"Eight airlines have paused freighter operations, citing missing cargo facilities, slow procedures and higher costs.",y:"A cautionary tale: opening before the supporting facilities are ready costs business, and the same applies to commercial fit-out."}]},
-{code:"HYD",name:"Hyderabad Rajiv Gandhi International",region:"India",items:[
- {t:"Hyderabad more than doubles cargo container storage",u:"https://www.itln.in/aviation/hyderabad-airport-boosts-uld-storage-capacity-by-over-140-12842742",src:"ITLN",when:"~27 Nov",w:"GMR Hyderabad Air Cargo upgraded its storage system from 33 to 80 container (ULD) positions without adding terminal space, with a focus on pharma.",y:"HYD is pitching itself as the south's cargo hub, a direct competitor to BLR for pharma and perishables."}]},
-{code:"SIN",name:"Singapore Changi",region:"Global",items:[
- {t:"Harry Potter pop-up store opens at Jewel Changi",u:"https://alvinology.com/2026/11/29/harry-potter-mahou-dokoro-opens-first-singapore-pop-up-store-at-jewel-changi-airport-this-december/",src:"Alvinology",when:"29 Nov",w:"Japan's Harry Potter – Mahou Dokoro store opens its first overseas pop-up at Jewel, from 2 December 2026 to 28 February 2027, with themed sets, exclusive merchandise and a spend-based gift.",y:"A time-limited, licensed pop-up drives repeat visits over the holidays. It's a format BLR could use in its landside and terminal retail."},
- {t:"The Shilla Duty Free teams up with Sanrio at Changi",u:"https://themalaysianreserve.com/2026/11/25/the-shilla-duty-free-singapore-teams-up-with-sanrio-characters-for-the-first-time-bringing-festive-fun-collectables-and-shopping-rewards-to-changi-airport/",src:"The Malaysian Reserve",when:"25 Nov",w:"A festive character collaboration with collectables and shopping rewards (based on the headline).",y:"Character tie-ins are Changi's go-to holiday play for lifting spend per passenger."}]},
-{code:"ICN",name:"Seoul Incheon",region:"Global",items:[
- {t:"Shinsegae Duty Free sues Incheon Airport over a ₩100bn penalty",u:"https://biz.chosun.com/en/en-retail/2026/11/30/FGG5J3CJFZATJOMWQLBDXBTLX4/",src:"ChosunBiz",when:"30 Nov",w:"Shinsegae wants part of the penalty it paid for exiting its duty-free concession refunded. Hotel Shilla has filed a similar ₩106.5bn suit, and the two paid about ₩190bn in penalties last year after sales fell.",y:"A live test of how far concession exit penalties hold up in court, which is useful context for any penalty-clause review."},
- {t:"SEJA Coffee expands to Incheon Airport",u:"https://www.gtrmag.com/blog/seja-coffee-launches-black-americano-and-expands-to-incheon-international-airport",src:"Global Travel Retail Magazine",when:"1 Dec",w:"A Korean coffee brand opening at Incheon alongside a new product launch (based on the headline).",y:"Another home-grown brand winning airport space, in line with the global shift to local F&B."}]},
-{code:"DXB",name:"Dubai International",region:"Global",items:[
- {t:"Avolta brings Dubai-born PDL Coffee Co. to DXB",u:"https://www.trbusiness.com/regional-news/middle-east/avolta-to-bring-pdl-coffee-co-to-dubai-international/286187",src:"TRBusiness",when:"30 Nov",w:"Local speciality coffee brand PDL makes its airport debut in DXB Terminal 3 in March 2027, through Avolta.",y:"The operator partners with a local brand rather than the airport signing the brand directly. It's a model to consider for Bengaluru favourites."}]}
-];
-const ADS=[
-{t:"Hennessy X.O takes over 150+ airport and travel media sites across Asia Pacific",u:"https://moodiedavittreport.com/moet-hennessy-targets-30-million-travellers-with-hennessy-x-o-ooh-media-campaign-in-asia-pacific/",src:"Moodie Davitt Report",when:"1 Dec",w:"Moët Hennessy is running a November–December out-of-home campaign across airports, downtown duty free and rail stations in Korea, Singapore, Hong Kong, Macau, Hainan, Kuala Lumpur and Taiwan, aiming to reach over 30 million travellers.",y:"Luxury spirits brands buy airport media in campaign bursts around duty free. A combined media-plus-store package for BLR's international areas is an easy sell."},
-{t:"Estée Lauder launches destination editions with airport activations",u:"https://moodiedavittreport.com/estee-lauder-puts-a-local-stamp-on-advanced-night-repair-with-asia-pacific-trex-campaign/",src:"Moodie Davitt Report",when:"26 Nov",w:"Limited-edition Advanced Night Repair bottles themed on Korea, Japan, Singapore and Thailand, backed by in-store activations with postcards and lucky draws at key airports.",y:"A ready-made pitch: a 'Bengaluru edition' with a launch activation at BLR, giving a brand local storytelling and the airport an exclusive."},
-{t:"Standard Chartered brands passenger work hubs at Hong Kong airport",u:"https://finance.yahoo.com/media-advertising/articles/standard-chartered-becomes-first-introduce-040000351.html",src:"Yahoo Finance (JCDecaux release)",when:"~25 Nov",w:"Through JCDecaux, the bank has fitted its branding into 'Skylife' work hubs near the boarding gates: places to work, charge and relax before a flight.",y:"Sponsored amenities go beyond screens. Bengaluru's banks and tech firms could own useful spaces near the gates rather than just buying billboards."},
-{t:"JCDecaux UK sells airport media on 'attention', not just footfall",u:"https://www.trbusiness.com/regional-news/international/jcdecaux-uk-rolls-out-new-attention-aligned-ad-offering-for-tr-brands/285617",src:"TRBusiness",when:"15 Nov",w:"A JCDecaux study found travellers spend about 10% of their journey looking at out-of-home ads, and the company now packages placements by attention, including 3D digital screens near Heathrow's duty free.",y:"Attention data justifies premium rates for sites near duty free. Worth asking our media partner for similar measurement."},
-{t:"Dubai Airports honours its advertising partner JCDecaux Dicon",u:"https://moodiedavittreport.com/jcdecaux-highlights-strength-of-dubai-airports-partnership-with-spirit-of-excellence-award/",src:"Moodie Davitt Report",when:"26 Nov",w:"Dubai Airports gave its long-standing media concessionaire a Spirit of Excellence Award for service quality, innovation and collaboration.",y:"DXB treats its media concessionaire as a partner, which makes it a useful benchmark for how the airport–media relationship is run."}
-];
-const PARK=[
-{t:"Bengaluru airport cab fares 'getting costlier', say passengers and drivers",u:"https://www.livemint.com/news/india/uber-ola-mega-cabs-fares-at-bengaluru-kempegowda-airport-getting-costlier-here-s-what-passengers-cab-drivers-said-11795523243852.html",src:"Mint",when:"24 Nov",india:true,w:"Passengers report 40–60 minute waits and being nudged to pricier options, while drivers say they wait up to three hours for a booking. A drivers' union alleges availability is being held back to lift fares.",y:"This is BLR, in the national press. Queue times and fare complaints at our pickup zones are a reputational and commercial issue for ground transport."},
-{t:"The Ken: Uber has become the price benchmark for BLR airport rides",u:"https://the-ken.com/tradetricks/ubers-love-for-airport-rides-is-hurting-you/",src:"The Ken (subscribers)",when:"1 Dec",india:true,w:"Rival apps try to undercut Uber's airport fares while drivers hold out in the lots for better ones, so queues persist despite more competition.",y:"Read it alongside the Mint story: how pickup zones and operator terms are set shapes both passenger experience and our revenue."},
-{t:"Mumbai T2 reshuffles cab pickups and premium parking",u:"https://timesofindia.indiatimes.com/city/mumbai/confusion-at-t2-as-uber-vip-swap-slots-other-aggregators-lose-ground/articleshow/136231914.cms",src:"The Times of India",when:"~28 Nov",india:true,w:"Uber's pickup has moved to P6 and VIP parking to P4, and Ola and Rapido have lost their booths. App cabs now make up about 40% of T2 traffic, and both cab users and premium parkers are complaining.",y:"How pickup space is split between aggregators and premium parking is a revenue lever and a flashpoint. Get the communication right before any change at BLR."},
-{t:"Navi Mumbai restricts Rapido pickups, and Ola may be next",u:"https://timesofindia.indiatimes.com/city/mumbai/rapido-pickup-restrictions-add-to-cab-woes-of-passengers-at-nmia-ola-next/articleshow/136231993.cms",src:"The Times of India",when:"~28 Nov",india:true,w:"Arriving passengers face peak fares that sometimes double, confusing pickup rules and limited buses and shuttles.",y:"A new airport learning the hard way that ground transport shapes first impressions."},
-{t:"Mangaluru MP wants taxi pickup charges set like Bengaluru's",u:"https://www.thehindu.com/news/cities/Mangalore/mp-writes-to-civil-aviation-minister-on-pick-up-charges-for-taxis-at-mangaluru-airport/article71728081.ece",src:"The Hindu",when:"21 Nov",india:true,w:"After pickup charges rose without notice, the local MP wrote to the aviation minister asking for a structure like Kempegowda's, and taxi operators threatened a strike.",y:"BLR's commercial vehicle fee structure is being held up as the fair benchmark, which is useful context in any future tariff review."},
-{t:"Seattle-Tacoma raises parking rates from 1 January",u:"https://www.portseattle.org/news/sea-airport-parking-rates-increase-january-1",src:"Port of Seattle",when:"1 Dec",india:false,w:"General parking goes from $37 to $42 a day and reserved from $47 to $52. The airport cites inflation, operating costs and competitor rates, and ties the revenue to capital projects.",y:"A clean template for announcing a parking increase: give the reasons, compare with competitors and show where the money goes."}
-];
-const TABS=[["today","Today"],["all","All news"],["india","India"],["peers","Peer airports"],["retail","Retail & F&B"],["ads","Advertising & brands"],["parking","Parking & transport"],["coming","Coming up"],["reads","Good reads"],["mdr","Moodie Davitt"],["awards","Awards"]];
+const MDR=[["JFK T6 shops and dining","https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/"],["O'Hare 26-unit tender","https://moodiedavittreport.com/chicago-ohare-airport-launches-tender-for-26-concessions-across-two-concourses/"],["Trader & Co, Sunshine Coast","https://moodiedavittreport.com/trader-co-debuts-at-sunshine-coast-airport-as-fb-and-retail-redevelopment-accelerates/"],["Butlers × ARI, Dublin","https://moodiedavittreport.com/butlers-chocolates-and-ari-put-irish-heritage-in-the-spotlight-with-fresh-concept-at-dublin-airport/"],["Juan Valdez 700th store, São Paulo","https://moodiedavittreport.com/juan-valdez-cafe-marks-700th-store-milestone-with-sao-paulo-guarulhos-airport-opening/"],["SSP openings in Asia Pacific","https://moodiedavittreport.com/a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening/"]];
+const MORE=[["mdr","Moodie Davitt"],["reads","Good reads"],["coming","Coming up"],["awards","Awards"]];
 
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
-const card=(n,lead)=>`<article class="card${lead?" lead":""}">${lead?'<div class="kick">Lead story</div>':""}<h3><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a></h3>
-<div class="meta"><span>${esc(n.src)} · ${esc(n.when)} IST</span>${n.india?'<span class="tag in">India</span>':""}${n.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
-<div class="row"><b>What happened</b><span>${esc(n.w)}</span></div>
-<div class="row"><b>Why it matters</b><span>${esc(n.y)}</span></div>
-<a class="go" href="${esc(n.u)}" target="_blank" rel="noopener">Read the full story →</a></article>`;
-const xcard=i=>`<article class="card"><h3><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.t)}</a></h3><div class="meta"><span>${esc(i.src)} · ${esc(i.when)}</span>${i.india?'<span class="tag in">India</span>':""}</div><div class="row"><b>What happened</b><span>${esc(i.w)}</span></div><div class="row"><b>For BLR</b><span>${esc(i.y)}</span></div><a class="go" href="${esc(i.u)}" target="_blank" rel="noopener">Read the full story →</a></article>`;
+const slug=x=>x.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const st={india:false};
+const vis=i=>!st.india||i.india;
+const inCat=(i,k)=>i.tags.some(t=>t.split("/")[0]===k);
+const inSub=(i,k,s)=>i.tags.includes(k+"/"+s);
+const subOf=(i,k)=>{const t=i.tags.find(t=>t.startsWith(k+"/"));return t?t.slice(k.length+1):""};
+const byId=id=>ITEMS.find(i=>i.id===id);
+const label=t=>{const [k,s]=t.split("/");return s};
+const card=(i,lead)=>`<article class="card${lead?" lead":""}">${lead?'<div class="kick">Lead story</div>':""}<h3><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.t)}</a></h3>
+<div class="meta">${i.ap?`<span class="ap">${esc(i.ap)}</span>`:""}<span>${esc(i.src)} · ${esc(i.when)}${/\d\d:\d\d/.test(i.when)?" IST":""}</span>${i.india?'<span class="tag in">India</span>':""}${[...new Set(i.tags.map(label))].slice(0,2).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
+<div class="row"><b>What happened</b><span>${esc(i.w)}</span></div>
+<div class="row"><b>For BLR</b><span>${esc(i.y)}</span></div>
+<a class="go" href="${esc(i.u)}" target="_blank" rel="noopener">Read the full story →</a></article>`;
 const head=(t,h)=>`<h2>${esc(t)}</h2><p class="hint">${esc(h)}</p>`;
+const none=`<p class="empty">Nothing new in this section today${st.india?" for India":""}. It refreshes every weekday morning.</p>`;
+const list=arr=>arr.length?arr.map(i=>card(i)).join(""):none;
+
+function chips(c,sub){const n=s=>ITEMS.filter(i=>vis(i)&&inSub(i,c.k,s)).length;
+  return `<div class="chips" aria-label="${esc(c.l)} sub-sections"><button class="chip${sub?"":" on"}" data-go="${c.k}">All</button>`+c.subs.filter(s=>n(s)).map(s=>`<button class="chip${sub===s?" on":""}" data-go="${c.k}--${slug(s)}">${esc(s)} (${n(s)})</button>`).join("")+`</div>`}
+function catView(k,sub){
+  const c=TAX.find(x=>x.k===k);
+  if(sub){const l=ITEMS.filter(i=>vis(i)&&inSub(i,k,sub));return chips(c,sub)+head(sub,`${c.l} · ${l.length} ${l.length===1?"story":"stories"}`)+list(l)}
+  const l=ITEMS.filter(i=>vis(i)&&inCat(i,k));
+  let h=chips(c,null)+head(c.l,`${c.d} ${l.length} ${l.length===1?"story":"stories"}.`);
+  if(!l.length)return h+none;
+  for(const s of c.subs){const g=l.filter(i=>subOf(i,k)===s);if(g.length)h+=`<h3 class="grp">${esc(s)}</h3>`+g.map(i=>card(i)).join("")}
+  return h;
+}
 const V={
  today:()=>head("In 60 seconds","The five things worth knowing today.")+
    `<ol class="sixty">${SIXTY.map(([a,b],i)=>`<li><span class="n">${i+1}</span><div><strong>${esc(a)}</strong><p>${esc(b)}</p></div></li>`).join("")}</ol>`+
-   head("Top stories","The details behind those five points.")+TOP.map((id,i)=>card(S.find(n=>n.id===id),i===0)).join("")+
-   `<button class="more" data-go="all">See all ${S.length} stories</button> <button class="more" data-go="mdr">Today on Moodie Davitt (${MDRDAY.length})</button>`,
+   `<h2 style="margin-top:26px">Top stories</h2><p class="hint">The details behind those five points.</p>`+TOP.map((id,n)=>card(byId(id),n===0)).join("")+
+   `<button class="more" data-go="all">See all ${ITEMS.length} stories</button><button class="more" data-go="mdr">Today on Moodie Davitt (${MDRDAY.length})</button>`,
+ all:()=>{const l=ITEMS.filter(vis);return head("All news",`${l.length} stories across every section.`)+list(l)},
  mdr:()=>head("From The Moodie Davitt Report",`${MDRDAY.length} headlines from the last 24 hours, the industry's go-to travel retail and airport commercial source.`)+
    MDRDAY.map(([t,u,k,p])=>`<article class="card"><h3><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></h3><div class="meta"><span>Moodie Davitt Report · 1–2 Dec</span><span class="tag">${esc(k)}</span></div><p style="margin:0">${esc(p)}</p><a class="go" href="${esc(u)}" target="_blank" rel="noopener">Read on Moodie Davitt →</a></article>`).join("")+
    `<a class="go" href="https://moodiedavittreport.com/" target="_blank" rel="noopener">Open moodiedavittreport.com →</a>`,
- peers:()=>head("Peer airports","What our Indian peers and the global benchmarks are doing, from the past week.")+
-   ["India","Global"].map(r=>`<h3 class="grp">${r==="India"?"Indian peers":"Global benchmarks"}</h3>`+PEERS.filter(p=>p.region===r).map(p=>`<article class="card peer"><div class="phead"><span class="code2">${esc(p.code)}</span><b>${esc(p.name)}</b></div>`+
-   p.items.map(i=>`<div class="pitem"><h4><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.t)}</a></h4><div class="meta"><span>${esc(i.src)} · ${esc(i.when)}</span></div><div class="row"><b>What happened</b><span>${esc(i.w)}</span></div><div class="row"><b>For BLR</b><span>${esc(i.y)}</span></div></div>`).join("")+`</article>`).join("")).join(""),
- ads:()=>head("Advertising & brands","Airport media, brand campaigns and activations, from the past couple of weeks.")+ADS.map(i=>xcard(i)).join(""),
- parking:()=>head("Parking & transport","Car parking, cabs and pickups: what's happening at BLR and elsewhere.")+PARK.map(i=>xcard(i)).join(""),
- all:()=>head("All news",`${S.length} stories from the last 24 hours, newest topics first.`)+S.map(n=>card(n)).join(""),
- india:()=>{const l=S.filter(n=>n.india);return head("India",`${l.length} stories about Indian airports, airlines and rules.`)+l.map(n=>card(n)).join("")},
- retail:()=>{const l=S.filter(n=>n.tags.includes("Retail & F&B")||n.tags.includes("Passenger experience"));return head("Retail, F&B and passenger experience",`${l.length} stories on shops, restaurants, duty free and the passenger journey.`)+l.map(n=>card(n)).join("")},
- coming:()=>head("Coming up","Dates, deadlines and situations to keep an eye on.")+`<div class="card">${WATCH.map(([d,h,e])=>`<div class="wl"><b>${esc(d)}</b><div>${esc(h)}<em>${esc(e)}</em></div></div>`).join("")}</div>`,
  reads:()=>head("Good reads","Longer pieces worth 10 minutes when you have time.")+READS.map(([t,u,s,p])=>`<article class="card"><h3><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></h3><div class="meta"><span>${esc(s)} · 1 Dec</span></div><p style="margin:0">${esc(p)}</p><a class="go" href="${esc(u)}" target="_blank" rel="noopener">Read it →</a></article>`).join(""),
+ coming:()=>head("Coming up","Dates, deadlines and situations to keep an eye on.")+`<div class="card">${WATCH.map(([d,h,e])=>`<div class="wl"><b>${esc(d)}</b><div>${esc(h)}<em>${esc(e)}</em></div></div>`).join("")}</div>`,
  awards:()=>head("Awards: FAB and Moodie Davitt","The Airport Food & Beverage + Hospitality (FAB) Awards, run by The Moodie Davitt Report.")+
    `<article class="card"><h3>Next up: FAB 2027, Antalya, Türkiye, 3–4 June 2027</h3><p style="margin:0">Hosted by Fraport TAV Antalya Airport. Bengaluru hosted the 2026 edition. Award entry dates haven't been announced yet.</p><a class="go" href="https://moodiedavittreport.com/antalya-airport-to-host-fab-2027-dates-set-for-3-4-june/" target="_blank" rel="noopener">Announcement →</a></article>
    <article class="card"><h3>FAB 2026 results</h3><ul class="plain">
@@ -235,28 +328,45 @@ const V={
    <a class="go" href="https://moodiedavittreport.com/fab-2026-awards-winners-revealed-in-bengaluru-antalya-to-host-2027-event-2/" target="_blank" rel="noopener">Full winners list →</a></article>
    <article class="card"><h3>Latest from The Moodie Davitt Report</h3><div class="links">${MDR.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div></article>`
 };
-const tabs=document.getElementById("tabs"),view=document.getElementById("view");
-tabs.innerHTML=TABS.map(([k,l])=>`<button class="tab" role="tab" id="t-${k}" data-go="${k}" aria-controls="view">${esc(l)}</button>`).join("");
-function show(k,push){
-  if(!V[k])k="today";
-  view.innerHTML=V[k]();
-  for(const b of tabs.querySelectorAll(".tab"))b.setAttribute("aria-selected",b.dataset.go===k);
-  const cur=document.getElementById("t-"+k);if(cur)cur.scrollIntoView({block:"nearest",inline:"nearest"});
-  if(push&&location.hash!=="#"+k){try{history.replaceState(null,"","#"+k)}catch(e){location.hash=k}}
+
+let cur="today";
+const panel=document.getElementById("panel"),side=document.getElementById("side"),view=document.getElementById("view"),curEl=document.getElementById("cur"),btn=document.getElementById("sidebtn");
+function parse(h){h=(h||"today").replace(/^#/,"");const [k,s]=h.split("--");
+  if(V[k])return{k};const c=TAX.find(x=>x.k===k);if(!c)return{k:"today"};
+  const sub=s?c.subs.find(x=>slug(x)===s):null;return{k,sub}}
+function title(r){if(V[r.k])return r.k==="today"?"Today":r.k==="all"?"All news":(MORE.find(m=>m[0]===r.k)||[,""])[1];const c=TAX.find(x=>x.k===r.k);return r.sub?`${c.l} › ${r.sub}`:c.l}
+function renderPanel(r){
+  const n=f=>ITEMS.filter(i=>vis(i)&&f(i)).length;
+  let h=`<label class="toggle"><input type="checkbox" id="india"${st.india?" checked":""}>India only</label>`;
+  h+=`<button class="nv${r.k==="today"?" on":""}" data-go="today">Today</button><button class="nv${r.k==="all"?" on":""}" data-go="all">All news <small>${n(()=>1)}</small></button>`;
+  h+=`<div class="nvh">Sections</div>`;
+  for(const c of TAX){const on=r.k===c.k;
+    h+=`<button class="nv${on&&!r.sub?" on":""}" data-go="${c.k}" aria-expanded="${on}">${esc(c.l)} <small>${n(i=>inCat(i,c.k))}</small></button>`;
+    if(on)h+=`<div class="subs">`+c.subs.map(s=>{const m=n(i=>inSub(i,c.k,s));return `<button class="nv sub${r.sub===s?" on":""}${m?"":" zero"}" data-go="${c.k}--${slug(s)}">${esc(s)} <small>${m}</small></button>`}).join("")+`</div>`}
+  h+=`<div class="nvh">More</div>`+MORE.map(([k,l])=>`<button class="nv${r.k===k?" on":""}" data-go="${k}">${esc(l)}</button>`).join("");
+  panel.innerHTML=h;
+  document.getElementById("india").addEventListener("change",e=>{st.india=e.target.checked;show(cur,false)});
 }
-document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;show(b.dataset.go,true);window.scrollTo({top:0})});
-tabs.addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;const ks=TABS.map(t=>t[0]);const i=ks.indexOf(document.activeElement.dataset.go);if(i<0)return;const k=ks[(i+(e.key==="ArrowRight"?1:ks.length-1))%ks.length];show(k,true);document.getElementById("t-"+k).focus()});
-{const st=document.querySelector(".strip"),b=st.querySelector("b"),sp=st.querySelector("span");
+function show(h,push){
+  cur=h||"today";const r=parse(cur);
+  view.innerHTML=V[r.k]?V[r.k]():catView(r.k,r.sub);
+  renderPanel(r);curEl.textContent=title(r);
+  if(push){try{history.replaceState(null,"","#"+cur)}catch(e){location.hash=cur}}
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;show(b.dataset.go,true);side.classList.remove("open");btn.setAttribute("aria-expanded","false");
+  const top=document.querySelector(".layout").getBoundingClientRect().top+scrollY-8;if(scrollY>top)window.scrollTo({top})});
+btn.addEventListener("click",()=>{const o=side.classList.toggle("open");btn.setAttribute("aria-expanded",o)});
+window.addEventListener("hashchange",()=>show(location.hash.slice(1),false));
+{const s0=document.querySelector(".strip"),b=s0.querySelector("b"),sp=s0.querySelector("span");
  const M={january:0,february:1,march:2,april:3,may:4,june:5,july:6,august:7,september:8,october:9,november:10,december:11};
  const m=b.textContent.trim().match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);let ed="";
- if(m&&M[m[2].toLowerCase()]!==undefined){const d=new Date(Date.UTC(+m[3],M[m[2].toLowerCase()],+m[1])),s0=new Date(Date.UTC(2026,11,2));let n=0;
-  for(let t=new Date(s0);t<=d;t.setUTCDate(t.getUTCDate()+1)){const w=t.getUTCDay();if(w&&w<6)n++}if(n>0)ed=`Edition No. ${n} · `}
+ if(m&&M[m[2].toLowerCase()]!==undefined){const d=new Date(Date.UTC(+m[3],M[m[2].toLowerCase()],+m[1])),s1=new Date(Date.UTC(2026,11,2));let n=0;
+  for(let t=new Date(s1);t<=d;t.setUTCDate(t.getUTCDate()+1)){const w=t.getUTCDay();if(w&&w<6)n++}if(n>0)ed=`Edition No. ${n} · `}
  b.textContent="Bengaluru · "+b.textContent.trim();sp.innerHTML=`<span class="ed">${ed}</span>${esc(sp.textContent)}`;
- const items=S.map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><span>•</span>`).join("");
+ const items=ITEMS.slice(0,24).map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><span>•</span>`).join("");
  const tk=document.createElement("div");tk.className="ticker";tk.setAttribute("aria-label","Latest headlines");
  tk.innerHTML=`<div class="tlabel"><i></i>Latest</div><div class="tview"><div class="track">${items}${items}</div></div>`;
  document.querySelector(".fresh").after(tk);}
-window.addEventListener("hashchange",()=>show(location.hash.slice(1),false));
 show(location.hash.slice(1),false);
 }
 </script>
