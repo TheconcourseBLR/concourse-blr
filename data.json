@@ -371,6 +371,52 @@
    "y": "A reference for how a new airport markets itself to its catchment, relevant if BLR promotes T2 Phase II."
   },
   {
+   "id": "icnflat",
+   "t": "Korea's duty-free sales stay flat even as foreign visitors jump 22%",
+   "u": "https://www.asiae.co.kr/en/article/2026120119535705503",
+   "src": "The Asia Business Daily",
+   "when": "3 Dec, 03:41",
+   "ap": "ICN",
+   "img": "https://cphoto.asiae.co.kr/listimglink/1/2026120115495230442_1796107793.png",
+   "tags": [
+    "retail/Sales & performance",
+    "retail/Duty free",
+    "peers/Asia Pacific"
+   ],
+   "w": "January–October duty-free sales reached KRW 10.66 trillion, up only 2.4%, although foreign customers rose 31%. Spend per foreign shopper fell about 20% as bulk buying by Chinese resellers faded and shoppers traded down.",
+   "y": "More passengers doesn't automatically mean more duty-free revenue; BLR's plans should track spend per passenger, not just footfall."
+  },
+  {
+   "id": "japantax",
+   "t": "Japan's tax-free sales drop up to 29% after refunds move to the airport",
+   "u": "https://www.japantimes.co.jp/business/2026/12/02/tax-free-sales-dive-november/",
+   "src": "The Japan Times",
+   "when": "2 Dec",
+   "img": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577066.jpg",
+   "tags": [
+    "retail/Sales & performance",
+    "aviation/Rules & policy",
+    "peers/Asia Pacific"
+   ],
+   "w": "Since November, visitors must claim consumption-tax refunds when leaving Japan instead of at the till. Tax-free sales fell 29.1% at Takashimaya, 25.5% at Daimaru Matsuzakaya and 5.3% at Isetan Mitsukoshi.",
+   "y": "A reminder of how sensitive tourist shopping is to refund friction, relevant if India's tax-refund-for-tourists scheme expands at airports."
+  },
+  {
+   "id": "maachennai",
+   "t": "Chennai airport Metro users complain of a congested entry gate and drop-off",
+   "u": "https://www.thehindu.com/news/cities/chennai/commuters-flag-congestion-at-airport-metro-entry-gate-share-autorickshaw-drop-off/article71768770.ece",
+   "src": "The Hindu",
+   "when": "3 Dec, 04:00",
+   "ap": "MAA",
+   "india": true,
+   "tags": [
+    "cabs/Cabs & pickups",
+    "peers/India"
+   ],
+   "w": "Commuters say a narrow turnstile jams at peak hours and unauthorised parking blocks the share-auto drop-off. Chennai Metro plans to take it up with the Airports Authority of India.",
+   "y": "As BLR adds Metro links, the hand-off between station, drop-off and terminal needs planning so it doesn't spill into the cab and parking areas."
+  },
+  {
    "id": "iata",
    "t": "Global air passenger demand fell for a third month in October",
    "u": "https://www.gtrmag.com/blog/global-air-passenger-demand-falls-for-third-consecutive-month-iata-reports",
@@ -634,7 +680,8 @@
     "peers/India"
    ],
    "w": "Adani has relaunched Adani Rewards across Mumbai, Navi Mumbai, Ahmedabad, Lucknow, Jaipur, Guwahati, Mangaluru and Thiruvananthapuram. The tiered membership, worth up to ₹65,000 a year, bundles Pranaam meet-and-greet, lounge access, priority security, parking and dining, retail and duty-free offers, all bookable in the Adani OneApp. The first version signed up 7 million members.",
-   "y": "Our nearest competitor is bundling meet & assist with lounges, parking and retail into one membership to lift spend per passenger. A direct benchmark for any BLR bundle or loyalty offer."
+   "y": "Our nearest competitor is bundling meet & assist with lounges, parking and retail into one membership to lift spend per passenger. A direct benchmark for any BLR bundle or loyalty offer.",
+   "img": "https://etimg.etb2bimg.com/thumb/msid-135955657,imgsize-1487875,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/domestic/adani-airport-holdings-launches-revamped-rewards-programme-across-eight-airports-offers-benefits-worth-up-to-inr-65000.jpg"
   },
   {
    "id": "pranaam",
@@ -663,19 +710,8 @@
     "peers/Americas"
    ],
    "w": "Pending city approval, CLEAR's Concierge would handle bags and guide passengers through security: $99 for departure help for up to five people, $179 including gate or lounge access, and $179 on arrival for up to eight. It could launch in December.",
-   "y": "A clear, tiered price list for meet & assist, and a security-tech company moving into the service. Useful for benchmarking BLR's pricing."
-  },
-  {
-   "id": "vipdir",
-   "t": "New directory lets premium travellers compare VIP airport services at 200+ airports",
-   "u": "https://avi-go.com/news/articles/001aaa23279611a85cb2172092922e1d",
-   "src": "AviNews",
-   "when": "21 Nov",
-   "tags": [
-    "meet/VIP & concierge"
-   ],
-   "w": "Private Jet Card Comparisons has launched a subscriber directory comparing meet-and-greet and fast-track providers for customs, immigration and security at over 200 airports.",
-   "y": "High-end travellers are starting to compare these services across airports, so BLR's offer needs to be easy to find and clearly priced."
+   "y": "A clear, tiered price list for meet & assist, and a security-tech company moving into the service. Useful for benchmarking BLR's pricing.",
+   "img": "https://www.azcentral.com/gcdn/authoring/authoring-images/2026/11/14/PPHX/92770238007-airport-grounded-25.jpg?crop=5528,3111,x0,y287&width=3200&height=1801&format=pjpg&auto=webp"
   },
   {
    "id": "mintcab",
@@ -689,7 +725,8 @@
     "cabs/Cabs & pickups"
    ],
    "w": "Passengers report 40–60 minute waits and being nudged to pricier options, while drivers say they wait up to three hours for a booking. A drivers' union alleges availability is being held back to lift fares.",
-   "y": "This is BLR, in the national press. Queue times and fare complaints at our pickup zones are a reputational and commercial issue."
+   "y": "This is BLR, in the national press. Queue times and fare complaints at our pickup zones are a reputational and commercial issue.",
+   "img": "https://www.livemint.com/lm-img/img/2026/11/24/1600x900/logo/Bengaluru_Airport_Arrivals_and_Taxi_Queue_1795525047919_jgiJ_1795525058900_IYYk_3abc3627-16c4-40df-ac14-fc5da00d12e9_XCFv.png"
   },
   {
    "id": "kencab",
@@ -719,21 +756,8 @@
     "peers/India"
    ],
    "w": "Uber's pickup has moved to P6 and VIP parking to P4, and Ola and Rapido have lost their booths. App cabs now make up about 40% of T2 traffic, and both cab users and premium parkers are complaining.",
-   "y": "How pickup space is split between aggregators and premium parking is a revenue lever and a flashpoint. Get the communication right before any change."
-  },
-  {
-   "id": "nmicab",
-   "t": "Navi Mumbai restricts Rapido pickups, and Ola may be next",
-   "u": "https://timesofindia.indiatimes.com/city/mumbai/rapido-pickup-restrictions-add-to-cab-woes-of-passengers-at-nmia-ola-next/articleshow/136231993.cms",
-   "src": "The Times of India",
-   "when": "~28 Nov",
-   "ap": "NMI",
-   "india": true,
-   "tags": [
-    "cabs/Cabs & pickups"
-   ],
-   "w": "Arriving passengers face peak fares that sometimes double, confusing pickup rules and limited buses and shuttles.",
-   "y": "A new airport learning the hard way that ground transport shapes first impressions."
+   "y": "How pickup space is split between aggregators and premium parking is a revenue lever and a flashpoint. Get the communication right before any change.",
+   "img": "https://static.toiimg.com/thumb/msid-136231913,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
   },
   {
    "id": "hennessy",
@@ -761,7 +785,8 @@
     "peers/Middle East"
    ],
    "w": "A biometric 'Smart Corridor' at Zayed International verifies identity as passengers walk through, with no stop at immigration gates, for any airline or destination.",
-   "y": "Faster processing means more dwell time airside, which is the time passengers spend in shops and restaurants."
+   "y": "Faster processing means more dwell time airside, which is the time passengers spend in shops and restaurants.",
+   "img": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-2232267,resizemode-75,msid-136283783/nri/visit/uae-launches-smart-airport-corridor-at-abu-dhabi-airport-ending-passport-control-stops.jpg"
   },
   {
    "id": "tpa",
@@ -794,20 +819,6 @@
    "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/11/Zurich-Airport-self-driving-wheelchairs.jpg"
   },
   {
-   "id": "hel",
-   "t": "Helsinki Airport launches an 'Emotional Baggage Drop'",
-   "u": "https://ftnnews.com/travel-news/aviation/helsinki-airport-has-a-new-baggage-drop-but-its-not-for-suitcases/",
-   "src": "Focus on Travel News",
-   "when": "2 Dec, 05:26",
-   "ap": "HEL",
-   "tags": [
-    "digital/Passenger tech & experience",
-    "peers/Europe"
-   ],
-   "w": "Since 30 November, arriving visitors can write down their worries and have the note shredded, a wellbeing idea tied to Finland's happiness branding.",
-   "y": "A low-cost, shareable experience idea, and research says calmer passengers spend more."
-  },
-  {
    "id": "choices",
    "t": "Dutch jewellery brand Choices by DL debuts at Changi",
    "u": "https://www.trbusiness.com/regional-news/asia-pacific/choices-by-dl-makes-travel-retail-debut-at-changi-airport/285954",
@@ -819,7 +830,8 @@
     "peers/Asia Pacific"
    ],
    "w": "The brand's mix-and-match fine jewellery, where shoppers combine stones, frames and bases, has opened in Changi's Terminals 1 and 2 through Gassan.",
-   "y": "Personalised jewellery suits gifting travellers. A category gap worth checking in BLR's international mix."
+   "y": "Personalised jewellery suits gifting travellers. A category gap worth checking in BLR's international mix.",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/11/Choices-by-DL-Changi.png"
   },
   {
    "id": "macallan",
@@ -914,7 +926,8 @@
     "retail/Operators & contracts"
    ],
    "w": "Shinsegae wants part of the penalty it paid for exiting its duty-free concession refunded. Hotel Shilla has filed a similar ₩106.5bn suit, and the two paid about ₩190bn in penalties last year after sales fell.",
-   "y": "A live test of how far concession exit penalties hold up in court, which is useful context for any penalty-clause review."
+   "y": "A live test of how far concession exit penalties hold up in court, which is useful context for any penalty-clause review.",
+   "img": "https://biz.chosun.com/resizer/v2/MM4DEN3BMRSGKYRSMNQTSZDCMI.jpg?auth=c644b158e210177f91dd5f2a56736b7a57ad7b008720bda43d444366b098efb8&width=1200&height=630&smart=true"
   },
   {
    "id": "iraq",
@@ -1048,7 +1061,8 @@
     "aviation/Operations"
    ],
    "w": "Eight airlines have paused freighter operations, citing missing cargo facilities, slow procedures and higher costs.",
-   "y": "Opening before the supporting facilities are ready costs business, and the same applies to commercial fit-out."
+   "y": "Opening before the supporting facilities are ready costs business, and the same applies to commercial fit-out.",
+   "img": "https://images.indianexpress.com/2026/10/Untitled-design-6-2.jpg"
   },
   {
    "id": "traffic",
@@ -1377,9 +1391,9 @@
  ],
  "strip": {
   "date": "Thursday 3 December 2026",
-  "updated": "06:41 IST"
+  "updated": "06:42 IST"
  },
- "stamp": "2026-12-03T06:41",
+ "stamp": "2026-12-03T06:42",
  "mdrWhen": "2 Dec",
  "readsWhen": "1–3 Dec"
 }
