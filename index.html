@@ -84,7 +84,7 @@ h2{font:700 30px/1.15 Newsreader,Georgia,serif;margin:0 0 4px}
 .ap{flex:none;background:#1b2225;color:#fff;font-weight:800;font-size:12px;letter-spacing:.04em;border-radius:5px;padding:2px 7px;border-bottom:2px solid var(--gold)}
 .row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;font-size:16px;margin:4px 0}
 .row b{font-size:14px;color:var(--mute);font-weight:700;padding-top:1px}
-.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;margin-top:2px}
+.acts{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.share{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--gold-d);font:inherit;font-weight:700;font-size:14px;cursor:pointer}.share:hover{border-color:var(--gold);background:#fbf6ee}.share svg{width:17px;height:17px}.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;margin-top:2px}
 .wl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .wl:first-of-type{border-top:0}.wl b{white-space:nowrap}.wl em{display:block;font-style:normal;color:var(--mute);font-size:15px}
 ul.plain{padding-left:20px;margin:6px 0 0}ul.plain li{margin:4px 0}
@@ -133,7 +133,7 @@ footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <script>
 function boot(){
-const D=window.__D;const {TAX,ITEMS,TOP,SIXTY,WATCH,READS,MDRDAY,MDR,MORE}=D;
+const D=window.__D;const {TAX,ITEMS,TOP,SIXTY,WATCH,READS,MDRDAY,MDR,MORE}=D;const PAST=Array.isArray(D.PAST)?D.PAST:[];
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const slug=x=>x.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const st={india:false};
@@ -141,14 +141,14 @@ const vis=i=>!st.india||i.india;
 const inCat=(i,k)=>i.tags.some(t=>t.split("/")[0]===k);
 const inSub=(i,k,s)=>i.tags.includes(k+"/"+s);
 const subOf=(i,k)=>{const t=i.tags.find(t=>t.startsWith(k+"/"));return t?t.slice(k.length+1):""};
-const byId=id=>ITEMS.find(i=>i.id===id);
+const byId=id=>ITEMS.find(i=>i.id===id);const findStory=id=>byId(id)||PAST.find(i=>i.id===id);
 const label=t=>{const [k,s]=t.split("/");return s};
 const pic=(i,lead)=>i.img?`<a class="thumb${lead?" big":""}" href="${esc(i.u)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(i.img)}" alt="" loading="${lead?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>`:"";
-const card=(i,lead)=>`<article class="card${lead?" lead":""}${i.img?" hasimg":""}">${lead?pic(i,1):""}${lead?'<div class="kick">Lead story</div>':""}${lead?"":pic(i,0)}<h3><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.t)}</a></h3>
+const card=(i,lead,kick)=>`<article class="card${lead?" lead":""}${i.img?" hasimg":""}">${lead?pic(i,1):""}${lead?`<div class="kick">${esc(kick||"Lead story")}</div>`:""}${lead?"":pic(i,0)}<h3><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.t)}</a></h3>
 <div class="meta">${i.ap?`<span class="ap">${esc(i.ap)}</span>`:""}<span>${esc(i.src)} · ${esc(i.when)}${/\d\d:\d\d/.test(i.when)?" IST":""}</span>${i.india?'<span class="tag in">India</span>':""}${[...new Set(i.tags.map(label))].slice(0,2).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
 <div class="row"><b>What happened</b><span>${esc(i.w)}</span></div>
 <div class="row"><b>For BLR</b><span>${esc(i.y)}</span></div>
-<a class="go" href="${esc(i.u)}" target="_blank" rel="noopener">Read the full story →</a></article>`;
+<div class="acts"><a class="go" href="${esc(i.u)}" target="_blank" rel="noopener">Read the full story →</a><button class="share" data-share="${esc(i.id)}" aria-label="Share this story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button></div></article>`;
 const head=(t,h)=>`<h2>${esc(t)}</h2><p class="hint">${esc(h)}</p>`;
 const none=`<p class="empty">Nothing new in this section today${st.india?" for India":""}. It refreshes every morning.</p>`;
 const list=arr=>arr.length?arr.map(i=>card(i)).join(""):none;
@@ -188,9 +188,9 @@ const V={
 let cur="today";
 const panel=document.getElementById("panel"),side=document.getElementById("side"),view=document.getElementById("view"),curEl=document.getElementById("cur"),btn=document.getElementById("sidebtn");
 function parse(h){h=(h||"today").replace(/^#/,"");const [k,s]=h.split("--");
-  if(V[k])return{k};const c=TAX.find(x=>x.k===k);if(!c)return{k:"today"};
+  if(k==="story")return{k:"story",id:s||""};if(V[k])return{k};const c=TAX.find(x=>x.k===k);if(!c)return{k:"today"};
   const sub=s?c.subs.find(x=>slug(x)===s):null;return{k,sub}}
-function title(r){if(V[r.k])return r.k==="today"?"Today":r.k==="all"?"All news":(MORE.find(m=>m[0]===r.k)||[,""])[1];const c=TAX.find(x=>x.k===r.k);return r.sub?`${c.l} › ${r.sub}`:c.l}
+function title(r){if(r.k==="story")return "Shared story";if(V[r.k])return r.k==="today"?"Today":r.k==="all"?"All news":(MORE.find(m=>m[0]===r.k)||[,""])[1];const c=TAX.find(x=>x.k===r.k);return r.sub?`${c.l} › ${r.sub}`:c.l}
 function renderPanel(r){
   const n=f=>ITEMS.filter(i=>vis(i)&&f(i)).length;
   let h=`<label class="toggle"><input type="checkbox" id="india"${st.india?" checked":""}>India only</label>`;
@@ -203,12 +203,24 @@ function renderPanel(r){
   panel.innerHTML=h;
   document.getElementById("india").addEventListener("change",e=>{st.india=e.target.checked;show(cur,false)});
 }
+function storyView(id){const i=findStory(id);
+  const back=`<button class="more" data-go="today">See today's front page</button><button class="more" data-go="all">See all ${ITEMS.length} stories</button>`;
+  if(!i)return head("This story has moved on","It was in an earlier edition that's no longer available. Here's what's new today.")+back;
+  const old=!byId(id)&&i.ed;
+  return card(i,1,old?`Shared story · from ${i.ed}`:"Shared story")+back}
 function show(h,push){
   cur=h||"today";const r=parse(cur);
-  view.innerHTML=V[r.k]?V[r.k]():catView(r.k,r.sub);
+  view.innerHTML=r.k==="story"?storyView(r.id):V[r.k]?V[r.k]():catView(r.k,r.sub);
   renderPanel(r);curEl.textContent=title(r);
   if(push){try{history.replaceState(null,"","#"+cur)}catch(e){location.hash=cur}}
 }
+document.addEventListener("click",e=>{const sb=e.target.closest("[data-share]");if(sb){shareStory(sb.dataset.share);return}});
+function shareStory(id){const i=findStory(id);if(!i)return;
+  const url=location.origin+location.pathname+"#story--"+encodeURIComponent(id);
+  const text=`${i.t}\n\nFor BLR: ${i.y}\n\nvia The Concourse @ BLR`;
+  const touch=window.matchMedia&&matchMedia("(pointer:coarse)").matches;
+  if(touch&&navigator.share){navigator.share({title:"The Concourse @ BLR",text,url}).catch(()=>{});return}
+  window.open("https://wa.me/?text="+encodeURIComponent(text+"\n"+url),"_blank","noopener")}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;show(b.dataset.go,true);side.classList.remove("open");btn.setAttribute("aria-expanded","false");
   const top=document.querySelector(".layout").getBoundingClientRect().top+scrollY-8;if(scrollY>top)window.scrollTo({top})});
 btn.addEventListener("click",()=>{const o=side.classList.toggle("open");btn.setAttribute("aria-expanded",o)});
