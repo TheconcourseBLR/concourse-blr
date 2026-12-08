@@ -7,7 +7,7 @@
 <meta name="description" content="Market moves that matter, minus the noise. A daily aviation, retail, F&amp;B, advertising and parking brief for the BLR commercial team.">
 <meta property="og:title" content="The Concourse @ BLR">
 <meta property="og:description" content="Market moves that matter, minus the noise.">
-<meta property="og:image" content="https://theconcourse-blr.netlify.app/thumb.png?v=noise">
+<meta property="og:image" content="https://theconcourse-blr.netlify.app/thumb.png?v=masthead">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://theconcourse-blr.netlify.app/">
@@ -109,7 +109,7 @@ footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:v
 }
 @media(max-width:600px){.overline{font-size:11px;letter-spacing:.12em;margin-bottom:8px}.thumb{width:104px;margin:2px 0 6px 12px;border-radius:8px}.kicker{font-size:15.5px;margin:0 0 8px}.strip{padding:5px 0 6px;gap:0 10px;border-top-width:2px}.strip b{font-size:15px}.strip span{font-size:12px}.fresh{font-size:12.5px;margin:5px 0 0}.fresh .fx{display:none}body{font-size:16px}.arrow{position:absolute;top:14px;right:16px;width:34px;height:34px}.pict{width:34px;height:34px}.pict svg{width:22px;height:22px}.picts{gap:5px}.sign{padding:14px 16px 20px}
  .row{grid-template-columns:minmax(0,1fr);gap:0}.row b{padding-top:6px}.wl{grid-template-columns:minmax(0,1fr);gap:2px}h2{font-size:26px}}
-</style>
+.sign{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22220%22 height=%22220%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.85%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3CfeColorMatrix values=%220 0 0 0 0.25  0 0 0 0 0.17  0 0 0 0 0.06  0 0 0 .55 0%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url%28%23n%29%22/%3E%3C/svg%3E") 0 0/220px 220px,radial-gradient(120% 140% at 18% -10%,rgba(255,240,205,.55),rgba(255,240,205,0) 55%),linear-gradient(135deg,#D3AE77 0%,#BB935C 50%,#9C7542 100%);background-blend-mode:soft-light,normal,normal;padding:20px 24px 26px}.sign::before{content:"";position:absolute;left:14px;right:14px;top:8px;bottom:14px;border-top:4px double rgba(255,247,230,.7);border-bottom:1px solid rgba(255,247,230,.6);pointer-events:none;border-radius:2px}.sign .name{font-family:Newsreader,Lora,Georgia,serif;font-weight:700;letter-spacing:-.005em;font-size:1.08em;text-shadow:0 1px 0 rgba(90,60,20,.45),0 2px 6px rgba(70,45,10,.25)}.sign .code{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;font-size:.56em}.sign::after{background:linear-gradient(90deg,#7E5E31,#9C7542 50%,#7E5E31)}</style>
 </head>
 <body>
 <div class="wrap">
@@ -123,8 +123,8 @@ footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:v
   <div class="strip" role="status"><b>&nbsp;</b><span>&nbsp;</span></div>
   <p class="fresh"><b>Refreshed every day by 6:30 IST.</b> <span class="fx">Hand-picked news, sorted by section, with a "For BLR" note on every story.</span></p>
   <div class="layout">
-    <aside id="side" aria-label="Sections">
-      <button class="sidebtn" id="sidebtn" aria-expanded="false" aria-controls="panel">Sections <span id="cur"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <aside id="side" aria-label="Topics">
+      <button class="sidebtn" id="sidebtn" aria-expanded="false" aria-controls="panel">Topics <span id="cur"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="panel" id="panel"></div>
     </aside>
     <main id="view"><p class="hint">Loading today's brief…</p></main>
@@ -195,7 +195,7 @@ function renderPanel(r){
   const n=f=>ITEMS.filter(i=>vis(i)&&f(i)).length;
   let h=`<label class="toggle"><input type="checkbox" id="india"${st.india?" checked":""}>India only</label>`;
   h+=`<button class="nv${r.k==="today"?" on":""}" data-go="today">Today</button><button class="nv${r.k==="all"?" on":""}" data-go="all">All news <small>${n(()=>1)}</small></button>`;
-  h+=`<div class="nvh">Sections</div>`;
+  h+=`<div class="nvh">Topics</div>`;
   for(const c of TAX){const on=r.k===c.k;
     h+=`<button class="nv${on&&!r.sub?" on":""}" data-go="${c.k}" aria-expanded="${on}">${esc(c.l)} <small>${n(i=>inCat(i,c.k))}</small></button>`;
     if(on)h+=`<div class="subs">`+c.subs.map(s=>{const m=n(i=>inSub(i,c.k,s));return `<button class="nv sub${r.sub===s?" on":""}${m?"":" zero"}" data-go="${c.k}--${slug(s)}">${esc(s)} <small>${m}</small></button>`}).join("")+`</div>`}
