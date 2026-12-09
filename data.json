@@ -108,6 +108,81 @@
  ],
  "ITEMS": [
   {
+   "id": "sspfy",
+   "t": "SSP grows full-year sales and profit; CEO Patrick Coveney to step down in January",
+   "u": "https://moodiedavittreport.com/ssp-group-delivers-full-year-sales-and-earnings-growth-amid-market-headwinds-ceo-patrick-coveney-to-step-down/",
+   "src": "Moodie Davitt Report",
+   "when": "8 Dec, 14:05",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/SSP-Yo-Sushi-BP-Brisbane-Airport-Australia-7.12.26.jpeg",
+   "tags": [
+    "fnb/Sales & performance",
+    "fnb/Operators & contracts"
+   ],
+   "w": "The travel food group lifted FY26 revenue by about 5% to roughly £3.8bn, with EBITDA up 3%, helped by new contracts; the UK & Ireland was its biggest region, while Asia Pacific and the Middle East were hit by geopolitics. Its chief executive leaves from 26 January and a successor search is under way.",
+   "y": "SSP is one of the largest airport F&B operators in the world, so its results and leadership change are a read-out on operator appetite for new airport contracts and on how Asia and Gulf traffic is affecting food sales."
+  },
+  {
+   "id": "blrhanoi",
+   "t": "IndiGo to start daily Bengaluru–Hanoi flights from 21 December",
+   "u": "https://www.routesonline.com/airports/12607/airports-corporation-of-vietnam/news/299667404/new-hanoi-bengaluru-route-to-strengthen-air-connectivity-between-vietnam-and-india/",
+   "src": "Routes",
+   "when": "~8 Dec",
+   "ap": "BLR",
+   "india": true,
+   "tags": [
+    "aviation/Airlines & traffic",
+    "peers/Asia Pacific"
+   ],
+   "w": "Hanoi's Noi Bai airport expects IndiGo's first nonstop from Bengaluru on 21 Dec, running daily. It will be IndiGo's fourth route from Hanoi, taking it to 28 weekly return flights there.",
+   "y": "A new daily Southeast Asia link adds an international departure at BLR; worth briefing duty free, F&B and lounge teams on its timing and passenger mix."
+  },
+  {
+   "id": "spjhalt",
+   "t": "Government gives SpiceJet time to regroup; flights stay halted to 10 Dec",
+   "u": "https://indianexpress.com/article/business/spicejet-crisis-government-reorganise-operations-k-rammohan-naidu-10997291/",
+   "src": "The Indian Express",
+   "when": "8 Dec, 20:41",
+   "india": true,
+   "img": "https://images.indianexpress.com/2026/12/SpiceJet_8f0cf1.jpg",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "aviation/Rules & policy"
+   ],
+   "w": "The aviation minister said SpiceJet has been given time to reorganise while scheduled services are suspended from 5 to 10 Dec. The airline says a revised plan and a ₹5,500 crore fund-raise will let it restart from 11 Dec on a smaller schedule.",
+   "y": "Fewer SpiceJet departures thin footfall at affected gates, so watch which carriers take the capacity and adjust staffing, promotions and dwell-time forecasts."
+  },
+  {
+   "id": "wsididi",
+   "t": "Western Sydney gives DiDi its own pickup zone, 160 m from the terminal",
+   "u": "https://moodiedavittreport.com/western-sydney-airport-and-didi-join-forces-in-pioneering-ground-transport-breakthrough/",
+   "src": "Moodie Davitt Report",
+   "when": "9 Dec, 03:36",
+   "ap": "WSI",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/DiDI-West-Australia-Airport-09.12.26-1.png",
+   "tags": [
+    "cabs/Cabs & pickups",
+    "peers/Asia Pacific"
+   ],
+   "w": "The new Western Sydney airport has signed DiDi as a ground-transport partner with a dedicated pickup area about 160 m from the terminal, the ride-hailing firm's first airport-specific zone in Australia or New Zealand. A launch promo code gives riders a discount.",
+   "y": "An exclusive, branded pickup zone sold to one app is a commercial model BLR could weigh when it next reviews aggregator access and fees at its pickup areas."
+  },
+  {
+   "id": "diorchangi",
+   "t": "Dior puts a gingerbread-train holiday pop-up in Changi with Shilla",
+   "u": "https://moodiedavittreport.com/dior-and-the-shilla-duty-free-sparkle-in-changi-with-sweet-atelier-holiday-campaign/",
+   "src": "Moodie Davitt Report",
+   "when": "8 Dec, 17:01",
+   "ap": "SIN",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Dior-Shilla-Changi-8.12.2026-Xmas-Mega-Event-Side-of-pop-up-e1796729302381.jpg",
+   "tags": [
+    "retail/Pop-ups & experiences",
+    "retail/Beauty & fragrance",
+    "peers/Asia Pacific"
+   ],
+   "w": "Dior, Changi Airport Group and The Shilla have built a festive pop-up with a moving gingerbread train, beauty services, fragrance consultations, a travel-exclusive make-up look and limited gift boxes.",
+   "y": "A photogenic seasonal pop-up from a luxury beauty house is the kind of activation BLR could pitch to brands in T2 for the Christmas and New Year peak."
+  },
+  {
    "id": "chanelblr",
    "t": "Chanel opens its first duty-free boutique at BLR, in Terminal 2",
    "u": "https://moodiedavittreport.com/french-luxury-chanel-unveils-first-duty-free-boutique-at-bengaluru-international-airport/",
@@ -143,49 +218,144 @@
    "y": "Direct rail into T2 will change how many passengers arrive by cab or car and where they enter the terminal, which matters for pickup and parking revenue and for retail and ad sites along the Metro-to-T2 walk."
   },
   {
-   "id": "sjauditor",
-   "t": "SpiceJet's auditor quits, saying it could not get the evidence it needed",
-   "u": "https://indianexpress.com/article/business/aviation/spicejet-auditor-resigns-financial-health-survival-concerns-10995138/",
-   "src": "The Indian Express",
-   "when": "7 Dec, 15:01",
+   "id": "akasadxb",
+   "t": "SpiceJet's grounding could open Dubai to Akasa Air",
+   "u": "https://www.business-standard.com/industry/aviation/spicejet-s-troubles-could-be-akasa-air-s-ticket-to-the-dubai-market-126120800339_1.html",
+   "src": "Business Standard",
+   "when": "8 Dec, 11:25",
    "india": true,
-   "img": "https://images.indianexpress.com/2026/12/spicejet-1.jpg",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/09/thumb/fitandfill/1200X628/1780985062-3955.JPG",
    "tags": [
     "aviation/Airlines & traffic",
     "aviation/Rules & policy"
    ],
-   "w": "Kalyaniwalla & Mistry resigned a day after declining to give an opinion on SpiceJet's FY26 accounts, which showed a loss of about ₹1,838 crore. The firm said it could not verify the going-concern case, impairments, old receivables, vendor balances or the timing of the ₹5,500 crore fund-raise the board approved.",
-   "y": "With SpiceJet's flights paused and its future uncertain, BLR's commercial team should keep an eye on any SpiceJet-linked receivables and on how its lost seats are reallocated to other airlines."
+   "w": "The government is temporarily handing SpiceJet's unused India–Dubai flying rights to other airlines, and Akasa says it can launch Dubai flights at short notice. IndiGo and Air India are also in line for seats that bilateral caps had blocked.",
+   "y": "Dubai is India's biggest international market, so any new Dubai flights from Bengaluru would add high-spending outbound passengers for duty free, lounges and meet & assist."
   },
   {
-   "id": "indigointl",
-   "t": "IndiGo has cut ten overseas destinations this year and handed back its 787s",
-   "u": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/",
-   "src": "Air Data News",
-   "when": "7 Dec, 20:31",
+   "id": "kabiketaxi",
+   "t": "Karnataka makes yellow plates and commercial permits mandatory for bike taxis",
+   "u": "https://newsable.asianetnews.com/karnataka-news/karnataka-makes-yellow-number-plates-mandatory-for-bike-taxis-rapido-ola-uber-face-strict-action-articleshow-cirg1in",
+   "src": "Asianet Newsable",
+   "when": "~8 Dec",
    "india": true,
-   "img": "https://www.airdatanews.com/uploads/aviation/2024/04/indigo-a350-900-renderings-airbus-pcyexkc.webp",
+   "img": "https://static.asianetnews.com/images/w-1280,h-720,imgid-01krrhmv6ky5jm8c2cj31f0nff,imgname-bike-taxi-1778940275923.jpg",
    "tags": [
-    "aviation/Airlines & traffic",
-    "peers/Europe"
+    "cabs/Cabs & pickups",
+    "aviation/Rules & policy",
+    "peers/India"
    ],
-   "w": "Lessors ended the leases on IndiGo's 12 Boeing 787-9s and routes such as Manchester, London and Copenhagen have gone, as the long-haul push slowed. Its Airbus A350s are now expected in 2028.",
-   "y": "Fewer IndiGo widebody flights means fewer long-haul international passengers through Indian hubs until 2028, which affects duty-free, lounge and meet & assist forecasts for BLR's international side."
+   "w": "Karnataka's transport department now requires commercial registration and yellow plates for any two-wheeler carrying paying passengers, and has warned Rapido, Ola and Uber of fines and seizures for privately registered bikes. Riders also need permits and two helmets.",
+   "y": "The rule covers app-based bike taxis across Bengaluru, so BLR's ground-transport team should check how aggregator two-wheelers serving the airport meet it."
   },
   {
-   "id": "avoltascan",
-   "t": "Avolta tests scan-and-pay shopping linked to its loyalty app in North America",
-   "u": "https://moodiedavittreport.com/avolta-connects-shopping-and-loyalty-with-scan-pay-travel-pilot-at-north-american-airports/",
+   "id": "shinsegae",
+   "t": "Shinsegae lets Vietnamese Visa holders pay in instalments at Incheon duty free",
+   "u": "https://moodiedavittreport.com/shinsegae-duty-free-visa-and-dealme-extend-cross-border-instalment-payment-service-to-incheon-airport/",
    "src": "Moodie Davitt Report",
-   "when": "7 Dec, 16:14",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2025/08/Hudson-New-York-JFK-T8-5.8.25_3.jpg",
+   "when": "8 Dec, 16:33",
+   "ap": "ICN",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Shinsegae-VISA-and-DealMe-Nanu-Pay-1.jpg",
    "tags": [
     "digital/Digital retail",
-    "retail/Operators & contracts",
-    "peers/Americas"
+    "retail/Duty free",
+    "peers/Asia Pacific"
    ],
-   "w": "Shoppers in selected stores scan a QR code to start, scan their items with the Club Avolta app, pay on the phone and show a QR receipt as they leave. The pilot will decide whether the system goes across Avolta's global network.",
-   "y": "Checkout-free shopping cuts queues at peak times; a useful model to discuss with BLR's retail operators for busy convenience and news stores."
+   "w": "With Visa and fintech DealMe, Shinsegae now offers NanuPay at Incheon: credit cardholders of five Vietnamese banks can split purchases over three to six months with no extra application. Launch offers include discounts of up to 15% and vouchers.",
+   "y": "Pay-later options aimed at one high-spending nationality are a lever BLR's duty-free operator could explore with card partners for its own top source markets."
+  },
+  {
+   "id": "homebakery",
+   "t": "Emirati café Home Bakery opens its first franchise at Dubai airport",
+   "u": "https://moodiedavittreport.com/championing-emirati-culinary-heritage-emirates-leisure-retail-launches-home-bakery-at-dubai-airport/",
+   "src": "Moodie Davitt Report",
+   "when": "8 Dec, 16:47",
+   "ap": "DXB",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Home-Bakery-ELR-7.12.26-8.jpeg",
+   "tags": [
+    "fnb/Local & regional cuisine",
+    "fnb/Cafés & coffee",
+    "peers/Middle East"
+   ],
+   "w": "Emirates Leisure Retail has opened the home-grown Emirati bakery-café at DXB, its first franchised outlet, serving its known cookies and desserts plus savoury dishes, with a take-home range for travellers.",
+   "y": "Giving a much-loved local café its first airport franchise is a sense-of-place play BLR could repeat with Bengaluru bakeries and darshinis."
+  },
+  {
+   "id": "chivasf1",
+   "t": "Chivas Regal runs Formula 1 promotions at Dubai and Abu Dhabi airports",
+   "u": "https://moodiedavittreport.com/chivas-regal-races-to-formula-1-grand-finale-at-dxb-and-abu-dhabi-airport-with-dubai-duty-free-and-lagardere/",
+   "src": "Moodie Davitt Report",
+   "when": "8 Dec, 21:18",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Chivas-Formula-1-Abu-Dhabi-Lagardere-8.12.2026-e1796744717456.jpg",
+   "tags": [
+    "retail/Liquor",
+    "ads/Sponsorships",
+    "ads/Brand campaigns",
+    "peers/Middle East"
+   ],
+   "w": "Pernod Ricard is tying its Chivas Regal–Ferrari F1 deal to twin promotions with Dubai Duty Free and Lagardère at Abu Dhabi, featuring a 16 Year Old limited edition, a draw for a signed race suit and a timed tyre-change game.",
+   "y": "Linking a whisky promotion to a big sporting moment is an easy template for BLR's liquor operator around IPL or other major events in Bengaluru."
+  },
+  {
+   "id": "skinceut",
+   "t": "SkinCeuticals opens its first concept store in Hainan, with in-store skin treatments",
+   "u": "https://moodiedavittreport.com/skinceuticals-brings-clinical-futurism-to-haitang-bay-with-china-duty-free-group/",
+   "src": "Moodie Davitt Report",
+   "when": "8 Dec, 20:13",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Skinceuticals-CDFG-Hainan-8.12.2026-5.jpeg",
+   "tags": [
+    "retail/Beauty & fragrance",
+    "digital/Digital retail",
+    "peers/Asia Pacific"
+   ],
+   "w": "L'Oréal's skincare brand has opened its first global concept store at CDFG's Haitang Bay complex in Sanya, with a skin-scanning device that suggests products and two non-invasive treatments offered on site.",
+   "y": "Beauty brands are turning stores into service counters; BLR's beauty operator could test simple skin consultations to raise dwell time and basket size."
+  },
+  {
+   "id": "extimedior",
+   "t": "Paris CDG's Extime and Dior run a Christmas trail across terminals until 4 Jan",
+   "u": "https://moodiedavittreport.com/time-among-stars-extime-partners-with-dior-for-immersive-seasonal-journey-at-paris-charles-de-gaulle-airport/",
+   "src": "Moodie Davitt Report",
+   "when": "8 Dec, 19:59",
+   "ap": "CDG",
+   "tags": [
+    "retail/Beauty & fragrance",
+    "retail/Pop-ups & experiences",
+    "ads/Brand campaigns",
+    "peers/Europe"
+   ],
+   "w": "Extime Duty Free Paris launched its 'Time Among Stars' festive campaign on 7 Dec with Parfums Christian Dior, spanning several terminals and channels with a dance show, fragrance consultations and personalised beauty services. It runs to 4 Jan.",
+   "y": "One brand partner carrying a whole-airport seasonal theme is a model for how BLR could package media, retail space and events into a single festive deal."
+  },
+  {
+   "id": "heinvs",
+   "t": "Heinemann opens a 120 sq m Victoria's Secret store in Sydney's international terminal",
+   "u": "https://moodiedavittreport.com/heinemann-oceania-reveals-new-victorias-secret-boutique-at-sydney-airport-t1/",
+   "src": "Moodie Davitt Report",
+   "when": "8 Dec, 15:15",
+   "ap": "SYD",
+   "tags": [
+    "retail/Fashion & apparel",
+    "retail/Operators & contracts",
+    "peers/Asia Pacific"
+   ],
+   "w": "The T1 boutique sells lingerie, sleepwear, fragrance and travel accessories, a year after the brand's first Sydney domestic store. It is part of a wider international-terminal makeover due to finish in mid-2027, aimed at younger travellers.",
+   "y": "Sydney is using lifestyle fashion brands to pull in Gen Z and millennial travellers, a mix question BLR faces too as T2's retail line-up matures."
+  },
+  {
+   "id": "mumkarmann",
+   "t": "Mumbai airport opens a 24-hour Karmann store selling crafts by artisans with disabilities",
+   "u": "https://www.hotelierindia.com/operations/mumbai-airport-partners-with-karmann-to-launch-inclusive-retail-outlet-at-terminal-2",
+   "src": "Hotelier India",
+   "when": "8 Dec, 14:06",
+   "ap": "BOM",
+   "india": true,
+   "tags": [
+    "retail/Local & souvenirs",
+    "peers/India"
+   ],
+   "w": "Mumbai's CSMIA opened a T2 domestic kiosk with social enterprise Karmann on 6 December. It sells garments, accessories and home textiles made from upcycled fabric by artisans with disabilities, and is open round the clock.",
+   "y": "A rival Indian hub is using a small kiosk for local, purpose-led retail; BLR could test a similar format in its local and souvenir mix."
   },
   {
    "id": "qfsyd",
@@ -202,6 +372,391 @@
    ],
    "w": "The 3,600 sq m lounge seats about 600, has the airport's first outdoor lounge terrace, a seasonal Neil Perry menu, a gelato bar, work pods and shower suites. It was due in April 2027 but opens before the Christmas peak and ahead of Qantas's non-stop flights to London and New York.",
    "y": "Outdoor space, a dessert bar and showers are what premium travellers now compare lounges on; useful benchmarks for BLR's own and airline lounges."
+  },
+  {
+   "id": "kittilalng",
+   "t": "Kittilä Airport opens a 40-seat lounge for any departing passenger on 11 Dec",
+   "u": "https://deeparrival.com/news/kittila-airport-lapland-lounge-opens-december-11-2026/",
+   "src": "Deep Arrival",
+   "when": "8 Dec, 19:08",
+   "ap": "KTT",
+   "img": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-6eea9bf245538fc61092c3ffcb19f8d0295961d5af564f5c65477ac06b9f3209-eb255a47a6da9a75.jpg",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "peers/Europe"
+   ],
+   "w": "Airpro's Lapland Lounge at Kittilä, in Finnish Lapland, opens on 11 Dec with about 40 seats, open to every departing traveller and aimed at families and leisure flyers. It will be Finland's only airport lounge outside Helsinki, with hours tied to the November–March winter peak.",
+   "y": "A small pay-in lounge that runs only for the seasonal peak is a format worth weighing for BLR's busiest seasons and its leisure and family flyers."
+  },
+  {
+   "id": "barjlounge",
+   "t": "British Airways will stop lounge access for Royal Jordanian Gold members from 4 Jan",
+   "u": "https://onemileatatime.com/news/british-airways-gives-royal-jordanian-elites-middle-finger/",
+   "src": "One Mile at a Time",
+   "when": "8 Dec, 00:09",
+   "img": "https://cdn.onemileatatime.com/wp-content/uploads/2023/12/British-Airways-Galleries-First-Lounge-London-Heathrow-9.jpeg",
+   "tags": [
+    "lounges/Airline lounges",
+    "aviation/Rules & policy",
+    "peers/Europe"
+   ],
+   "w": "From 4 Jan 2027, BA will treat Royal Jordanian's Gold members as oneworld Ruby rather than Sapphire, so they lose lounge access. BA says the status was too easy to get and was crowding its lounges.",
+   "y": "Airlines are tightening lounge entry because of crowding, so BLR lounges may see more walk-up and paid visits as alliance and status access shrinks."
+  },
+  {
+   "id": "bertaxi",
+   "t": "Berlin taxis lose access to the BER airport rank from 1 Jan",
+   "u": "https://deeparrival.com/news/ber-airport-berlin-taxis-pickup-ends-january-1-2027/",
+   "src": "Deep Arrival",
+   "when": "8 Dec, 19:40",
+   "ap": "BER",
+   "img": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-1247518be967550cd46d3cd9335cdb95429d9852ae8c9e866fbb26155aef13b8-2dcaccbb46c9d64e.jpg",
+   "tags": [
+    "cabs/Cabs & pickups",
+    "aviation/Rules & policy",
+    "peers/Europe"
+   ],
+   "w": "From 1 Jan 2027, only local Schönefeld taxis may wait at the BER rank; Berlin cabs can still collect passengers who booked ahead. Taxi demand has fallen since the express train began reaching central Berlin in about 23 minutes.",
+   "y": "A fast rail link cut demand at BER's taxi rank, an early signal of how BLR's Metro link could change cab volumes and pickup-zone planning."
+  },
+  {
+   "id": "carobotaxi",
+   "t": "California votes 5-0 to let robotaxis pick up at airports that agree",
+   "u": "https://theautowire.com/2026/12/08/california-cpuc-robotaxi-airport-pickups-5-0-vote-email-notice/",
+   "src": "The Auto Wire",
+   "when": "8 Dec, 21:45",
+   "img": "https://theautowire.com/wp-content/uploads/2026/12/waymo-jaguar-i-pace-robotaxi-california.jpg",
+   "tags": [
+    "cabs/Cabs & pickups",
+    "aviation/Rules & policy",
+    "peers/Americas"
+   ],
+   "w": "California's utilities regulator voted unanimously to allow robotaxi airport pickups under every driverless permit; an operator now only has to notify the regulator once it has the airport's consent. Airports still decide whether to allow them.",
+   "y": "Driverless cabs are reaching airport kerbs abroad, so future pickup-zone contracts at BLR may need room for new kinds of operator."
+  },
+  {
+   "id": "laxpark",
+   "t": "LAX premium parking hits $70 a day as Southern California airports raise rates",
+   "u": "https://www.latimes.com/travel/story/2026-12-08/cheapest-parking-lots-lax-burbank-socal-airport",
+   "src": "Los Angeles Times",
+   "when": "~8 Dec",
+   "ap": "LAX",
+   "img": "https://ca-times.brightspotcdn.com/dims4/default/bce355c/2147483647/strip/true/crop/3500x1838+0+248/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fcd%2Fa1%2F6e7f1f4444eba7990006cc4cc796%2F1574148-tr-burbank-iairport-new-terminal-opens-01-mjc.jpg",
+   "tags": [
+    "cabs/Car parking",
+    "peers/Americas"
+   ],
+   "w": "LAX premium parking now reaches $70 a day, level with San Diego as the joint fifth-priciest in the US. Burbank's self-park rates are up 44% since early 2024, and Long Beach and Orange County have also raised prices, pushing some travellers to ride-hailing.",
+   "y": "Steep parking rises abroad show both the revenue gain and the risk of losing drivers to cabs, a balance BLR's parking pricing also has to manage."
+  },
+  {
+   "id": "skbtravizo",
+   "t": "Saint Kitts airport doubles border capacity with walk-through face corridors",
+   "u": "https://www.biometricupdate.com/202612/travizory-doubles-biometric-corridor-capacity-at-saint-kitts-airport",
+   "src": "Biometric Update",
+   "when": "9 Dec, 00:49",
+   "ap": "SKB",
+   "img": "https://d1sr9z1pdl3mb7.cloudfront.net/wp-content/uploads/2026/12/08141755/stkitts-travizory-biometric-corridor-scaled.png",
+   "tags": [
+    "digital/Biometrics & fast processing",
+    "peers/Americas"
+   ],
+   "w": "Travizory has installed two walk-through face corridors at the island's main airport that clear a 300-passenger flight in under five minutes, in about 80% less space than eGates. Average queues are down 90%.",
+   "y": "Walk-through corridors take far less floor space than eGates, space that could go to retail or F&B, a point for BLR's biometric and layout plans."
+  },
+  {
+   "id": "mnlegates",
+   "t": "Manila opens its 78 immigration eGates to most Filipino travellers before Christmas",
+   "u": "https://theglobalfilipinomagazine.com/naia-opens-its-automated-immigration-gates-to-more-filipino-travelers-ahead-of-the-holidays/",
+   "src": "The Global Filipino Magazine",
+   "when": "8 Dec, 12:40",
+   "ap": "MNL",
+   "img": "https://theglobalfilipinomagazine.com/wp-content/uploads/2026/12/Naia-2October2024.jpg",
+   "tags": [
+    "digital/Biometrics & fast processing",
+    "peers/Asia Pacific"
+   ],
+   "w": "From 8 Dec, NAIA's eGates are open to Filipino adults who have travelled abroad before, not only overseas workers. It now has 78 lanes (18 at T1, 60 at T3), each clearing a traveller in under 20 seconds.",
+   "y": "Who qualifies matters as much as how many gates there are, a point for BLR as its fast-track immigration and Digi Yatra international trials grow."
+  },
+  {
+   "id": "mjdaisyv",
+   "t": "Marc Jacobs launches four Daisy Violet limited editions, Asia Pacific first",
+   "u": "https://www.trbusiness.com/regional-news/international/marc-jacobs-rolls-out-daisy-violet-limited-editions-in-travel-retail/286495",
+   "src": "TRBusiness",
+   "when": "8 Dec, 22:15",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Daisy-Marc-Jacobs-1000.png",
+   "tags": [
+    "retail/Beauty & fragrance",
+    "peers/Asia Pacific"
+   ],
+   "w": "Marc Jacobs is rolling out four limited-edition Daisy Violet scents in matte violet bottles. They reach Asia Pacific travel retail in December, before Europe and the Americas in January 2027, in 50ml and 75ml sizes.",
+   "y": "Asia Pacific gets these first, so BLR's beauty operator could ask for an early listing and a festive-season gondola."
+  },
+  {
+   "id": "skiigrowth",
+   "t": "SK-II targets a top-three prestige skincare spot after 12% sales growth",
+   "u": "https://www.trbusiness.com/channel-news/other-stores/sk-ii-doubles-down-on-ambitions-to-outpace-the-market/286483",
+   "src": "TRBusiness",
+   "when": "8 Dec, 07:46",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/SK-II-Facial-Treatment-Serum.jpg",
+   "tags": [
+    "retail/Beauty & fragrance",
+    "retail/Sales & performance"
+   ],
+   "w": "P&G's SK-II grew global sales 12% in FY26, with 13% growth in China and Japan and 28% in South Korea. It says its travel retail traffic and conversion beat the prestige skincare market, and it is launching a new serum and partner exclusives.",
+   "y": "A fast-growing skincare brand pushing exclusives is a useful name for BLR's beauty range reviews with the duty-free operator."
+  },
+  {
+   "id": "legobos",
+   "t": "LEGO opens its first airport store at Boston Logan Terminal C",
+   "u": "https://www.yahoo.com/news/articles/lego-opens-gates-store-boston-201656137.html",
+   "src": "MassLive",
+   "when": "~9 Dec",
+   "ap": "BOS",
+   "img": "https://s.yimg.com/lo/mysterio/api/74a0dd47a894d02c5f531e71e7a50acd82b695d5b779cc3d5a1a0b5cecb28a4f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmasslive_articles_390%2Feeaf14f7d04668687fbe2e20dfe1952b.jpg",
+   "tags": [
+    "retail/Confectionery & gifts",
+    "retail/Pop-ups & experiences",
+    "peers/Americas"
+   ],
+   "w": "LEGO has opened an airside store in Boston Logan's Terminal C, stocking popular sets such as NINJAGO and Harry Potter. It is the brand's sixth store in the Boston area.",
+   "y": "Toy brands taking their own airport stores shows demand for family gifting, worth noting when planning BLR's kids and gifts category."
+  },
+  {
+   "id": "pdoohprem",
+   "t": "Programmatic DOOH costs 15–35% more; Indian advertisers want proof it works",
+   "u": "https://www.exchange4media.com/out-of-home-news/with-a-potential-15-35-pricing-premium-can-programmatic-dooh-win-bigger-advertiser-budgets-161095.html",
+   "src": "exchange4media",
+   "when": "8 Dec, 09:17",
+   "india": true,
+   "tags": [
+    "ads/Airport media"
+   ],
+   "w": "Industry voices say programmatic digital out-of-home in India costs 15–35% more than conventional buys and needs high minimum spends, while weak measurement holds budgets back. More screens at airports and malls should still grow the market.",
+   "y": "For BLR's digital screens, a premium will only stick if audience and attribution data is credible, so measurement should be part of any programmatic offer."
+  },
+  {
+   "id": "upoohair",
+   "t": "Uttar Pradesh outdoor media shifts to airports, Metro and digital",
+   "u": "https://www.media4growth.com/ooh-industry/insights/uttar-pradeshs-ooh-market-is-looking-beyond-conventional-roadside-media-87865",
+   "src": "Media4Growth",
+   "when": "8 Dec, 14:56",
+   "india": true,
+   "tags": [
+    "ads/Airport media"
+   ],
+   "w": "A Lucknow media owner with 1,000+ sites and ad rights at several airports says demand for digital, Metro and airport formats is rising beyond roadside hoardings, though uneven local rules remain the main obstacle.",
+   "y": "Airport media demand is spreading to tier-2 markets, widening the advertiser pool but also the competition for national brand budgets that BLR courts."
+  },
+  {
+   "id": "a6eqrloyal",
+   "t": "IndiGo and Qatar Airways link their loyalty programmes",
+   "u": "https://economictimes.indiatimes.com/nri/latest-updates/indigo-and-qatar-airways-launch-loyalty-programme-partnership-allow-members-to-earn-travel-rewards-across-networks/articleshow/136560928.cms",
+   "src": "The Economic Times",
+   "when": "~8 Dec",
+   "india": true,
+   "tags": [
+    "aviation/Airlines & traffic",
+    "meet/Memberships & bundles"
+   ],
+   "w": "IndiGo BluChip members can now earn on Qatar Airways flights and Privilege Club members can collect Avios on IndiGo, across 95+ Indian and 170 global destinations. It is BluChip's first tie-up with another airline's scheme.",
+   "y": "Wider frequent-flyer cross-earning could be a hook for co-branded lounge, fast-track or retail offers aimed at IndiGo and Qatar loyalty members at BLR."
+  },
+  {
+   "id": "ai350k",
+   "t": "Air India takes its first Airbus A350-1000",
+   "u": "https://www.airdatanews.com/air-india-prepares-to-receive-its-first-airbus-a350-1000/",
+   "src": "Air Data News",
+   "when": "8 Dec, 21:19",
+   "india": true,
+   "img": "https://www.airdatanews.com/uploads/aviation/2026/12/air-india-airbus-a350-1000-vt-jrp-at-toulouse-airport-december-2026-1081s8nm.webp",
+   "tags": [
+    "aviation/Airlines & traffic"
+   ],
+   "w": "The jet was due to fly Toulouse–Delhi on 8–9 Dec, joining six A350-900s in a 167-aircraft fleet. Air India plans the larger variant for future ultra-long-haul North America flying.",
+   "y": "Bigger widebodies mean larger premium cabins; worth tracking which Indian hubs get them, as premium-heavy flights drive lounge and luxury retail spend."
+  },
+  {
+   "id": "aigauhub",
+   "t": "Air India links Guwahati to 14 global cities via Delhi on one ticket",
+   "u": "https://travel.economictimes.indiatimes.com/news/aviation/domestic/air-india-launches-easy-connect-from-guwahati-links-northeast-to-14-global-destinations/136520157",
+   "src": "ET TravelWorld",
+   "when": "8 Dec, 00:35",
+   "ap": "GAU",
+   "india": true,
+   "tags": [
+    "aviation/Airlines & traffic",
+    "peers/India"
+   ],
+   "w": "Since 6 Dec, Air India's Easy Connect lets Guwahati passengers book through to 14 international points such as New York, London and Sydney via Delhi, with bags checked through. Guwahati is the fourth Indian city in the scheme.",
+   "y": "Through-ticketed domestic feed into Delhi competes for the same international travellers BLR wants; watch whether similar products route southern flyers away from Bengaluru's long-haul flights."
+  },
+  {
+   "id": "nmicargo",
+   "t": "Supreme Court plea seeks a probe into Navi Mumbai cargo disruption",
+   "u": "https://www.thehindu.com/news/cities/mumbai/pil-in-supreme-court-seeks-probe-into-disruption-of-international-cargo-operations-at-navi-mumbai-airport/article71790688.ece",
+   "src": "The Hindu",
+   "when": "8 Dec, 14:49",
+   "ap": "NMI",
+   "india": true,
+   "tags": [
+    "peers/India",
+    "aviation/Operations"
+   ],
+   "w": "A PIL filed on 7 Dec asks for an expert panel to check Navi Mumbai's readiness for international freighters after cargo moved there from Mumbai on 1 Aug. It cites handling gaps, staff shortfalls and customs delays.",
+   "y": "Moving traffic to a new airport before back-end systems are ready carries real reputational risk, a lesson for any phased move into new terminal space."
+  },
+  {
+   "id": "sinbagdel",
+   "t": "Changi launches same-day bag delivery from plane to hotel",
+   "u": "https://milelion.com/2026/12/08/changi-airport-launches-arrive-go-baggage-delivery-service/",
+   "src": "The MileLion",
+   "when": "8 Dec, 09:32",
+   "ap": "SIN",
+   "img": "https://milelion.com/wp-content/uploads/2026/12/arrive-and-go.jpg",
+   "tags": [
+    "digital/Passenger tech & experience",
+    "meet/VIP & concierge",
+    "peers/Asia Pacific"
+   ],
+   "w": "Arrive & Go lets arrivals landing between 5am and 1.30pm skip the belt and have bags delivered to 120+ partner hotels the same day for S$30–42 a bag, booked at check-in by uploading a photo of the bag and tag.",
+   "y": "A paid, app-booked arrivals service like this is a ready template to bundle with BLR's meet & assist, porter and cab offers."
+  },
+  {
+   "id": "phlnewfood",
+   "t": "Philadelphia airport adds Paris Baguette, Dos Toros and a kosher-halal market",
+   "u": "https://957benfm.com/2026/12/07/philadelphia-international-airport-adds-new-dining-retail-spots/",
+   "src": "95.7 BEN FM",
+   "when": "7 Dec, 23:39",
+   "ap": "PHL",
+   "img": "https://957benfm.com/uploads/2026/12/53297761348_db5dc10792_k.jpg?auto=webp&width=2000&height=1333",
+   "tags": [
+    "fnb/Dining & food halls",
+    "fnb/Quick service & food to go",
+    "fnb/Local & regional cuisine",
+    "peers/Americas"
+   ],
+   "w": "PHL has added Paris Baguette, Lafayette's Creole Kitchen, Dos Toros (its first in Pennsylvania), Pretzels & Pints and the Penn's Landing Market. It also opened what it calls the first fully kosher and halal grab-and-go shop at a US airport.",
+   "y": "A certified dietary grab-and-go shop is a gap worth checking in BLR's F&B mix, alongside local-origin brands."
+  },
+  {
+   "id": "seastarbux",
+   "t": "Sea-Tac to lose two Starbucks as local Anchorhead Coffee wins the space",
+   "u": "https://thecoconutmama.com/starbucks-losing-half-its-sea-tac-airport-locations-as-concession-contracts-change/",
+   "src": "The Coconut Mama",
+   "when": "7 Dec, 12:32",
+   "ap": "SEA",
+   "img": "https://thecoconutmama.com/wp-content/uploads/2024/12/Seattle-WA-scaled.jpg",
+   "tags": [
+    "fnb/Cafés & coffee",
+    "fnb/Operators & contracts",
+    "peers/Americas"
+   ],
+   "w": "The HMSHost-run Starbucks in Sea-Tac's Terminal A will close between 31 Dec and 13 Jan after a tender gave the unit to local roaster Anchorhead Coffee. A Concourse C Starbucks is also closing, leaving the airport with two.",
+   "y": "Global coffee brands are losing re-tenders to local roasters, useful context for BLR's next café concession round."
+  },
+  {
+   "id": "chspark",
+   "t": "Charleston airport raises parking rates from 1 Jan to help fund a $348m garage",
+   "u": "https://www.counton2.com/news/local-news/new-parking-rates-take-effect-at-charleston-international-airport-on-jan-1/",
+   "src": "WCBD News 2",
+   "when": "7 Dec, 21:06",
+   "ap": "CHS",
+   "img": "https://www.counton2.com/wp-content/uploads/sites/7/2025/04/CHSAirport1.Burns_.jpg?w=1280",
+   "tags": [
+    "cabs/Car parking",
+    "peers/Americas"
+   ],
+   "w": "From 1 Jan 2027, Charleston's daily rates will be $35 valet, $25 priority, $20 garage and $15 economy. The rise helps pay for a six-level garage adding 5,000+ public and 2,000 rental-car spaces, due in autumn 2027.",
+   "y": "A clear four-tier daily price ladder tied to new capacity is a useful benchmark against BLR's own parking tiers."
+  },
+  {
+   "id": "faresup",
+   "t": "Centre asks airlines to add seats on routes where fares are spiking",
+   "u": "https://travelworldonline.in/centre-urges-airlines-to-add-capacity-on-high-demand-routes-amid-rising-airfares/",
+   "src": "Travel World Online",
+   "when": "7 Dec, 05:49",
+   "india": true,
+   "tags": [
+    "aviation/Rules & policy",
+    "aviation/Airlines & traffic"
+   ],
+   "w": "The aviation minister said demand, airline disruptions and costlier jet fuel are pushing fares up, and the ministry is pressing carriers to add capacity. A revised funding model is also planned to revive shrinking UDAN regional flights.",
+   "y": "High fares and cancellations tend to trim discretionary flyers, so short-term retail and F&B forecasts should allow for softer domestic volumes until capacity returns."
+  },
+  {
+   "id": "nmit2merge",
+   "t": "Navi Mumbai merges two planned terminals into one 50m-passenger T2",
+   "u": "https://swarajyamag.com/news-brief/navi-mumbai-airport-merges-two-planned-terminals-into-one-50-million-capacity-hub-for-global-flights",
+   "src": "Swarajya",
+   "when": "~6 Dec",
+   "ap": "NMI",
+   "india": true,
+   "img": "https://swarajya.gumlet.io/swarajya/2025-10-08/h0fzwny0/P1324774271-1.jpg?w=600&h=315&format=jpg",
+   "tags": [
+    "peers/India",
+    "retail/Tenders & new terminals"
+   ],
+   "w": "Navi Mumbai's revised masterplan replaces separate T2 (30m) and T3 (20m) projects with a single international-focused 50m-capacity Terminal 2, taking total capacity to 70m. Work, including a second runway, is due to begin from late 2027.",
+   "y": "A large new international terminal in Mumbai will bring a wave of retail, F&B and media tenders competing with BLR for the same brands and operators."
+  },
+  {
+   "id": "noidagrow",
+   "t": "Noida airport grows to 16 destinations and eyes international flights in early 2027",
+   "u": "https://www.bignewsnetwork.com/news/279486914/up-noida-international-airport-witnessing-steady-growth-in-its-operations-says-airport-vice-chairman-christoph-schnellmann",
+   "src": "Big News Network (ANI)",
+   "when": "~6 Dec",
+   "ap": "DXN",
+   "india": true,
+   "tags": [
+    "peers/India"
+   ],
+   "w": "Six months after opening on 15 Jun, the 12m-capacity airport at Jewar serves 16 destinations with about 40 movements a day, up from five destinations at launch. It plans international operations early next year.",
+   "y": "A slow, domestic-first ramp-up is a useful benchmark for how quickly new Indian terminals fill their commercial space."
+  },
+  {
+   "id": "nagudf",
+   "t": "Nagpur keeps its ₹782 user fee under AERA's interim order",
+   "u": "https://www.freepressjournal.in/mumbai/nagpur-airport-retains-782-udf-under-interim-aera-order-domestic-flyers-pay-more-than-mumbai-navi-mumbai",
+   "src": "Free Press Journal",
+   "when": "5 Dec, 19:54",
+   "ap": "NAG",
+   "india": true,
+   "tags": [
+    "aviation/Rules & policy",
+    "peers/India"
+   ],
+   "w": "AERA's 4 Dec ad-hoc order lets Nagpur keep charging ₹782 per departing passenger until 31 Mar 2027 or until final tariffs are set, above Navi Mumbai's ₹620 and Mumbai's ₹175 for domestic flyers. The order also covers parking charges.",
+   "y": "Interim orders show how AERA is treating user fees and parking charges at private airports, a benchmark for BLR's own tariff discussions."
+  },
+  {
+   "id": "uaecorrid",
+   "t": "UAE airports roll out walk-through biometric immigration",
+   "u": "https://gulfnews.com/living-in-uae/visa-immigration/uae-airport-gate-free-immigration-passport-control-explained-1.500770964",
+   "src": "Gulf News",
+   "when": "~5 Dec",
+   "tags": [
+    "digital/Biometrics & fast processing",
+    "peers/Middle East"
+   ],
+   "w": "Abu Dhabi's Zayed International has a Smart Corridor that clears departing passengers as they walk through, while Dubai's Red Carpet corridor averages about 3.4 seconds per traveller. Dubai is also trialling mobile checks by officers anywhere in the terminal.",
+   "y": "Faster border clearance turns queue time into airside dwell time, which is where retail, F&B and lounge revenue is earned."
+  },
+  {
+   "id": "avoltascan",
+   "t": "Avolta tests scan-and-pay shopping linked to its loyalty app in North America",
+   "u": "https://moodiedavittreport.com/avolta-connects-shopping-and-loyalty-with-scan-pay-travel-pilot-at-north-american-airports/",
+   "src": "Moodie Davitt Report",
+   "when": "7 Dec, 16:14",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2025/08/Hudson-New-York-JFK-T8-5.8.25_3.jpg",
+   "tags": [
+    "digital/Digital retail",
+    "retail/Operators & contracts",
+    "peers/Americas"
+   ],
+   "w": "Shoppers in selected stores scan a QR code to start, scan their items with the Club Avolta app, pay on the phone and show a QR receipt as they leave. The pilot will decide whether the system goes across Avolta's global network.",
+   "y": "Checkout-free shopping cuts queues at peak times; a useful model to discuss with BLR's retail operators for busy convenience and news stores."
   },
   {
    "id": "jcdwsi",
@@ -236,6 +791,21 @@
    "y": "A low-cost seasonal film built on familiar mascots and click-and-collect shows how BLR could promote pre-order shopping to holiday travellers."
   },
   {
+   "id": "indigointl",
+   "t": "IndiGo has cut ten overseas destinations this year and handed back its 787s",
+   "u": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/",
+   "src": "Air Data News",
+   "when": "7 Dec, 20:31",
+   "india": true,
+   "img": "https://www.airdatanews.com/uploads/aviation/2024/04/indigo-a350-900-renderings-airbus-pcyexkc.webp",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "peers/Europe"
+   ],
+   "w": "Lessors ended the leases on IndiGo's 12 Boeing 787-9s and routes such as Manchester, London and Copenhagen have gone, as the long-haul push slowed. Its Airbus A350s are now expected in 2028.",
+   "y": "Fewer IndiGo widebody flights means fewer long-haul international passengers through Indian hubs until 2028, which affects duty-free, lounge and meet & assist forecasts for BLR's international side."
+  },
+  {
    "id": "gmrhyd",
    "t": "GMR plans to more than double Hyderabad airport to 77 million passengers by 2030",
    "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/gmr-plans-to-more-than-double-hyderabad-airport-capacity-to-77-million-by-2030/articleshow/136521125.cms",
@@ -253,510 +823,175 @@
    "y": "Hyderabad is BLR's nearest big rival for South Indian traffic and brands; a new terminal there will compete for the same retail and F&B operators and advertisers."
   },
   {
-   "id": "ixetaxi",
-   "t": "Mangaluru taxi operators strike today and plan to boycott airport trips from 9 December",
-   "u": "https://timesofindia.indiatimes.com/city/bengaluru/taxi-tourist-vehicle-operators-to-halt-services-in-dakshina-kannada-udupi-on-dec-8-mangaluru-airport-trips-to-be-boycotted-from-dec-9/articleshow/136505904.cms",
-   "src": "The Times of India",
-   "when": "6 Dec, 23:33",
-   "ap": "IXE",
-   "india": true,
-   "tags": [
-    "cabs/Cabs & pickups",
-    "cabs/Car parking",
-    "peers/India"
-   ],
-   "w": "Taxi and tourist-vehicle operators in Dakshina Kannada and Udupi are shutting down on Tuesday and plan an open-ended boycott of airport trips from Wednesday. A free eight-minute pickup window agreed after November protests lasted only a week before the airport brought back its fees on 1 December; operators say commercial taxis are treated worse than private cars.",
-   "y": "Shows how quickly pickup-fee disputes turn into service boycotts; worth having a dialogue plan with BLR's taxi associations before any change to forecourt charges."
-  },
-  {
-   "id": "srinagar",
-   "t": "Srinagar airport makes pickup and drop-off free for private cars",
-   "u": "https://kashmirobserver.net/2026/12/07/srinagar-airport-allows-free-pick-up-and-drop-off-for-private-vehicles/",
-   "src": "Kashmir Observer",
-   "when": "7 Dec, 23:11",
-   "ap": "SXR",
-   "india": true,
-   "img": "https://media.kashmirobserver.net/wp-content/uploads/2026/12/07163711/Srinagar-Airport-Pickup-Charges.jpg",
-   "tags": [
-    "cabs/Car parking",
-    "cabs/Cabs & pickups",
-    "peers/India"
-   ],
-   "w": "Under AAI's revised policy, private vehicles pay nothing to drop off or pick up if they stay out of the car park. Commercial vehicles still drop off free but pay ₹120 to pick up, and the car park keeps its normal charges.",
-   "y": "Another Indian airport easing forecourt fees under public pressure; a reference point if BLR's pickup charges come under review."
-  },
-  {
-   "id": "hubspoke",
-   "t": "Hyderabad and Chennai named as India's next international hubs after Delhi and Mumbai",
-   "u": "https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece",
-   "src": "The Hindu",
-   "when": "6 Dec, 21:16",
-   "india": true,
-   "tags": [
-    "aviation/Rules & policy",
-    "aviation/Airlines & traffic",
-    "peers/India"
-   ],
-   "w": "Launching Guwahati as the fourth hub-and-spoke airport, the civil aviation minister said Hyderabad and Chennai will be prepared as the next hubs for southern Tier-II and Tier-III cities. He also said the Centre is pressing airlines to add capacity on routes where fares have surged.",
-   "y": "BLR was not named among the next southern hubs, so the team should watch whether transfer traffic and the duty-free and lounge spend that comes with it shifts to Hyderabad and Chennai."
-  },
-  {
-   "id": "unwto",
-   "t": "International tourist arrivals rose 1.3% in the first nine months of 2026",
-   "u": "https://moodiedavittreport.com/international-tourist-arrivals-rise-1-3-in-first-nine-months-of-2026-despite-geopolitical-headwinds/",
-   "src": "Moodie Davitt Report",
-   "when": "7 Dec, 23:14",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Heathrow-arrivals-7.12.26.png",
-   "tags": [
-    "aviation/Airlines & traffic",
-    "retail/Sales & performance"
-   ],
-   "w": "About 1.2 billion international trips were made, with Africa up 4% and Europe up 3%, while the Middle East fell 14.8%. Visitor spending rose strongly in markets such as South Korea (+32%) and Malaysia (+20%).",
-   "y": "Slow volume growth but rising spend per visitor supports pushing value per passenger at BLR rather than counting on traffic alone."
-  },
-  {
-   "id": "6eriyadh",
-   "t": "IndiGo keeps Riyadh and Dammam flights suspended to 31 December",
-   "u": "https://gulfnews.com/business/aviation/indigo-suspends-riyadh-dammam-flights-until-december-31-1.500774524",
-   "src": "Gulf News",
-   "when": "7 Dec, ~20:30",
-   "india": true,
-   "img": "https://media.assettype.com/gulfnews%2F2026-12-07%2Fxbmfc1v6%2Fgulfnews2024-11-29vtaguaa4190930indigo16d80ccff09originalratio.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "tags": [
-    "aviation/Airlines & traffic",
-    "aviation/Operations",
-    "peers/Middle East"
-   ],
-   "w": "The airline cited the security situation after Houthi attacks on Saudi Arabia and is offering refunds or rebooking.",
-   "y": "Saudi flights carry many Gulf workers who buy liquor, confectionery and gifts; expect softer Gulf-bound duty-free and F&B sales from BLR until the routes return."
-  },
-  {
-   "id": "gateescape",
-   "t": "Dallas Fort Worth gets bookable private work and gaming pods, no lounge status needed",
-   "u": "https://www.afar.com/magazine/gate-escape-private-rental-spaces-open-at-dallas-airport",
-   "src": "AFAR",
-   "when": "7 Dec, 22:56",
-   "ap": "DFW",
-   "img": "https://afar.brightspotcdn.com/dims4/default/101e6a4/2147483647/strip/true/crop/2048x1024+0+256/resize/1440x720!/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F4b%2Faf%2Fa713ceb34a7db30d1de29012fa74%2Fgate-escape-dfw-01-storefront.jpg",
-   "tags": [
-    "lounges/Airport & independent lounges",
-    "digital/Passenger tech & experience",
-    "peers/Americas"
-   ],
-   "w": "Gate Escape's first site, in Terminal A, rents pods from 30 minutes ($20), one hour ($35) or all day ($50), with dual monitors, noise-cancelling headphones, 100+ video games and streaming. Food is extra and more US airports are planned.",
-   "y": "Pay-by-the-hour pods sell quiet space to passengers who would never buy a lounge pass; a possible format for unused corners of BLR's terminals."
-  },
-  {
-   "id": "ppgyul",
-   "t": "Plaza Premium and Desjardins reopen their co-branded lounge at Montréal",
-   "u": "https://www.airportxnews.com/ppg-and-desjardins-group-open-yul-lounge/",
-   "src": "Airport Experience News",
-   "when": "7 Dec, 22:53",
-   "ap": "YUL",
-   "img": "https://www.airportxnews.com/wp-content/uploads/2026/12/PPG-x-Desjardins-Imagery-2-scaled.jpg",
-   "tags": [
-    "lounges/Airport & independent lounges",
-    "meet/Memberships & bundles",
-    "peers/Americas"
-   ],
-   "w": "The relocated, larger lounge at Montréal–Trudeau has runway views, a buffet and work areas, and opens from 4 am to 8 pm daily.",
-   "y": "A bank paying to put its name on a lounge is a co-branding route BLR could offer card issuers alongside access deals."
-  },
-  {
-   "id": "wealthsimple",
-   "t": "Wealthsimple opens a free lounge for all US-bound travellers at Toronto's city airport",
-   "u": "https://www.gtrmag.com/blog/wealthsimple-opens-redesigned-lounge-at-billy-bishop-toronto-city-airport",
-   "src": "Global Travel Retail Magazine",
-   "when": "8 Dec, ~03:45",
-   "ap": "YTZ",
-   "img": "https://cdn.prod.website-files.com/67784aa41ac6cc156a9cea08/6b172da44bc73ad41a2d024f_Lounge.jpg",
-   "tags": [
-    "lounges/Airport & independent lounges",
-    "ads/Sponsorships",
-    "peers/Americas"
-   ],
-   "w": "The 2,500 sq ft transborder lounge at Billy Bishop needs no membership and offers coffee, chocolate, charging points and Wi-Fi. It is part of a three-year deal with operator Nieuport Aviation, and a card kiosk is planned.",
-   "y": "A brand-funded free lounge is really a sponsorship sale; a format BLR could pitch to fintech and banking advertisers for a gate area."
-  },
-  {
-   "id": "bagglmg",
-   "t": "BA adds Heathrow arrivals meet-and-greet for top-tier members; Priority Pass visit fee rises",
-   "u": "https://www.turningleftforless.com/news-bas-new-heathrow-vip-perk-for-ggl-members-the-end-of-unlimited-priority-pass-access-hiltons-new-diamond-status-tracker/",
-   "src": "Turning Left For Less",
-   "when": "5 Dec, 01:50",
-   "ap": "LHR",
-   "img": "https://www.turningleftforless.com/wp-content/uploads/2023/01/Heathrow-.jpg",
-   "tags": [
-    "meet/Meet & greet",
-    "meet/VIP & concierge",
-    "meet/Memberships & bundles",
-    "peers/Europe"
-   ],
-   "w": "BA Gold Guest List members can now be met on arrival and driven onward in a premium car, without pre-booking, if their membership number is on the booking; companions are not covered. Separately, Priority Pass will raise its charge for paid lounge visits from £24 to £28 from 6 January 2027.",
-   "y": "Airlines are bundling arrival meet-and-greet into elite status, and membership lounge access is getting dearer; both shape demand and pricing for BLR's meet & assist and lounge passes."
-  },
-  {
-   "id": "kraken",
-   "t": "The Kraken rum takes over a Berlin airport display as Proximo plans a bigger 2027",
-   "u": "https://www.trbusiness.com/regional-news/international/proximo-spirits-sets-sights-on-kraken-growth-in-gtr/286471",
-   "src": "TRBusiness",
-   "when": "7 Dec, 20:47",
-   "ap": "BER",
-   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/The-Kraken-1000.png",
-   "tags": [
-    "retail/Liquor",
-    "retail/Pop-ups & experiences",
-    "peers/Europe"
-   ],
-   "w": "With Gebr. Heinemann, Proximo is running a two-month, sea-themed display for Kraken Black Cherry at Berlin Brandenburg, aimed at younger legal-age drinkers, as groundwork for more launches and theatrical retail next year.",
-   "y": "Spirits brands are funding eye-catching displays to reach Gen Z; BLR's liquor partners could be asked for similar co-funded activations."
-  },
-  {
-   "id": "elchainan",
-   "t": "Estée Lauder brands bring skin consultations and colour analysis to Hainan duty free",
-   "u": "https://www.trbusiness.com/regional-news/asia-pacific/estee-lauder-companies-strengthens-hainan-presence/286446",
-   "src": "TRBusiness",
-   "when": "7 Dec, 16:04",
-   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Estee-Lauder-Hainan-1000-3.png",
-   "tags": [
-    "retail/Beauty & fragrance",
-    "digital/Digital retail",
-    "peers/Asia Pacific"
-   ],
-   "w": "Working with China Duty Free Group and others, the group launched new Estée Lauder and La Mer products, offered personal skin consultations, Clinique skin diagnostics, digital colour analysis and festive gifting from Tom Ford and Jo Malone.",
-   "y": "Consultations and diagnostics give shoppers a reason to stop and spend longer; ideas for BLR's beauty spaces in the international departures area."
-  },
-  {
-   "id": "beluga",
-   "t": "Beluga releases a Dubai-skyline vodka edition only for Dubai Duty Free",
-   "u": "https://moodiedavittreport.com/beluga-vodka-launches-dubai-duty-free-exclusive-brings-transatlantic-racing-to-vienna-with-gebr-heinemann/",
-   "src": "Moodie Davitt Report",
-   "when": "7 Dec, 09:29",
-   "ap": "DXB",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/11/Beluga-Caviar-DXB-Dubai-Duty-Free-27.11.2026-e1795798246374.jpg",
-   "tags": [
-    "retail/Liquor",
-    "retail/Duty free",
-    "peers/Middle East"
-   ],
-   "w": "The limited Noble Voyage edition was backed by a November promotion timed for Diwali; the brand also ran a sailing-themed activation in Vienna with Gebr. Heinemann.",
-   "y": "A Diwali-timed exclusive at Dubai shows brands chasing Indian travellers abroad; BLR could ask liquor partners for India-gateway exclusives around festivals."
-  },
-  {
-   "id": "twg",
-   "t": "TWG Tea opens its largest store and first tea museum at Changi",
-   "u": "https://insideretail.asia/2026/12/07/maranda-barnes-on-twgs-largest-flagship-and-first-tea-museum-at-changi-airport/",
-   "src": "Inside Retail Asia",
-   "when": "7 Dec, 08:21",
-   "ap": "SIN",
-   "img": "https://insideretail.asia/wp-content/uploads/2026/12/TWG-Tea-Gallery-at-Changi-Airport-Terminal-3-1.jpg",
-   "tags": [
-    "retail/Local & souvenirs",
-    "fnb/Cafés & coffee",
-    "retail/Pop-ups & experiences",
-    "peers/Asia Pacific"
-   ],
-   "w": "The Singapore tea brand's new T3 flagship pairs shopping with a museum space, part of a push to give shoppers an experience that brings them back rather than just a product.",
-   "y": "A home-grown brand using the airport as its flagship stage is a model for Karnataka coffee, silk or sandalwood brands at BLR."
-  },
-  {
-   "id": "klia",
-   "t": "Kuala Lumpur airport expects 5.5 million passengers over the year-end holidays",
-   "u": "https://www.malaymail.com/news/malaysia/2026/12/07/klia-braces-for-55-million-passengers-over-year-end-holidays-flags-dec-18-19-as-busiest-days/246274",
-   "src": "Malay Mail",
-   "when": "7 Dec, 07:48",
-   "ap": "KUL",
-   "img": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378433.webp",
-   "tags": [
-    "peers/Asia Pacific",
-    "aviation/Operations",
-    "cabs/Car parking"
-   ],
-   "w": "From 3 December to 3 January KLIA expects about 180,000 passengers a day, with 18 and 19 December the busiest (64,000 and 45,000 departures). Travellers are told to use public transport or pre-book parking; more check-in counters and automated lanes are being added.",
-   "y": "A reminder to publish BLR's own peak days early and push pre-booked parking and pickups before the Christmas rush."
-  },
-  {
-   "id": "fatpass",
-   "t": "Fresno airport will let non-flyers through security to shop and eat with a free pass",
-   "u": "https://www.fresnobee.com/news/local/article318405482.html",
-   "src": "The Fresno Bee",
-   "when": "7 Dec, 22:19",
-   "ap": "FAT",
-   "img": "https://www.fresnobee.com/public/latest-news/sl82hh/picture314310654/alternates/LANDSCAPE_1200/FRS_Fresnoairportexpansion_03.JPG",
-   "tags": [
-    "digital/Passenger tech & experience",
-    "fnb/Dining & food halls",
-    "retail/Sales & performance",
-    "peers/Americas"
-   ],
-   "w": "FATPass is free but needs an online application and a background check; holders go through normal TSA screening with ID. It is in a soft launch, the first time since 2001 that non-ticketed visitors can go airside there.",
-   "y": "Opening airside shops to locals is one way to add footfall; Indian security rules make it unlikely at BLR, but it supports landside retail for meeters and greeters."
-  },
-  {
-   "id": "dxbbio",
-   "t": "Dubai Airports aims for passport-free travel within five years",
-   "u": "https://www.onmanorama.com/travel/travel-news/2026/12/07/dubai-passport-free-travel-plan.html",
-   "src": "Onmanorama",
-   "when": "7 Dec",
-   "ap": "DXB",
-   "tags": [
-    "digital/Biometrics & fast processing",
-    "peers/Middle East"
-   ],
-   "w": "Passengers would check in and cross the border using face recognition and a digital identity instead of documents, cutting queues; Dubai is also building Al Maktoum up to 260 million passengers a year.",
-   "y": "Faster processing frees passenger time for shopping and dining; BLR's Digi Yatra work is on the same path."
-  },
-  {
-   "id": "lyftbos",
-   "t": "Lyft starts $10 flat-fare airport shuttles to Boston Logan",
-   "u": "https://www.masslive.com/boston/2026/12/lyft-launches-10-flat-fee-shuttle-service-to-logan-airport.html",
-   "src": "MassLive",
-   "when": "~7 Dec",
-   "ap": "BOS",
-   "tags": [
-    "cabs/Cabs & pickups",
-    "peers/Americas"
-   ],
-   "w": "14-seat vans run from fixed stops in Cambridge and Somerville with no surge pricing; riders can book up to six seats in the app. The shuttles, like Uber's, came from a deal with Massport to avoid a big ride-hailing fee rise, and riders get a pass to the front of the security queue.",
-   "y": "Pooled app shuttles reduce kerbside congestion; an idea to raise with app operators at BLR alongside the Metro opening."
-  },
-  {
-   "id": "skytrax",
-   "t": "Star Alliance's Paris lounge named the world's best alliance lounge for 2026",
-   "u": "https://aviationa2z.com/index.php/2026/12/06/10-best-airline-alliance-lounges-in-the-world-2026/",
-   "src": "Aviation A2Z",
-   "when": "6 Dec, 10:08",
-   "img": "https://aviationa2z.com/wp-content/uploads/2023/10/Star-Alliance-CDG-5-LR.jpg",
-   "tags": [
-    "lounges/Airline lounges"
-   ],
-   "w": "In Skytrax's ranking the Star Alliance lounges at Paris CDG and Los Angeles came first and second, followed by SkyTeam at Frankfurt, oneworld at Incheon and Star Alliance at Guangzhou.",
-   "y": "Shared alliance lounges are a way to serve several airlines from one space, relevant as BLR adds international carriers in T2."
-  },
-  {
-   "id": "itahon",
-   "t": "ITA Airways adds meet-and-greet and fast track for its top-tier frequent flyers",
-   "u": "https://www.theflightclub.it/en/2026/12/ita-airways-is-starting-to-treat-hon-circle-members-with-kid-gloves-but-theres-still-a-long-way-to-go-before-it-meets-the-groups-standards/",
-   "src": "The Flight Club",
-   "when": "5 Dec, 22:37",
-   "tags": [
-    "meet/Meet & greet",
-    "meet/VIP & concierge",
-    "lounges/Airline lounges",
-    "peers/Europe"
-   ],
-   "w": "HON Circle members now get a dedicated host at some intercontinental airports, fast track through immigration where allowed and a car to remote stands at Rome Fiumicino. Crowded lounges remain a weak point until a large new lounge opens in Fiumicino T1.",
-   "y": "Airlines are buying meet-and-greet for their best customers; an opportunity for BLR's meet & assist team to sell B2B packages to carriers."
-  },
-  {
-   "id": "adperu",
-   "t": "Airport Dimensions wins exclusive lounge rights at 12 Peruvian regional airports",
-   "u": "https://moodiedavittreport.com/airport-dimensions-secures-exclusive-lounge-rights-at-12-peruvian-regional-airports/",
-   "src": "Moodie Davitt Report",
-   "when": "4 Dec, 12:57",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Peru-render-3.12.26-AD.png",
-   "tags": [
-    "lounges/Airport & independent lounges",
-    "meet/Memberships & bundles",
-    "peers/Americas"
-   ],
-   "w": "Under a deal with Aeropuertos del Perú it takes over ten existing lounges and will bring them into its 'The Club' brand, keeping access for Priority Pass and LoungeKey members.",
-   "y": "Regional airport groups are handing lounges to one specialist operator; a reference for any lounge tender across smaller South Indian airports."
-  },
-  {
-   "id": "wiseguy",
-   "t": "Washington Reagan adds local favourite Wiseguy Pizza with SSP America",
-   "u": "https://www.futuretravelexperience.com/2026/12/ronald-reagan-washington-national-airport-expands-dining-offering-with-wiseguy-pizza/",
+   "id": "fragrand",
+   "t": "Frankfurt airport brings star chefs' dishes to its terminals until 27 Dec",
+   "u": "https://www.futuretravelexperience.com/2026/12/frankfurt-airport-launches-chef-led-culinary-concept-to-elevate-passenger-experience/",
    "src": "Future Travel Experience",
-   "when": "5 Dec, 18:04",
-   "ap": "DCA",
-   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Ronald-Reagan-Washington-National-Airport-SSP-America.jpg",
+   "when": "5 Dec, 17:41",
+   "ap": "FRA",
+   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Fraport-fine-dining.jpg",
    "tags": [
-    "fnb/Quick service & food to go",
+    "fnb/Dining & food halls",
+    "retail/Pop-ups & experiences",
+    "peers/Europe"
+   ],
+   "w": "Fraport's 'The Grand Taste' adds signature dishes, premium sandwiches, desserts and drinks from five chefs, including a Michelin-starred one, to outlets in T1 and T3, with linked duty-free promotions.",
+   "y": "A time-limited chef campaign run through existing outlets refreshes F&B without new units; BLR could try one for a festive or summer peak."
+  },
+  {
+   "id": "costalhrt4",
+   "t": "Costa Coffee opens a £1m-plus, 24-hour store at Heathrow Terminal 4",
+   "u": "https://www.dfnionline.com/brand-news/food-beverage/costa-coffee-opens-1m-plus-store-at-heathrow-terminal-4-04-12-2026/",
+   "src": "DFNI",
+   "when": "4 Dec, 17:34",
+   "ap": "LHR",
+   "img": "https://djx5h8pabpett.cloudfront.net/wp-content/uploads/sites/4/2026/12/Costa-Coffee-Heathrow_resized-1024x768.webp",
+   "tags": [
+    "fnb/Cafés & coffee",
+    "peers/Europe"
+   ],
+   "w": "Costa invested over £1m in a round-the-clock T4 store with charging points and touchscreen ordering. It is the chain's fifth new UK airport store and its 24th worldwide this year.",
+   "y": "Kiosk ordering and charging seats at a 24-hour café are a benchmark for BLR's late-night coffee outlets."
+  },
+  {
+   "id": "satdining",
+   "t": "San Antonio airport opens chef-led fried chicken and Mexican street food units",
+   "u": "https://www.airportxnews.com/sat-opens-two-dining-concepts/",
+   "src": "Airport Experience News",
+   "when": "4 Dec, 20:09",
+   "ap": "SAT",
+   "tags": [
     "fnb/Local & regional cuisine",
     "fnb/Operators & contracts",
     "peers/Americas"
    ],
-   "w": "The New York-style pizzeria, run by SSP America with the airports authority, serves classics plus specialities such as Buffalo Chicken.",
-   "y": "Bringing a loved local name in through a big operator keeps quality consistent; a template for Bengaluru favourites at BLR."
+   "w": "HMSHost has opened Freight Fried Chicken from a local chef and La Gloria, a Mexican street-food concept from another San Antonio chef, at SAT.",
+   "y": "Big operators partnering with local chefs gives terminals a sense of place, a model for Bengaluru-flavoured F&B at BLR."
   },
   {
-   "id": "hel",
-   "t": "Helsinki airport sets up an 'Emotional Baggage Drop' for arriving visitors",
-   "u": "https://www.futuretravelexperience.com/2026/12/helsinki-airport-transforms-arrivals-experience-with-unique-emotional-baggage-drop/",
-   "src": "Future Travel Experience",
-   "when": "5 Dec, 18:19",
-   "ap": "HEL",
-   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Helsinki-Airport-Emotional-Baggage-Drop.jpg",
+   "id": "hennxoapac",
+   "t": "Hennessy X.O takes 150+ ad sites across Asian airports to reach Chinese travellers",
+   "u": "https://www.trbusiness.com/regional-news/asia-pacific/hennessy-x-o-targets-chinese-travellers-in-asia-pacific-campaign/286398",
+   "src": "TRBusiness",
+   "when": "4 Dec, 16:04",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Sanya-T3-Domestic-Arrival.jpg",
    "tags": [
     "ads/Brand campaigns",
-    "digital/Passenger tech & experience",
-    "peers/Europe"
+    "ads/Airport media",
+    "retail/Liquor",
+    "peers/Asia Pacific"
    ],
-   "w": "Finavia and Helsinki Partners invite arrivals, especially UK visitors, to write down a worry and leave it behind, playing on Finland's 'happiest country' image ahead of the Christmas season.",
-   "y": "A cheap, shareable arrivals idea that doubles as destination marketing; Karnataka Tourism could co-fund something similar in BLR arrivals."
+   "w": "Moët Hennessy ran a Hennessy X.O campaign on more than 150 out-of-home sites, including Incheon T2's media-art wall, Hainan, Kuala Lumpur, downtown duty-free stores and rail stations, aimed at over 30 million affluent Chinese travellers.",
+   "y": "Liquor brands buy large digital airport media around duty free; BLR's media team can pitch similar packages to spirits brands targeting international travellers."
   },
   {
-   "id": "nmibus",
-   "t": "Buses to Navi Mumbai airport are being withdrawn for lack of riders",
-   "u": "https://www.freepressjournal.in/mumbai/navi-mumbai-airport-faces-public-transport-challenges-as-msrtc-chalo-bus-and-cityflo-suspend-services-amid-poor-patronage",
-   "src": "Free Press Journal",
-   "when": "4 Dec, 20:52",
-   "ap": "NMI",
-   "india": true,
+   "id": "kitkatkul",
+   "t": "A giant KitKat suitcase celebrates Malaysian culture at KLIA",
+   "u": "https://www.trbusiness.com/regional-news/asia-pacific/kitkat-celebrates-malaysian-culture-at-kuala-lumpur-airport/286342",
+   "src": "TRBusiness",
+   "when": "4 Dec, 14:52",
+   "ap": "KUL",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Nestle-ITR-Kitkat-Kuala-Lumpur-Airport-activation.jpg",
    "tags": [
-    "cabs/Cabs & pickups",
-    "peers/India"
-   ],
-   "w": "MSRTC stopped its Dadar, Borivali and Pune buses after carrying about 60 people in two months, and Chalo and CityFlo dropped their airport-to-airport links. Passengers complain of ₹800–900 prepaid taxis and cabs dispatched in batches; a prepaid auto counter is planned.",
-   "y": "Shows that passengers still choose cabs over buses; BLR's Metro planning should allow for continuing strong pickup demand."
-  },
-  {
-   "id": "tfsq2",
-   "t": "Travel Food Services' quarterly profit jumps 52% on airport dining and lounges",
-   "u": "https://www.sahi.com/news/travel-food-services-q2-net-profit-rises-to-1-46-billion-on-4-25-billion-revenue",
-   "src": "SAHI",
-   "when": "12 Nov",
-   "india": true,
-   "tags": [
-    "fnb/Sales & performance",
-    "fnb/Operators & contracts",
-    "lounges/Airport & independent lounges",
-    "peers/India"
-   ],
-   "w": "The airport food and lounge operator's July–September net profit rose to ₹146 crore from ₹95.8 crore as revenue grew 19% to ₹425 crore; EBITDA was ₹158 crore at a margin of about 37%.",
-   "y": "An Indian F&B operator growing profit far faster than passenger traffic is a useful benchmark when BLR sets concession fees and spend targets with its own F&B partners."
-  },
-  {
-   "id": "bomt2pickup",
-   "t": "Mumbai T2's pickup reshuffle lifts Uber's satisfaction score from 24 to 40",
-   "u": "https://www.ndtvprofit.com/india/mumbai-airport-t2-pickups-normal-uber-satisfaction-score-jumped-to-40-after-p6-shift-jeet-adani-12426304",
-   "src": "NDTV Profit",
-   "when": "6 Dec, 22:25",
-   "ap": "BOM",
-   "india": true,
-   "img": "https://c.ndtvimg.com/2026-11/3h8t4sno_photo-mumbai-airportx_625x300_11_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-   "tags": [
-    "cabs/Cabs & pickups",
-    "cabs/Car parking",
-    "peers/India"
-   ],
-   "w": "Adani Airports' Jeet Adani says T2 pickups have settled since Uber moved to P6 and private cars to the easier-to-reach P4. Uber now averages about 10,000 pickups a day against roughly 4,500 for other services such as Ola and yellow cabs, and its NPS has risen from 24 to 40.",
-   "y": "A live test of giving the busiest app its own pickup zone; a useful comparison for BLR's pickup layout and cab queues ahead of the holiday peak."
-  },
-  {
-   "id": "kolkatahc",
-   "t": "Court ruling keeps Kolkata airport's duty-free shops shut into winter",
-   "u": "https://www.millenniumpost.in/bengal/hc-upholds-rejection-of-licence-for-kolkata-airport-duty-free-shops-685916",
-   "src": "Millennium Post",
-   "when": "6 Dec, 23:41",
-   "ap": "CCU",
-   "india": true,
-   "tags": [
-    "retail/Duty free",
-    "retail/Operators & contracts",
-    "peers/India"
-   ],
-   "w": "The Calcutta High Court sided with customs: Nuance Group (India), which got AAI's letter of intent for the Kolkata duty-free concession in May 2026, cannot receive the special warehouse licence it needs because of past customs penalties. The outlets remain closed.",
-   "y": "A duty-free award means little without the customs warehouse licence, so a bidder's licensing history is worth checking early in any BLR duty-free tender."
-  },
-  {
-   "id": "bhxcadbury",
-   "t": "Birmingham Airport's revamped duty free puts hometown Cadbury centre stage",
-   "u": "https://www.birmingham-now.co.uk/news/26781041.inside-birmingham-airports-new-cadbury-duty-free-shop/",
-   "src": "Birmingham Now",
-   "when": "6 Dec, 10:30",
-   "ap": "BHX",
-   "img": "https://www.birmingham-now.co.uk/resources/images/21789762.jpg?type=og-image",
-   "tags": [
-    "retail/Duty free",
-    "retail/Local & souvenirs",
     "retail/Confectionery & gifts",
+    "retail/Pop-ups & experiences",
+    "peers/Asia Pacific"
+   ],
+   "w": "Nestlé ITR and Eraman Duty Free have built an oversized KitKat-filled suitcase set against Malaysian landmarks at KLIA, tied to Visit Malaysia Year 2026. It runs to the end of December.",
+   "y": "A destination-themed confectionery display is cheap and very photogenic; BLR could brief chocolate brands on a Karnataka or Bengaluru theme."
+  },
+  {
+   "id": "butlersdub",
+   "t": "Butlers Chocolates gets its own bay in ARI's new Dublin T1 store",
+   "u": "https://www.trbusiness.com/channel-news/airports/butlers-chocolates-takes-centre-stage-in-aris-new-dublin-store/286393",
+   "src": "TRBusiness",
+   "when": "4 Dec, 14:40",
+   "ap": "DUB",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Butlers-Dublin-Store-display.jpg",
+   "tags": [
+    "retail/Confectionery & gifts",
+    "retail/Local & souvenirs",
     "peers/Europe"
    ],
-   "w": "The refurbished World Duty Free store adds more than 20 brands, a whisky tasting area, luxury fragrance and digital screens. A dedicated Cadbury shop plays on the chocolate maker's Birmingham roots.",
-   "y": "The same idea as BLR's Karnataka coffee gift box: a local brand with a story gives departing passengers a reason to buy."
+   "w": "Irish chocolatier Butlers has a branded area in ARI's new T1 store with Dublin skyline etchings, a chocolate sculpture and local flavours such as Irish whiskey and cream, covering both gifting and impulse buys.",
+   "y": "Giving a home-grown confectioner its own branded bay inside duty free is a format BLR could offer Indian premium chocolate makers."
   },
   {
-   "id": "bomslots",
-   "t": "Airlines challenge Mumbai airport's plan to push 12 foreign carriers to Navi Mumbai",
-   "u": "https://indianexpress.com/article/cities/mumbai/mumbai-airport-slots-aoc-mial-foreign-airlines-navi-mumbai-shift-summer-2027-10993874/",
-   "src": "The Indian Express",
-   "when": "6 Dec, 14:09",
-   "ap": "BOM",
-   "india": true,
-   "img": "https://images.indianexpress.com/2026/12/airport.jpg",
-   "tags": [
-    "peers/India",
-    "aviation/Rules & policy",
-    "aviation/Airlines & traffic"
-   ],
-   "w": "In a 2 December letter, Mumbai's airline operators committee asked MIAL for proof that the aviation ministry approved denying summer-2027 slots to 12 foreign airlines. The move would shift about 16 daily international departures to 14 destinations, and MIAL links it to the Terminal 1 rebuild.",
-   "y": "If Mumbai squeezes international capacity in 2027, some foreign carriers may look elsewhere in India for growth; worth tracking for BLR's 2027 retail and lounge planning."
-  },
-  {
-   "id": "chennaicab",
-   "t": "Chennai airport will add a second cab-pickup plaza once T3 opens",
-   "u": "https://www.thehindu.com/news/cities/chennai/aai-to-build-a-second-plaza-for-cab-pick-ups-at-chennai-airport/article71783696.ece",
-   "src": "The Hindu",
-   "when": "6 Dec, 19:40",
-   "ap": "MAA",
-   "india": true,
-   "img": "https://th-i.thgim.com/public/incoming/6hx3l8/article71784064.ece/alternates/LANDSCAPE_1200/4871_13_9_2026_13_17_6_1_DSC_2298.JPG",
+   "id": "cuntaxi",
+   "t": "Cancún airport plans prepaid taxi kiosks to stop kerbside overcharging",
+   "u": "https://thecancunsun.com/cancun-airport-plans-digital-taxi-kiosks-to-stop-curbside-overcharging-for-tourists/",
+   "src": "The Cancun Sun",
+   "when": "4 Dec, 13:24",
+   "ap": "CUN",
+   "img": "https://thecancunsun.com/wp-content/uploads/2026/12/Cancun-Airport-Plans-Digital-Taxi-Kiosks-To-Stop-Curbside-Overcharging-For-Tourists.jpg",
    "tags": [
     "cabs/Cabs & pickups",
-    "peers/India"
+    "digital/Passenger tech & experience",
+    "peers/Americas"
    ],
-   "w": "AAI will start a second app-cab pickup plaza next year when the new T3 international terminal opens, so T3 and T4 passengers don't face a long walk. The first plaza, built to ease congestion at T1, opened three months ago after delays.",
-   "y": "Chennai is doubling down on dedicated pickup plazas; a close comparison for BLR's cab-zone design and walking distances."
+   "w": "Cancún will add kiosks where arriving travellers see a suggested fare and pay before leaving the terminal, after complaints about $60–85 walk-up quotes. The law does not allow hard caps, so officials are publishing suggested fare tables.",
+   "y": "Prepaid, upfront fares at a kiosk are a simple way to build trust in airport taxis, worth comparing with BLR's own taxi counters and pickup zones."
   },
   {
-   "id": "heathrowegates",
-   "t": "Heathrow arrivals to get contactless face-scan eGates by early 2027",
-   "u": "https://www.executivetraveller.com/australian-passports-london-heathrow-arrival-egates",
-   "src": "Executive Traveller",
-   "when": "7 Dec",
-   "ap": "LHR",
-   "img": "https://www.executivetraveller.com/photos/view/size:1200,675/6b15d608dd1443aca5a464d0dd799465-london-heathrow-uk-border-2000a-3-2.jpg",
+   "id": "eijfklng",
+   "t": "Aer Lingus opens a 4,500 sq ft lounge with showers at JFK's new Terminal 6",
+   "u": "https://parade.com/news/aer-lingus-new-jfk-airport-lounge-terminal-6",
+   "src": "Parade",
+   "when": "2 Dec, 21:40",
+   "ap": "JFK",
+   "img": "https://parade.com/.image/ODowMDAwMDAwMDAyNzU2MTI4/aer-lingus-lounge-entrance.jpg?profile=share16-9",
    "tags": [
-    "digital/Biometrics & fast processing",
+    "lounges/Airline lounges",
+    "peers/Americas"
+   ],
+   "w": "Aer Lingus opened a 4,500 sq ft flagship lounge at JFK Terminal 6 on 3 Dec, close to check-in and security, with runway views, private shower suites, Irish food and spirits, and work by Irish artists.",
+   "y": "Airline lounges now use local food, drink and art to stand out, an easy idea for BLR's lounge partners to borrow with Karnataka cuisine and craft."
+  },
+  {
+   "id": "blacklane",
+   "t": "Blacklane runs its biggest airport ad campaign at Heathrow, CDG and JFK",
+   "u": "https://www.taxi-point.co.uk/post/blacklane-launches-largest-ever-global-advertising-campaign-at-heathrow-paris-cdg-and-jfk",
+   "src": "TaxiPoint",
+   "when": "2 Dec, 13:01",
+   "img": "https://static.wixstatic.com/media/8bb3dd_58d01a0b37f0418198b61a04f0410ab6~mv2.jpeg/v1/fill/w_2000,h_1333,al_c,q_90,usm_0.66_1.00_0.01/8bb3dd_58d01a0b37f0418198b61a04f0410ab6~mv2.jpeg",
+   "tags": [
+    "ads/Airport media",
+    "ads/Brand campaigns",
+    "cabs/Cabs & pickups"
+   ],
+   "w": "The chauffeur firm is running digital and static ads across three hubs, including CDG's digital arch, a JFK airline lounge and Heathrow T3/T5 lounges, the first big outing for its new brand identity.",
+   "y": "Premium ground-transport brands are buying lounge and premium-zone screens to reach frequent flyers, a category BLR's media team could target."
+  },
+  {
+   "id": "ferrerofra",
+   "t": "Ferrero Rocher puts up a 9-metre chocolate Christmas tree at Frankfurt",
+   "u": "https://www.gtrmag.com/blog/ferrero-rocher-christmas-tree-unveiled-at-frankfurt-airport",
+   "src": "Global Travel Retail Magazine",
+   "when": "~2 Dec",
+   "ap": "FRA",
+   "img": "https://cdn.prod.website-files.com/67784aa41ac6cc156a9cea08/6b1080082785c5063a60c98b_Ferrero.jpg",
+   "tags": [
+    "retail/Confectionery & gifts",
+    "retail/Pop-ups & experiences",
     "peers/Europe"
    ],
-   "w": "Eligible arrivals, including Australians, will simply look at a camera instead of scanning a passport; the UK says it is up to 25% faster. The system already runs at Birmingham and East Midlands, and a biometric passport is still needed.",
-   "y": "Quicker border exits mean passengers reach arrivals shops and the kerb sooner; relevant as BLR grows its own fast-track immigration."
+   "w": "Ferrero Travel Market has installed a nine-metre Ferrero Rocher tree with 500 baubles at FRA, its first in travel retail, on show until January. It comes with a prize wheel, sampling and packs carrying personal video messages, part of a six-airport European campaign.",
+   "y": "A big seasonal brand installation with gamified sampling is a template BLR could offer confectionery brands for Christmas or Diwali."
   },
   {
-   "id": "cbic",
-   "t": "Tighter customs warehousing rules from 1 January cover bonded goods",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/cbic-set-for-major-customs-warehousing-overhaul-from-jan-1/articleshow/136496230.cms",
-   "src": "The Economic Times",
-   "when": "~6 Dec",
-   "india": true,
-   "img": "https://img.etimg.com/thumb/msid-136496264,width-1200,height-900,imgsize-118272,overlay-economictimes/articleshow.jpg",
+   "id": "knirps",
+   "t": "Knirps and ANY DI open an umbrella pop-up at Munich airport",
+   "u": "https://www.gtrmag.com/blog/knirps-any-di-launch-airport-retail-collaboration",
+   "src": "Global Travel Retail Magazine",
+   "when": "~4 Dec",
+   "ap": "MUC",
    "tags": [
-    "retail/Duty free",
-    "aviation/Rules & policy"
+    "retail/Electronics & travel essentials",
+    "retail/Pop-ups & experiences",
+    "peers/Europe"
    ],
-   "w": "CBIC will require electronic tracking of bonded cargo, digital inventory systems and transit insurance linked to the duty value, plus a ₹2 crore minimum solvency for public warehouses.",
-   "y": "Duty-free stock moves through bonded warehouses, so BLR's duty-free operator may face new compliance steps and costs from January."
-  },
-  {
-   "id": "amdaerocity",
-   "t": "Adani plans a ₹1,235 crore Aerocity at Ahmedabad airport by October 2029",
-   "u": "https://timesofindia.indiatimes.com/city/ahmedabad/hotels-to-high-street-ahmedabad-aerocity-targets-october-2029-launch/articleshow/136488645.cms",
-   "src": "The Times of India",
-   "when": "~6 Dec",
-   "ap": "AMD",
-   "india": true,
-   "img": "https://static.toiimg.com/thumb/msid-134419329,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "tags": [
-    "peers/India",
-    "retail/Tenders & new terminals",
-    "fnb/Dining & food halls",
-    "cabs/Car parking"
-   ],
-   "w": "The 61,350 sq m scheme will have Taj and Vivanta hotels, high-street shops, restaurants, offices, a convention centre and about 2,210 parking spaces, and it is aimed at city residents as well as flyers.",
-   "y": "A benchmark for airport-city retail and dining that draws non-flyers, comparable with BLR's own airport-city plans."
+   "w": "A co-branded ultra-light umbrella range is sold at Munich and Frankfurt, with a dedicated pop-up in Munich Terminal 2 that the brand says is selling well.",
+   "y": "A low-cost travel-essentials collab that works well as a seasonal pop-up; monsoon umbrellas could do the same at BLR."
   },
   {
    "id": "blrcoffee",
@@ -776,83 +1011,6 @@
    "y": "A ready-made, made-in-Karnataka gift line for T2 in peak season; worth tracking sell-through and cross-promoting with BLR's coffee outlets."
   },
   {
-   "id": "hmshostbna",
-   "t": "HMSHost wins 10 years at Nashville with Hawkers Asian Street Food and Turkey and the Wolf",
-   "u": "https://www.futuretravelexperience.com/2026/12/nashville-international-airport-enhances-passenger-experience-with-new-dining-concepts-and-digital-technology/",
-   "src": "Future Travel Experience",
-   "when": "5 Dec, 17:36",
-   "ap": "BNA",
-   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Nashville-International-Airport-HMSHost.jpg",
-   "tags": [
-    "fnb/Operators & contracts",
-    "fnb/Dining & food halls",
-    "peers/Americas",
-    "digital/Digital retail"
-   ],
-   "w": "Under a deal with Fraport Nashville, Hawkers opens in Concourse A in July 2028 and Turkey and the Wolf in Concourse C. Both will offer digital ordering and the Club Avolta loyalty scheme.",
-   "y": "Another long concession pairing well-known street-food and local brands with app ordering and loyalty, a useful template for BLR's next F&B awards."
-  },
-  {
-   "id": "deloittebacl",
-   "t": "Deloitte and Bengaluru Airport City team up to fill a planned GCC business park",
-   "u": "https://www.moneycontrol.com/technology/deloitte-india-bengaluru-airport-city-tie-up-to-offer-gcc-solutions-at-a-nearly-30-lakh-sq-ft-business-park-article-14096366.html",
-   "src": "Moneycontrol",
-   "when": "4 Dec, 18:36",
-   "ap": "BLR",
-   "india": true,
-   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261204130102_Modern-Corporate-Campus-and-Airport-Skyline.png",
-   "tags": [
-    "retail/Tenders & new terminals",
-    "fnb/Tenders & new terminals"
-   ],
-   "w": "Deloitte India and BACL signed an MoU to offer end-to-end services to global capability centres at a planned business park of about 30 lakh sq ft beside the airport, aimed at aerospace, IT, healthcare and banking firms.",
-   "y": "Thousands of office workers next to the airport would be a new weekday audience for landside F&B, shops, parking and ad sites."
-  },
-  {
-   "id": "lhjfk",
-   "t": "Lufthansa Group details its 21,500 sq ft flagship lounge at JFK T6",
-   "u": "https://www.futuretravelexperience.com/2026/12/new-lufthansa-group-flagship-lounge-at-jfk-terminal-6-to-bring-upgraded-level-of-premium-hospitality/",
-   "src": "Future Travel Experience",
-   "when": "5 Dec, 18:30",
-   "ap": "JFK",
-   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Lufthansa-Group-JFK-Terminal-6-lounge.jpg",
-   "tags": [
-    "lounges/Airline lounges",
-    "peers/Americas"
-   ],
-   "w": "Opening in 2027 for Lufthansa, SWISS, Austrian and Brussels Airlines passengers, it will have First Class areas, family rooms, showers, direct access to two gates and New York-themed food including a live bagel station.",
-   "y": "Sets the bar for long-haul premium lounges as premium-cabin traffic at BLR grows, for example with Air India's Premium Economy to Heathrow."
-  },
-  {
-   "id": "valentino",
-   "t": "Valentino opens a 120 sq m boutique at Istanbul Airport with Unifree",
-   "u": "https://moodiedavittreport.com/maison-valentino-finds-a-new-home-at-istanbul-airport-with-iga-and-unifree-duty-free/",
-   "src": "Moodie Davitt Report",
-   "when": "2 Dec, 19:57",
-   "ap": "IST",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Valentino-Istanbul-Unifree-IGA-2.12.2026.jpg",
-   "tags": [
-    "retail/Luxury & watches",
-    "retail/Fashion & apparel",
-    "peers/Europe"
-   ],
-   "w": "The international-departures boutique sells women's ready-to-wear, Valentino Garavani accessories and eyewear in a couture-style fit-out. It opened on 27 October with IGA and Unifree.",
-   "y": "A hub landing a mono-brand luxury store through its duty-free partner, a possible route for luxury space in BLR's T2 expansion."
-  },
-  {
-   "id": "ppgzambia",
-   "t": "Plaza Premium will run 19 VIP lounges across Zambia's four international airports",
-   "u": "https://asianaviation.com/posts/hong-kongs-plaza-premium-expands-africa-footprint",
-   "src": "Asian Aviation",
-   "when": "2 Dec",
-   "tags": [
-    "lounges/Airport & independent lounges",
-    "meet/VIP & concierge"
-   ],
-   "w": "Zambia Airports Corporation signed PPG to design, fit out, run and maintain the lounges as it aims to raise non-aeronautical income to 30% of revenue by 2031.",
-   "y": "Airports are handing VIP lounges to specialists to grow non-aero income, a model relevant to how BLR runs its VIP and lounge offer."
-  },
-  {
    "id": "blrmlcp",
    "t": "BLR plans a new multilevel car park near P7, linked to the terminals by an elevated road",
    "u": "https://timesofindia.indiatimes.com/city/bengaluru/kempegowda-international-airport-of-bengaluru-wins-national-award-for-accessible-infrastructure-inclusive-travel/articleshow/136459465.cms",
@@ -867,52 +1025,6 @@
    ],
    "w": "An expression-of-interest document shows BIAL planning a southern multilevel car park beside the P7 lot, with an elevated recirculation road back to both terminals because the site is far from them. P7's taxi parking layout and its entry and exit are also being redone.",
    "y": "New parking capacity and a reworked taxi area at P7 will change car-park pricing, kerb flows and where cab pickups happen, so the parking and cabs team should follow the tender closely."
-  },
-  {
-   "id": "changi1g",
-   "t": "Changi breaks ground on a three-storey glasshouse with up to ten restaurants and bars",
-   "u": "https://moodiedavittreport.com/changi-airport-and-1-group-break-ground-on-landmark-three-storey-dining-and-lifestyle-destination/",
-   "src": "Moodie Davitt Report",
-   "when": "4 Dec, 19:49",
-   "ap": "SIN",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/1-Conserva³-Changi-4.12.26-5.jpeg",
-   "tags": [
-    "fnb/Dining & food halls",
-    "fnb/Bars & pubs",
-    "peers/Asia Pacific"
-   ],
-   "w": "Changi Airport Group and 1-Group are building 1-Conserva³, a 1,648 sq m 'tropical glasshouse' with up to ten dining, bar and lifestyle venues and a rooftop events space, due in Q3 2028.",
-   "y": "A model for a destination dining and events venue that draws locals as well as flyers, relevant to BLR's landside and T2 Phase II plans."
-  },
-  {
-   "id": "clearpbi",
-   "t": "CLEAR will sell a $99–179 curb-to-gate concierge at Palm Beach from January",
-   "u": "https://www.bradenton.com/news/state/florida/article318394075.html",
-   "src": "Bradenton Herald",
-   "when": "4 Dec, 19:00",
-   "ap": "PBI",
-   "tags": [
-    "meet/VIP & concierge",
-    "meet/Meet & greet",
-    "peers/Americas"
-   ],
-   "w": "The service adds kerbside meeting, help with bags and check-in, faster security and an escort to the gate. CLEAR pays the county 10% of gross receipts plus annual fees, and already offers it at 63 airports.",
-   "y": "A clear pricing and revenue-share reference for BLR's own meet & assist products."
-  },
-  {
-   "id": "knirps",
-   "t": "Knirps and ANY DI open an umbrella pop-up at Munich airport",
-   "u": "https://www.gtrmag.com/blog/knirps-any-di-launch-airport-retail-collaboration",
-   "src": "Global Travel Retail Magazine",
-   "when": "~4 Dec",
-   "ap": "MUC",
-   "tags": [
-    "retail/Electronics & travel essentials",
-    "retail/Pop-ups & experiences",
-    "peers/Europe"
-   ],
-   "w": "A co-branded ultra-light umbrella range is sold at Munich and Frankfurt, with a dedicated pop-up in Munich Terminal 2 that the brand says is selling well.",
-   "y": "A low-cost travel-essentials collab that works well as a seasonal pop-up; monsoon umbrellas could do the same at BLR."
   },
   {
    "id": "blrdigiyatra",
@@ -930,18 +1042,35 @@
    "y": "Faster processing for international flyers can mean more dwell time airside, which is time that can be spent in duty free, F&B and lounges."
   },
   {
-   "id": "aimaharaja",
-   "t": "Air India limits status-based lounge access from 5 December; Bengaluru stays on the list",
-   "u": "https://livefromalounge.com/cost-cutting-air-india-curtails-maharaja-club-lounge-access-from-december-5-2026/",
-   "src": "Live From A Lounge",
-   "when": "2 Dec, 19:06",
+   "id": "blrt2",
+   "t": "L&T wins the contract to build Phase II of BLR's Terminal 2",
+   "u": "https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece",
+   "src": "The Hindu",
+   "when": "2 Dec, 16:15",
+   "ap": "BLR",
    "india": true,
+   "img": "https://th-i.thgim.com/public/incoming/xv1n5w/article71768816.ece/alternates/LANDSCAPE_1200/_JAI4413.JPG",
    "tags": [
-    "lounges/Airline lounges",
-    "meet/Memberships & bundles"
+    "retail/Tenders & new terminals",
+    "fnb/Tenders & new terminals",
+    "aviation/Operations"
    ],
-   "w": "Maharaja Club Gold and Platinum members flying economy or premium economy now get free lounge access only at Delhi, Mumbai, Bengaluru and a short list of overseas stations. Hyderabad, Chennai, Kolkata, Dubai and Paris drop off; business and first class are unchanged.",
-   "y": "Bengaluru keeps the benefit while Hyderabad and Chennai lose it, so BLR lounge use by Air India status holders should hold up; watch for elite flyers looking for paid lounge access elsewhere."
+   "w": "BIAL has given L&T an EPC order worth ₹5,000–10,000 crore for T2 Phase II. It adds 20 million passengers a year, taking T2 to 45 MPPA, and covers civil, systems and apron works.",
+   "y": "A bigger T2 means new retail, F&B, lounge and media space to plan, so the commercial layout and tender timeline are worth tracking from now."
+  },
+  {
+   "id": "adpvip",
+   "t": "Paris airports sell VIP services and private Seine cruises to Japanese luxury travellers",
+   "u": "https://www.travelvoice.jp/english/20261202-160740",
+   "src": "Travel Voice",
+   "when": "2 Dec",
+   "tags": [
+    "meet/VIP & concierge",
+    "meet/Memberships & bundles",
+    "peers/Europe"
+   ],
+   "w": "Groupe ADP is marketing its Extime brand, VIP transfers, fast-track and the Extime Club, plus experiences from its newly acquired Paris Experience Group, through Japanese travel firms.",
+   "y": "Shows an airport bundling meet & assist with city experiences and selling through travel agents, an idea for BLR's VIP offer."
   },
   {
    "id": "apaoliquor",
@@ -976,6 +1105,738 @@
    "y": "More premium-cabin passengers on our London flight are a natural audience for international lounges, fast-track and luxury duty free in the evening departure bank."
   },
   {
+   "id": "ekdxbfirst",
+   "t": "Emirates opens an interim First Class lounge in Dubai, start of a $109m lounge upgrade",
+   "u": "https://upgradedpoints.com/news/emirates-first-class-lounge-dubai-first-look/",
+   "src": "Upgraded Points",
+   "when": "19 Nov, 22:55",
+   "ap": "DXB",
+   "img": "https://upgradedpoints.com/wp-content/uploads/2026/11/Emirates-first-class-new-lounge-game-area.jpg",
+   "tags": [
+    "lounges/Airline lounges",
+    "peers/Middle East"
+   ],
+   "w": "Emirates opened an interim First Class lounge in Concourse B at DXB on 18 Nov, with à la carte dining, live cooking, a brew bar, daybeds and workstations. It is the first step of an AED 400m (about $109m) upgrade that adds private suites by 2027.",
+   "y": "A big Gulf hub spending heavily on premium lounges raises what long-haul premium flyers expect from BLR's premium lounges."
+  },
+  {
+   "id": "ppgcts",
+   "t": "Plaza Premium opens a 172-seat lounge at Sapporo New Chitose in December",
+   "u": "https://www.ttgindia.travel/2026/11/16/plaza-premium-group-to-unveil-lounge-at-new-chitose-airport/",
+   "src": "TTG India",
+   "when": "~16 Nov",
+   "ap": "CTS",
+   "img": "https://ttgindia.2017.ttgasia.com/wp-content/uploads/sites/6/2026/11/PPG-Chitose-reception640.jpg",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "peers/Asia Pacific"
+   ],
+   "w": "Plaza Premium's 814 m², 172-seat lounge in New Chitose's international departures area opens in December, with Hokkaido dishes on the menu and hours of 07:30–21:00, as new direct flights to North America start.",
+   "y": "An independent operator opening a lounge to match new long-haul routes is a cue to line up lounge capacity before BLR's new international services begin."
+  },
+  {
+   "id": "caiapp",
+   "t": "Cairo airport's app now books lounges, VIP assistance and fast track",
+   "u": "https://english.ahram.org.eg/News/582517.aspx",
+   "src": "Ahram Online",
+   "when": "~15 Nov",
+   "ap": "CAI",
+   "tags": [
+    "meet/Meet & greet",
+    "meet/VIP & concierge",
+    "digital/Digital retail",
+    "peers/Middle East"
+   ],
+   "w": "Cairo International's app, built with the Egyptian Aviation Services Company, lets travellers pre-book lounge entry, VIP assistance and fast track, with live flight tracking to follow. Cairo is expanding from 73m to over 122m passengers a year by 2030.",
+   "y": "Selling lounges, meet & assist and fast track in one airport app is a direct model for how BLR could bundle and sell these services online."
+  }
+ ],
+ "PAST": [
+  {
+   "id": "sjauditor",
+   "t": "SpiceJet's auditor quits, saying it could not get the evidence it needed",
+   "u": "https://indianexpress.com/article/business/aviation/spicejet-auditor-resigns-financial-health-survival-concerns-10995138/",
+   "src": "The Indian Express",
+   "when": "7 Dec, 15:01",
+   "india": true,
+   "img": "https://images.indianexpress.com/2026/12/spicejet-1.jpg",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "aviation/Rules & policy"
+   ],
+   "w": "Kalyaniwalla & Mistry resigned a day after declining to give an opinion on SpiceJet's FY26 accounts, which showed a loss of about ₹1,838 crore. The firm said it could not verify the going-concern case, impairments, old receivables, vendor balances or the timing of the ₹5,500 crore fund-raise the board approved.",
+   "y": "With SpiceJet's flights paused and its future uncertain, BLR's commercial team should keep an eye on any SpiceJet-linked receivables and on how its lost seats are reallocated to other airlines.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "ixetaxi",
+   "t": "Mangaluru taxi operators strike today and plan to boycott airport trips from 9 December",
+   "u": "https://timesofindia.indiatimes.com/city/bengaluru/taxi-tourist-vehicle-operators-to-halt-services-in-dakshina-kannada-udupi-on-dec-8-mangaluru-airport-trips-to-be-boycotted-from-dec-9/articleshow/136505904.cms",
+   "src": "The Times of India",
+   "when": "6 Dec, 23:33",
+   "ap": "IXE",
+   "india": true,
+   "tags": [
+    "cabs/Cabs & pickups",
+    "cabs/Car parking",
+    "peers/India"
+   ],
+   "w": "Taxi and tourist-vehicle operators in Dakshina Kannada and Udupi are shutting down on Tuesday and plan an open-ended boycott of airport trips from Wednesday. A free eight-minute pickup window agreed after November protests lasted only a week before the airport brought back its fees on 1 December; operators say commercial taxis are treated worse than private cars.",
+   "y": "Shows how quickly pickup-fee disputes turn into service boycotts; worth having a dialogue plan with BLR's taxi associations before any change to forecourt charges.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "srinagar",
+   "t": "Srinagar airport makes pickup and drop-off free for private cars",
+   "u": "https://kashmirobserver.net/2026/12/07/srinagar-airport-allows-free-pick-up-and-drop-off-for-private-vehicles/",
+   "src": "Kashmir Observer",
+   "when": "7 Dec, 23:11",
+   "ap": "SXR",
+   "india": true,
+   "img": "https://media.kashmirobserver.net/wp-content/uploads/2026/12/07163711/Srinagar-Airport-Pickup-Charges.jpg",
+   "tags": [
+    "cabs/Car parking",
+    "cabs/Cabs & pickups",
+    "peers/India"
+   ],
+   "w": "Under AAI's revised policy, private vehicles pay nothing to drop off or pick up if they stay out of the car park. Commercial vehicles still drop off free but pay ₹120 to pick up, and the car park keeps its normal charges.",
+   "y": "Another Indian airport easing forecourt fees under public pressure; a reference point if BLR's pickup charges come under review.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "hubspoke",
+   "t": "Hyderabad and Chennai named as India's next international hubs after Delhi and Mumbai",
+   "u": "https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece",
+   "src": "The Hindu",
+   "when": "6 Dec, 21:16",
+   "india": true,
+   "tags": [
+    "aviation/Rules & policy",
+    "aviation/Airlines & traffic",
+    "peers/India"
+   ],
+   "w": "Launching Guwahati as the fourth hub-and-spoke airport, the civil aviation minister said Hyderabad and Chennai will be prepared as the next hubs for southern Tier-II and Tier-III cities. He also said the Centre is pressing airlines to add capacity on routes where fares have surged.",
+   "y": "BLR was not named among the next southern hubs, so the team should watch whether transfer traffic and the duty-free and lounge spend that comes with it shifts to Hyderabad and Chennai.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "unwto",
+   "t": "International tourist arrivals rose 1.3% in the first nine months of 2026",
+   "u": "https://moodiedavittreport.com/international-tourist-arrivals-rise-1-3-in-first-nine-months-of-2026-despite-geopolitical-headwinds/",
+   "src": "Moodie Davitt Report",
+   "when": "7 Dec, 23:14",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Heathrow-arrivals-7.12.26.png",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "retail/Sales & performance"
+   ],
+   "w": "About 1.2 billion international trips were made, with Africa up 4% and Europe up 3%, while the Middle East fell 14.8%. Visitor spending rose strongly in markets such as South Korea (+32%) and Malaysia (+20%).",
+   "y": "Slow volume growth but rising spend per visitor supports pushing value per passenger at BLR rather than counting on traffic alone.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "6eriyadh",
+   "t": "IndiGo keeps Riyadh and Dammam flights suspended to 31 December",
+   "u": "https://gulfnews.com/business/aviation/indigo-suspends-riyadh-dammam-flights-until-december-31-1.500774524",
+   "src": "Gulf News",
+   "when": "7 Dec, ~20:30",
+   "india": true,
+   "img": "https://media.assettype.com/gulfnews%2F2026-12-07%2Fxbmfc1v6%2Fgulfnews2024-11-29vtaguaa4190930indigo16d80ccff09originalratio.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "aviation/Operations",
+    "peers/Middle East"
+   ],
+   "w": "The airline cited the security situation after Houthi attacks on Saudi Arabia and is offering refunds or rebooking.",
+   "y": "Saudi flights carry many Gulf workers who buy liquor, confectionery and gifts; expect softer Gulf-bound duty-free and F&B sales from BLR until the routes return.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "gateescape",
+   "t": "Dallas Fort Worth gets bookable private work and gaming pods, no lounge status needed",
+   "u": "https://www.afar.com/magazine/gate-escape-private-rental-spaces-open-at-dallas-airport",
+   "src": "AFAR",
+   "when": "7 Dec, 22:56",
+   "ap": "DFW",
+   "img": "https://afar.brightspotcdn.com/dims4/default/101e6a4/2147483647/strip/true/crop/2048x1024+0+256/resize/1440x720!/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F4b%2Faf%2Fa713ceb34a7db30d1de29012fa74%2Fgate-escape-dfw-01-storefront.jpg",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "digital/Passenger tech & experience",
+    "peers/Americas"
+   ],
+   "w": "Gate Escape's first site, in Terminal A, rents pods from 30 minutes ($20), one hour ($35) or all day ($50), with dual monitors, noise-cancelling headphones, 100+ video games and streaming. Food is extra and more US airports are planned.",
+   "y": "Pay-by-the-hour pods sell quiet space to passengers who would never buy a lounge pass; a possible format for unused corners of BLR's terminals.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "ppgyul",
+   "t": "Plaza Premium and Desjardins reopen their co-branded lounge at Montréal",
+   "u": "https://www.airportxnews.com/ppg-and-desjardins-group-open-yul-lounge/",
+   "src": "Airport Experience News",
+   "when": "7 Dec, 22:53",
+   "ap": "YUL",
+   "img": "https://www.airportxnews.com/wp-content/uploads/2026/12/PPG-x-Desjardins-Imagery-2-scaled.jpg",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "meet/Memberships & bundles",
+    "peers/Americas"
+   ],
+   "w": "The relocated, larger lounge at Montréal–Trudeau has runway views, a buffet and work areas, and opens from 4 am to 8 pm daily.",
+   "y": "A bank paying to put its name on a lounge is a co-branding route BLR could offer card issuers alongside access deals.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "wealthsimple",
+   "t": "Wealthsimple opens a free lounge for all US-bound travellers at Toronto's city airport",
+   "u": "https://www.gtrmag.com/blog/wealthsimple-opens-redesigned-lounge-at-billy-bishop-toronto-city-airport",
+   "src": "Global Travel Retail Magazine",
+   "when": "8 Dec, ~03:45",
+   "ap": "YTZ",
+   "img": "https://cdn.prod.website-files.com/67784aa41ac6cc156a9cea08/6b172da44bc73ad41a2d024f_Lounge.jpg",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "ads/Sponsorships",
+    "peers/Americas"
+   ],
+   "w": "The 2,500 sq ft transborder lounge at Billy Bishop needs no membership and offers coffee, chocolate, charging points and Wi-Fi. It is part of a three-year deal with operator Nieuport Aviation, and a card kiosk is planned.",
+   "y": "A brand-funded free lounge is really a sponsorship sale; a format BLR could pitch to fintech and banking advertisers for a gate area.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "bagglmg",
+   "t": "BA adds Heathrow arrivals meet-and-greet for top-tier members; Priority Pass visit fee rises",
+   "u": "https://www.turningleftforless.com/news-bas-new-heathrow-vip-perk-for-ggl-members-the-end-of-unlimited-priority-pass-access-hiltons-new-diamond-status-tracker/",
+   "src": "Turning Left For Less",
+   "when": "5 Dec, 01:50",
+   "ap": "LHR",
+   "img": "https://www.turningleftforless.com/wp-content/uploads/2023/01/Heathrow-.jpg",
+   "tags": [
+    "meet/Meet & greet",
+    "meet/VIP & concierge",
+    "meet/Memberships & bundles",
+    "peers/Europe"
+   ],
+   "w": "BA Gold Guest List members can now be met on arrival and driven onward in a premium car, without pre-booking, if their membership number is on the booking; companions are not covered. Separately, Priority Pass will raise its charge for paid lounge visits from £24 to £28 from 6 January 2027.",
+   "y": "Airlines are bundling arrival meet-and-greet into elite status, and membership lounge access is getting dearer; both shape demand and pricing for BLR's meet & assist and lounge passes.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "kraken",
+   "t": "The Kraken rum takes over a Berlin airport display as Proximo plans a bigger 2027",
+   "u": "https://www.trbusiness.com/regional-news/international/proximo-spirits-sets-sights-on-kraken-growth-in-gtr/286471",
+   "src": "TRBusiness",
+   "when": "7 Dec, 20:47",
+   "ap": "BER",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/The-Kraken-1000.png",
+   "tags": [
+    "retail/Liquor",
+    "retail/Pop-ups & experiences",
+    "peers/Europe"
+   ],
+   "w": "With Gebr. Heinemann, Proximo is running a two-month, sea-themed display for Kraken Black Cherry at Berlin Brandenburg, aimed at younger legal-age drinkers, as groundwork for more launches and theatrical retail next year.",
+   "y": "Spirits brands are funding eye-catching displays to reach Gen Z; BLR's liquor partners could be asked for similar co-funded activations.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "elchainan",
+   "t": "Estée Lauder brands bring skin consultations and colour analysis to Hainan duty free",
+   "u": "https://www.trbusiness.com/regional-news/asia-pacific/estee-lauder-companies-strengthens-hainan-presence/286446",
+   "src": "TRBusiness",
+   "when": "7 Dec, 16:04",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Estee-Lauder-Hainan-1000-3.png",
+   "tags": [
+    "retail/Beauty & fragrance",
+    "digital/Digital retail",
+    "peers/Asia Pacific"
+   ],
+   "w": "Working with China Duty Free Group and others, the group launched new Estée Lauder and La Mer products, offered personal skin consultations, Clinique skin diagnostics, digital colour analysis and festive gifting from Tom Ford and Jo Malone.",
+   "y": "Consultations and diagnostics give shoppers a reason to stop and spend longer; ideas for BLR's beauty spaces in the international departures area.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "beluga",
+   "t": "Beluga releases a Dubai-skyline vodka edition only for Dubai Duty Free",
+   "u": "https://moodiedavittreport.com/beluga-vodka-launches-dubai-duty-free-exclusive-brings-transatlantic-racing-to-vienna-with-gebr-heinemann/",
+   "src": "Moodie Davitt Report",
+   "when": "7 Dec, 09:29",
+   "ap": "DXB",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/11/Beluga-Caviar-DXB-Dubai-Duty-Free-27.11.2026-e1795798246374.jpg",
+   "tags": [
+    "retail/Liquor",
+    "retail/Duty free",
+    "peers/Middle East"
+   ],
+   "w": "The limited Noble Voyage edition was backed by a November promotion timed for Diwali; the brand also ran a sailing-themed activation in Vienna with Gebr. Heinemann.",
+   "y": "A Diwali-timed exclusive at Dubai shows brands chasing Indian travellers abroad; BLR could ask liquor partners for India-gateway exclusives around festivals.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "twg",
+   "t": "TWG Tea opens its largest store and first tea museum at Changi",
+   "u": "https://insideretail.asia/2026/12/07/maranda-barnes-on-twgs-largest-flagship-and-first-tea-museum-at-changi-airport/",
+   "src": "Inside Retail Asia",
+   "when": "7 Dec, 08:21",
+   "ap": "SIN",
+   "img": "https://insideretail.asia/wp-content/uploads/2026/12/TWG-Tea-Gallery-at-Changi-Airport-Terminal-3-1.jpg",
+   "tags": [
+    "retail/Local & souvenirs",
+    "fnb/Cafés & coffee",
+    "retail/Pop-ups & experiences",
+    "peers/Asia Pacific"
+   ],
+   "w": "The Singapore tea brand's new T3 flagship pairs shopping with a museum space, part of a push to give shoppers an experience that brings them back rather than just a product.",
+   "y": "A home-grown brand using the airport as its flagship stage is a model for Karnataka coffee, silk or sandalwood brands at BLR.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "klia",
+   "t": "Kuala Lumpur airport expects 5.5 million passengers over the year-end holidays",
+   "u": "https://www.malaymail.com/news/malaysia/2026/12/07/klia-braces-for-55-million-passengers-over-year-end-holidays-flags-dec-18-19-as-busiest-days/246274",
+   "src": "Malay Mail",
+   "when": "7 Dec, 07:48",
+   "ap": "KUL",
+   "img": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378433.webp",
+   "tags": [
+    "peers/Asia Pacific",
+    "aviation/Operations",
+    "cabs/Car parking"
+   ],
+   "w": "From 3 December to 3 January KLIA expects about 180,000 passengers a day, with 18 and 19 December the busiest (64,000 and 45,000 departures). Travellers are told to use public transport or pre-book parking; more check-in counters and automated lanes are being added.",
+   "y": "A reminder to publish BLR's own peak days early and push pre-booked parking and pickups before the Christmas rush.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "fatpass",
+   "t": "Fresno airport will let non-flyers through security to shop and eat with a free pass",
+   "u": "https://www.fresnobee.com/news/local/article318405482.html",
+   "src": "The Fresno Bee",
+   "when": "7 Dec, 22:19",
+   "ap": "FAT",
+   "img": "https://www.fresnobee.com/public/latest-news/sl82hh/picture314310654/alternates/LANDSCAPE_1200/FRS_Fresnoairportexpansion_03.JPG",
+   "tags": [
+    "digital/Passenger tech & experience",
+    "fnb/Dining & food halls",
+    "retail/Sales & performance",
+    "peers/Americas"
+   ],
+   "w": "FATPass is free but needs an online application and a background check; holders go through normal TSA screening with ID. It is in a soft launch, the first time since 2001 that non-ticketed visitors can go airside there.",
+   "y": "Opening airside shops to locals is one way to add footfall; Indian security rules make it unlikely at BLR, but it supports landside retail for meeters and greeters.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "dxbbio",
+   "t": "Dubai Airports aims for passport-free travel within five years",
+   "u": "https://www.onmanorama.com/travel/travel-news/2026/12/07/dubai-passport-free-travel-plan.html",
+   "src": "Onmanorama",
+   "when": "7 Dec",
+   "ap": "DXB",
+   "tags": [
+    "digital/Biometrics & fast processing",
+    "peers/Middle East"
+   ],
+   "w": "Passengers would check in and cross the border using face recognition and a digital identity instead of documents, cutting queues; Dubai is also building Al Maktoum up to 260 million passengers a year.",
+   "y": "Faster processing frees passenger time for shopping and dining; BLR's Digi Yatra work is on the same path.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "lyftbos",
+   "t": "Lyft starts $10 flat-fare airport shuttles to Boston Logan",
+   "u": "https://www.masslive.com/boston/2026/12/lyft-launches-10-flat-fee-shuttle-service-to-logan-airport.html",
+   "src": "MassLive",
+   "when": "~7 Dec",
+   "ap": "BOS",
+   "tags": [
+    "cabs/Cabs & pickups",
+    "peers/Americas"
+   ],
+   "w": "14-seat vans run from fixed stops in Cambridge and Somerville with no surge pricing; riders can book up to six seats in the app. The shuttles, like Uber's, came from a deal with Massport to avoid a big ride-hailing fee rise, and riders get a pass to the front of the security queue.",
+   "y": "Pooled app shuttles reduce kerbside congestion; an idea to raise with app operators at BLR alongside the Metro opening.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "skytrax",
+   "t": "Star Alliance's Paris lounge named the world's best alliance lounge for 2026",
+   "u": "https://aviationa2z.com/index.php/2026/12/06/10-best-airline-alliance-lounges-in-the-world-2026/",
+   "src": "Aviation A2Z",
+   "when": "6 Dec, 10:08",
+   "img": "https://aviationa2z.com/wp-content/uploads/2023/10/Star-Alliance-CDG-5-LR.jpg",
+   "tags": [
+    "lounges/Airline lounges"
+   ],
+   "w": "In Skytrax's ranking the Star Alliance lounges at Paris CDG and Los Angeles came first and second, followed by SkyTeam at Frankfurt, oneworld at Incheon and Star Alliance at Guangzhou.",
+   "y": "Shared alliance lounges are a way to serve several airlines from one space, relevant as BLR adds international carriers in T2.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "itahon",
+   "t": "ITA Airways adds meet-and-greet and fast track for its top-tier frequent flyers",
+   "u": "https://www.theflightclub.it/en/2026/12/ita-airways-is-starting-to-treat-hon-circle-members-with-kid-gloves-but-theres-still-a-long-way-to-go-before-it-meets-the-groups-standards/",
+   "src": "The Flight Club",
+   "when": "5 Dec, 22:37",
+   "tags": [
+    "meet/Meet & greet",
+    "meet/VIP & concierge",
+    "lounges/Airline lounges",
+    "peers/Europe"
+   ],
+   "w": "HON Circle members now get a dedicated host at some intercontinental airports, fast track through immigration where allowed and a car to remote stands at Rome Fiumicino. Crowded lounges remain a weak point until a large new lounge opens in Fiumicino T1.",
+   "y": "Airlines are buying meet-and-greet for their best customers; an opportunity for BLR's meet & assist team to sell B2B packages to carriers.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "adperu",
+   "t": "Airport Dimensions wins exclusive lounge rights at 12 Peruvian regional airports",
+   "u": "https://moodiedavittreport.com/airport-dimensions-secures-exclusive-lounge-rights-at-12-peruvian-regional-airports/",
+   "src": "Moodie Davitt Report",
+   "when": "4 Dec, 12:57",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Peru-render-3.12.26-AD.png",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "meet/Memberships & bundles",
+    "peers/Americas"
+   ],
+   "w": "Under a deal with Aeropuertos del Perú it takes over ten existing lounges and will bring them into its 'The Club' brand, keeping access for Priority Pass and LoungeKey members.",
+   "y": "Regional airport groups are handing lounges to one specialist operator; a reference for any lounge tender across smaller South Indian airports.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "wiseguy",
+   "t": "Washington Reagan adds local favourite Wiseguy Pizza with SSP America",
+   "u": "https://www.futuretravelexperience.com/2026/12/ronald-reagan-washington-national-airport-expands-dining-offering-with-wiseguy-pizza/",
+   "src": "Future Travel Experience",
+   "when": "5 Dec, 18:04",
+   "ap": "DCA",
+   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Ronald-Reagan-Washington-National-Airport-SSP-America.jpg",
+   "tags": [
+    "fnb/Quick service & food to go",
+    "fnb/Local & regional cuisine",
+    "fnb/Operators & contracts",
+    "peers/Americas"
+   ],
+   "w": "The New York-style pizzeria, run by SSP America with the airports authority, serves classics plus specialities such as Buffalo Chicken.",
+   "y": "Bringing a loved local name in through a big operator keeps quality consistent; a template for Bengaluru favourites at BLR.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "hel",
+   "t": "Helsinki airport sets up an 'Emotional Baggage Drop' for arriving visitors",
+   "u": "https://www.futuretravelexperience.com/2026/12/helsinki-airport-transforms-arrivals-experience-with-unique-emotional-baggage-drop/",
+   "src": "Future Travel Experience",
+   "when": "5 Dec, 18:19",
+   "ap": "HEL",
+   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Helsinki-Airport-Emotional-Baggage-Drop.jpg",
+   "tags": [
+    "ads/Brand campaigns",
+    "digital/Passenger tech & experience",
+    "peers/Europe"
+   ],
+   "w": "Finavia and Helsinki Partners invite arrivals, especially UK visitors, to write down a worry and leave it behind, playing on Finland's 'happiest country' image ahead of the Christmas season.",
+   "y": "A cheap, shareable arrivals idea that doubles as destination marketing; Karnataka Tourism could co-fund something similar in BLR arrivals.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "nmibus",
+   "t": "Buses to Navi Mumbai airport are being withdrawn for lack of riders",
+   "u": "https://www.freepressjournal.in/mumbai/navi-mumbai-airport-faces-public-transport-challenges-as-msrtc-chalo-bus-and-cityflo-suspend-services-amid-poor-patronage",
+   "src": "Free Press Journal",
+   "when": "4 Dec, 20:52",
+   "ap": "NMI",
+   "india": true,
+   "tags": [
+    "cabs/Cabs & pickups",
+    "peers/India"
+   ],
+   "w": "MSRTC stopped its Dadar, Borivali and Pune buses after carrying about 60 people in two months, and Chalo and CityFlo dropped their airport-to-airport links. Passengers complain of ₹800–900 prepaid taxis and cabs dispatched in batches; a prepaid auto counter is planned.",
+   "y": "Shows that passengers still choose cabs over buses; BLR's Metro planning should allow for continuing strong pickup demand.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "tfsq2",
+   "t": "Travel Food Services' quarterly profit jumps 52% on airport dining and lounges",
+   "u": "https://www.sahi.com/news/travel-food-services-q2-net-profit-rises-to-1-46-billion-on-4-25-billion-revenue",
+   "src": "SAHI",
+   "when": "12 Nov",
+   "india": true,
+   "tags": [
+    "fnb/Sales & performance",
+    "fnb/Operators & contracts",
+    "lounges/Airport & independent lounges",
+    "peers/India"
+   ],
+   "w": "The airport food and lounge operator's July–September net profit rose to ₹146 crore from ₹95.8 crore as revenue grew 19% to ₹425 crore; EBITDA was ₹158 crore at a margin of about 37%.",
+   "y": "An Indian F&B operator growing profit far faster than passenger traffic is a useful benchmark when BLR sets concession fees and spend targets with its own F&B partners.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "bomt2pickup",
+   "t": "Mumbai T2's pickup reshuffle lifts Uber's satisfaction score from 24 to 40",
+   "u": "https://www.ndtvprofit.com/india/mumbai-airport-t2-pickups-normal-uber-satisfaction-score-jumped-to-40-after-p6-shift-jeet-adani-12426304",
+   "src": "NDTV Profit",
+   "when": "6 Dec, 22:25",
+   "ap": "BOM",
+   "india": true,
+   "img": "https://c.ndtvimg.com/2026-11/3h8t4sno_photo-mumbai-airportx_625x300_11_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+   "tags": [
+    "cabs/Cabs & pickups",
+    "cabs/Car parking",
+    "peers/India"
+   ],
+   "w": "Adani Airports' Jeet Adani says T2 pickups have settled since Uber moved to P6 and private cars to the easier-to-reach P4. Uber now averages about 10,000 pickups a day against roughly 4,500 for other services such as Ola and yellow cabs, and its NPS has risen from 24 to 40.",
+   "y": "A live test of giving the busiest app its own pickup zone; a useful comparison for BLR's pickup layout and cab queues ahead of the holiday peak.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "kolkatahc",
+   "t": "Court ruling keeps Kolkata airport's duty-free shops shut into winter",
+   "u": "https://www.millenniumpost.in/bengal/hc-upholds-rejection-of-licence-for-kolkata-airport-duty-free-shops-685916",
+   "src": "Millennium Post",
+   "when": "6 Dec, 23:41",
+   "ap": "CCU",
+   "india": true,
+   "tags": [
+    "retail/Duty free",
+    "retail/Operators & contracts",
+    "peers/India"
+   ],
+   "w": "The Calcutta High Court sided with customs: Nuance Group (India), which got AAI's letter of intent for the Kolkata duty-free concession in May 2026, cannot receive the special warehouse licence it needs because of past customs penalties. The outlets remain closed.",
+   "y": "A duty-free award means little without the customs warehouse licence, so a bidder's licensing history is worth checking early in any BLR duty-free tender.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "bhxcadbury",
+   "t": "Birmingham Airport's revamped duty free puts hometown Cadbury centre stage",
+   "u": "https://www.birmingham-now.co.uk/news/26781041.inside-birmingham-airports-new-cadbury-duty-free-shop/",
+   "src": "Birmingham Now",
+   "when": "6 Dec, 10:30",
+   "ap": "BHX",
+   "img": "https://www.birmingham-now.co.uk/resources/images/21789762.jpg?type=og-image",
+   "tags": [
+    "retail/Duty free",
+    "retail/Local & souvenirs",
+    "retail/Confectionery & gifts",
+    "peers/Europe"
+   ],
+   "w": "The refurbished World Duty Free store adds more than 20 brands, a whisky tasting area, luxury fragrance and digital screens. A dedicated Cadbury shop plays on the chocolate maker's Birmingham roots.",
+   "y": "The same idea as BLR's Karnataka coffee gift box: a local brand with a story gives departing passengers a reason to buy.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "bomslots",
+   "t": "Airlines challenge Mumbai airport's plan to push 12 foreign carriers to Navi Mumbai",
+   "u": "https://indianexpress.com/article/cities/mumbai/mumbai-airport-slots-aoc-mial-foreign-airlines-navi-mumbai-shift-summer-2027-10993874/",
+   "src": "The Indian Express",
+   "when": "6 Dec, 14:09",
+   "ap": "BOM",
+   "india": true,
+   "img": "https://images.indianexpress.com/2026/12/airport.jpg",
+   "tags": [
+    "peers/India",
+    "aviation/Rules & policy",
+    "aviation/Airlines & traffic"
+   ],
+   "w": "In a 2 December letter, Mumbai's airline operators committee asked MIAL for proof that the aviation ministry approved denying summer-2027 slots to 12 foreign airlines. The move would shift about 16 daily international departures to 14 destinations, and MIAL links it to the Terminal 1 rebuild.",
+   "y": "If Mumbai squeezes international capacity in 2027, some foreign carriers may look elsewhere in India for growth; worth tracking for BLR's 2027 retail and lounge planning.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "chennaicab",
+   "t": "Chennai airport will add a second cab-pickup plaza once T3 opens",
+   "u": "https://www.thehindu.com/news/cities/chennai/aai-to-build-a-second-plaza-for-cab-pick-ups-at-chennai-airport/article71783696.ece",
+   "src": "The Hindu",
+   "when": "6 Dec, 19:40",
+   "ap": "MAA",
+   "india": true,
+   "img": "https://th-i.thgim.com/public/incoming/6hx3l8/article71784064.ece/alternates/LANDSCAPE_1200/4871_13_9_2026_13_17_6_1_DSC_2298.JPG",
+   "tags": [
+    "cabs/Cabs & pickups",
+    "peers/India"
+   ],
+   "w": "AAI will start a second app-cab pickup plaza next year when the new T3 international terminal opens, so T3 and T4 passengers don't face a long walk. The first plaza, built to ease congestion at T1, opened three months ago after delays.",
+   "y": "Chennai is doubling down on dedicated pickup plazas; a close comparison for BLR's cab-zone design and walking distances.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "heathrowegates",
+   "t": "Heathrow arrivals to get contactless face-scan eGates by early 2027",
+   "u": "https://www.executivetraveller.com/australian-passports-london-heathrow-arrival-egates",
+   "src": "Executive Traveller",
+   "when": "7 Dec",
+   "ap": "LHR",
+   "img": "https://www.executivetraveller.com/photos/view/size:1200,675/6b15d608dd1443aca5a464d0dd799465-london-heathrow-uk-border-2000a-3-2.jpg",
+   "tags": [
+    "digital/Biometrics & fast processing",
+    "peers/Europe"
+   ],
+   "w": "Eligible arrivals, including Australians, will simply look at a camera instead of scanning a passport; the UK says it is up to 25% faster. The system already runs at Birmingham and East Midlands, and a biometric passport is still needed.",
+   "y": "Quicker border exits mean passengers reach arrivals shops and the kerb sooner; relevant as BLR grows its own fast-track immigration.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "cbic",
+   "t": "Tighter customs warehousing rules from 1 January cover bonded goods",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/cbic-set-for-major-customs-warehousing-overhaul-from-jan-1/articleshow/136496230.cms",
+   "src": "The Economic Times",
+   "when": "~6 Dec",
+   "india": true,
+   "img": "https://img.etimg.com/thumb/msid-136496264,width-1200,height-900,imgsize-118272,overlay-economictimes/articleshow.jpg",
+   "tags": [
+    "retail/Duty free",
+    "aviation/Rules & policy"
+   ],
+   "w": "CBIC will require electronic tracking of bonded cargo, digital inventory systems and transit insurance linked to the duty value, plus a ₹2 crore minimum solvency for public warehouses.",
+   "y": "Duty-free stock moves through bonded warehouses, so BLR's duty-free operator may face new compliance steps and costs from January.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "amdaerocity",
+   "t": "Adani plans a ₹1,235 crore Aerocity at Ahmedabad airport by October 2029",
+   "u": "https://timesofindia.indiatimes.com/city/ahmedabad/hotels-to-high-street-ahmedabad-aerocity-targets-october-2029-launch/articleshow/136488645.cms",
+   "src": "The Times of India",
+   "when": "~6 Dec",
+   "ap": "AMD",
+   "india": true,
+   "img": "https://static.toiimg.com/thumb/msid-134419329,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "tags": [
+    "peers/India",
+    "retail/Tenders & new terminals",
+    "fnb/Dining & food halls",
+    "cabs/Car parking"
+   ],
+   "w": "The 61,350 sq m scheme will have Taj and Vivanta hotels, high-street shops, restaurants, offices, a convention centre and about 2,210 parking spaces, and it is aimed at city residents as well as flyers.",
+   "y": "A benchmark for airport-city retail and dining that draws non-flyers, comparable with BLR's own airport-city plans.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "hmshostbna",
+   "t": "HMSHost wins 10 years at Nashville with Hawkers Asian Street Food and Turkey and the Wolf",
+   "u": "https://www.futuretravelexperience.com/2026/12/nashville-international-airport-enhances-passenger-experience-with-new-dining-concepts-and-digital-technology/",
+   "src": "Future Travel Experience",
+   "when": "5 Dec, 17:36",
+   "ap": "BNA",
+   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Nashville-International-Airport-HMSHost.jpg",
+   "tags": [
+    "fnb/Operators & contracts",
+    "fnb/Dining & food halls",
+    "peers/Americas",
+    "digital/Digital retail"
+   ],
+   "w": "Under a deal with Fraport Nashville, Hawkers opens in Concourse A in July 2028 and Turkey and the Wolf in Concourse C. Both will offer digital ordering and the Club Avolta loyalty scheme.",
+   "y": "Another long concession pairing well-known street-food and local brands with app ordering and loyalty, a useful template for BLR's next F&B awards.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "deloittebacl",
+   "t": "Deloitte and Bengaluru Airport City team up to fill a planned GCC business park",
+   "u": "https://www.moneycontrol.com/technology/deloitte-india-bengaluru-airport-city-tie-up-to-offer-gcc-solutions-at-a-nearly-30-lakh-sq-ft-business-park-article-14096366.html",
+   "src": "Moneycontrol",
+   "when": "4 Dec, 18:36",
+   "ap": "BLR",
+   "india": true,
+   "img": "https://images.moneycontrol.com/static-mcnews/2026/12/20261204130102_Modern-Corporate-Campus-and-Airport-Skyline.png",
+   "tags": [
+    "retail/Tenders & new terminals",
+    "fnb/Tenders & new terminals"
+   ],
+   "w": "Deloitte India and BACL signed an MoU to offer end-to-end services to global capability centres at a planned business park of about 30 lakh sq ft beside the airport, aimed at aerospace, IT, healthcare and banking firms.",
+   "y": "Thousands of office workers next to the airport would be a new weekday audience for landside F&B, shops, parking and ad sites.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "lhjfk",
+   "t": "Lufthansa Group details its 21,500 sq ft flagship lounge at JFK T6",
+   "u": "https://www.futuretravelexperience.com/2026/12/new-lufthansa-group-flagship-lounge-at-jfk-terminal-6-to-bring-upgraded-level-of-premium-hospitality/",
+   "src": "Future Travel Experience",
+   "when": "5 Dec, 18:30",
+   "ap": "JFK",
+   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/Lufthansa-Group-JFK-Terminal-6-lounge.jpg",
+   "tags": [
+    "lounges/Airline lounges",
+    "peers/Americas"
+   ],
+   "w": "Opening in 2027 for Lufthansa, SWISS, Austrian and Brussels Airlines passengers, it will have First Class areas, family rooms, showers, direct access to two gates and New York-themed food including a live bagel station.",
+   "y": "Sets the bar for long-haul premium lounges as premium-cabin traffic at BLR grows, for example with Air India's Premium Economy to Heathrow.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "valentino",
+   "t": "Valentino opens a 120 sq m boutique at Istanbul Airport with Unifree",
+   "u": "https://moodiedavittreport.com/maison-valentino-finds-a-new-home-at-istanbul-airport-with-iga-and-unifree-duty-free/",
+   "src": "Moodie Davitt Report",
+   "when": "2 Dec, 19:57",
+   "ap": "IST",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Valentino-Istanbul-Unifree-IGA-2.12.2026.jpg",
+   "tags": [
+    "retail/Luxury & watches",
+    "retail/Fashion & apparel",
+    "peers/Europe"
+   ],
+   "w": "The international-departures boutique sells women's ready-to-wear, Valentino Garavani accessories and eyewear in a couture-style fit-out. It opened on 27 October with IGA and Unifree.",
+   "y": "A hub landing a mono-brand luxury store through its duty-free partner, a possible route for luxury space in BLR's T2 expansion.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "ppgzambia",
+   "t": "Plaza Premium will run 19 VIP lounges across Zambia's four international airports",
+   "u": "https://asianaviation.com/posts/hong-kongs-plaza-premium-expands-africa-footprint",
+   "src": "Asian Aviation",
+   "when": "2 Dec",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "meet/VIP & concierge"
+   ],
+   "w": "Zambia Airports Corporation signed PPG to design, fit out, run and maintain the lounges as it aims to raise non-aeronautical income to 30% of revenue by 2031.",
+   "y": "Airports are handing VIP lounges to specialists to grow non-aero income, a model relevant to how BLR runs its VIP and lounge offer.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "changi1g",
+   "t": "Changi breaks ground on a three-storey glasshouse with up to ten restaurants and bars",
+   "u": "https://moodiedavittreport.com/changi-airport-and-1-group-break-ground-on-landmark-three-storey-dining-and-lifestyle-destination/",
+   "src": "Moodie Davitt Report",
+   "when": "4 Dec, 19:49",
+   "ap": "SIN",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/1-Conserva³-Changi-4.12.26-5.jpeg",
+   "tags": [
+    "fnb/Dining & food halls",
+    "fnb/Bars & pubs",
+    "peers/Asia Pacific"
+   ],
+   "w": "Changi Airport Group and 1-Group are building 1-Conserva³, a 1,648 sq m 'tropical glasshouse' with up to ten dining, bar and lifestyle venues and a rooftop events space, due in Q3 2028.",
+   "y": "A model for a destination dining and events venue that draws locals as well as flyers, relevant to BLR's landside and T2 Phase II plans.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "clearpbi",
+   "t": "CLEAR will sell a $99–179 curb-to-gate concierge at Palm Beach from January",
+   "u": "https://www.bradenton.com/news/state/florida/article318394075.html",
+   "src": "Bradenton Herald",
+   "when": "4 Dec, 19:00",
+   "ap": "PBI",
+   "tags": [
+    "meet/VIP & concierge",
+    "meet/Meet & greet",
+    "peers/Americas"
+   ],
+   "w": "The service adds kerbside meeting, help with bags and check-in, faster security and an escort to the gate. CLEAR pays the county 10% of gross receipts plus annual fees, and already offers it at 63 airports.",
+   "y": "A clear pricing and revenue-share reference for BLR's own meet & assist products.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
+   "id": "aimaharaja",
+   "t": "Air India limits status-based lounge access from 5 December; Bengaluru stays on the list",
+   "u": "https://livefromalounge.com/cost-cutting-air-india-curtails-maharaja-club-lounge-access-from-december-5-2026/",
+   "src": "Live From A Lounge",
+   "when": "2 Dec, 19:06",
+   "india": true,
+   "tags": [
+    "lounges/Airline lounges",
+    "meet/Memberships & bundles"
+   ],
+   "w": "Maharaja Club Gold and Platinum members flying economy or premium economy now get free lounge access only at Delhi, Mumbai, Bengaluru and a short list of overseas stations. Hyderabad, Chennai, Kolkata, Dubai and Paris drop off; business and first class are unchanged.",
+   "y": "Bengaluru keeps the benefit while Hyderabad and Chennai lose it, so BLR lounge use by Air India status holders should hold up; watch for elite flyers looking for paid lounge access elsewhere.",
+   "ed": "Tuesday 8 December 2026"
+  },
+  {
    "id": "ubersahayak",
    "t": "Uber launches free 'Sahayak' escorts at Mumbai T2 amid cab-pickup complaints",
    "u": "https://indianexpress.com/article/cities/mumbai/mumbai-airport-t2-cabs-crisis-uber-sahayak-elderly-passengers-10990223/",
@@ -990,7 +1851,8 @@
     "peers/India"
    ],
    "w": "Senior citizens, pregnant women and passengers with reduced mobility get staff to walk them to Uber's P6 pickup zone, help with bags and booking, an express queue and a waiting area with refreshments and charging. It follows November's reshuffle of T2 pickup and parking.",
-   "y": "An aggregator is now paying for meet-and-assist style help at the kerb; a model BLR could ask cab partners to fund, or package with its own assistance services."
+   "y": "An aggregator is now paying for meet-and-assist style help at the kerb; a model BLR could ask cab partners to fund, or package with its own assistance services.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "melt1",
@@ -1006,38 +1868,8 @@
     "peers/Asia Pacific"
    ],
    "w": "T1 Crossing brings Country Road, Witchery, Samsonite, L'Occitane and Paire, with Läderach and kikki.K due in 2027. The airport expects over 750,000 Qantas passengers through the terminal over the holidays.",
-   "y": "Shows a domestic terminal getting a proper fashion and lifestyle mix, a useful comparison for BLR's domestic piers."
-  },
-  {
-   "id": "blrt2",
-   "t": "L&T wins the contract to build Phase II of BLR's Terminal 2",
-   "u": "https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece",
-   "src": "The Hindu",
-   "when": "2 Dec, 16:15",
-   "ap": "BLR",
-   "india": true,
-   "img": "https://th-i.thgim.com/public/incoming/xv1n5w/article71768816.ece/alternates/LANDSCAPE_1200/_JAI4413.JPG",
-   "tags": [
-    "retail/Tenders & new terminals",
-    "fnb/Tenders & new terminals",
-    "aviation/Operations"
-   ],
-   "w": "BIAL has given L&T an EPC order worth ₹5,000–10,000 crore for T2 Phase II. It adds 20 million passengers a year, taking T2 to 45 MPPA, and covers civil, systems and apron works.",
-   "y": "A bigger T2 means new retail, F&B, lounge and media space to plan, so the commercial layout and tender timeline are worth tracking from now."
-  },
-  {
-   "id": "adpvip",
-   "t": "Paris airports sell VIP services and private Seine cruises to Japanese luxury travellers",
-   "u": "https://www.travelvoice.jp/english/20261202-160740",
-   "src": "Travel Voice",
-   "when": "2 Dec",
-   "tags": [
-    "meet/VIP & concierge",
-    "meet/Memberships & bundles",
-    "peers/Europe"
-   ],
-   "w": "Groupe ADP is marketing its Extime brand, VIP transfers, fast-track and the Extime Club, plus experiences from its newly acquired Paris Experience Group, through Japanese travel firms.",
-   "y": "Shows an airport bundling meet & assist with city experiences and selling through travel agents, an idea for BLR's VIP offer."
+   "y": "Shows a domestic terminal getting a proper fashion and lifestyle mix, a useful comparison for BLR's domestic piers.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "jfk",
@@ -1046,6 +1878,7 @@
    "src": "Moodie Davitt Report",
    "when": "2 Dec, 02:12",
    "ap": "JFK",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/JFK-T6-1.12.26-artwork-plus-FB-2.jpeg",
    "tags": [
     "retail/Tenders & new terminals",
     "fnb/Dining & food halls",
@@ -1054,7 +1887,7 @@
    ],
    "w": "Phase one of the US$4.2bn terminal opened with New York food names alongside retail brands, including Avolta's NYC Duty Free. The terminal is due for completion in 2028.",
    "y": "The 'sense of place' approach, applied at scale in an international terminal.",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/JFK-T6-1.12.26-artwork-plus-FB-2.jpeg"
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "cxjfk",
@@ -1063,6 +1896,7 @@
    "src": "The Standard (HK)",
    "when": "2 Dec",
    "ap": "JFK",
+   "img": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/ab520b8519dce4824630737d7f1c0553/2026-12/2026-12-02_060040.png",
    "tags": [
     "lounges/Airline lounges",
     "meet/VIP & concierge",
@@ -1070,7 +1904,7 @@
    ],
    "w": "The lounge opens as Cathay moves into JFK's new Terminal 6, along with its first premium check-in outside Hong Kong.",
    "y": "New terminals pull in airline lounges and premium check-in, and that space planning shapes where the high-spend passengers dwell.",
-   "img": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/ab520b8519dce4824630737d7f1c0553/2026-12/2026-12-02_060040.png"
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "osmo",
@@ -1087,7 +1921,8 @@
     "peers/India"
    ],
    "w": "Agency OSMO built a rugged rock installation for the Duster Hybrid E-Tech 160 along the arrivals exit at Delhi's IGI, pitching it as experiential outdoor media rather than a standard ad.",
-   "y": "Car launches are big spenders on airport space; arrivals-exit product displays are a format BLR can package for auto brands."
+   "y": "Car launches are big spenders on airport space; arrivals-exit product displays are a format BLR can package for auto brands.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "hkgppg",
@@ -1096,13 +1931,14 @@
    "src": "Future Travel Experience",
    "when": "1 Dec",
    "ap": "HKG",
+   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/HKIA-PPG-Rhythms-Landside.jpg",
    "tags": [
     "lounges/Airport & independent lounges",
     "peers/Asia Pacific"
    ],
    "w": "Plaza Premium's Rhythms Landside, about 750 sq m between Terminals 1 and 2, has zones for live music, wellness and work, open 6 am to midnight; a 90-minute stay starts at around HK$650. Cathay Pacific will not reopen its own arrivals lounge.",
    "y": "A landside lounge earns from meeters, greeters and early arrivals, not just departing passengers.",
-   "img": "https://www.futuretravelexperience.com/wp-content/uploads/2026/12/HKIA-PPG-Rhythms-Landside.jpg"
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "sydpp",
@@ -1117,7 +1953,8 @@
     "peers/Asia Pacific"
    ],
    "w": "Plaza Premium's 112-seat lounge in T2 is open to passengers of any airline, with a buffet, barista coffee, showers and paid alcohol. Cairns is next.",
-   "y": "A low-price, pay-at-the-door domestic lounge widens the market beyond card and airline-status holders, a model for BLR's domestic side."
+   "y": "A low-price, pay-at-the-door domestic lounge widens the market beyond card and airline-status holders, a model for BLR's domestic side.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "mms",
@@ -1127,6 +1964,7 @@
    "when": "1 Dec, ~13:30",
    "ap": "BOM",
    "india": true,
+   "img": "https://etimg.etb2bimg.com/thumb/msid-136253859,imgsize-88068,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/domestic/indias-first-mms-duty-free-experience-opens-at-mumbai-airport-terminal-2.jpg",
    "tags": [
     "retail/Confectionery & gifts",
     "retail/Pop-ups & experiences",
@@ -1134,7 +1972,7 @@
    ],
    "w": "Ospree Duty Free and Mars Wrigley opened a 50 sq m branded store with pick-and-mix, personalised gifts and a Crocs collaboration, the seventh of its kind worldwide.",
    "y": "A peer airport betting on experiential confectionery, a useful benchmark for BLR's international areas.",
-   "img": "https://etimg.etb2bimg.com/thumb/msid-136253859,imgsize-88068,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/domestic/indias-first-mms-duty-free-experience-opens-at-mumbai-airport-terminal-2.jpg"
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "vgaads",
@@ -1150,7 +1988,8 @@
     "peers/India"
    ],
    "w": "The seven-year concession covers 11,248 sq ft of indoor and outdoor media in the new terminal. Bidders pay the higher of ₹46.59 lakh a month or ₹54 per passenger, both rising 5% a year, with 50% off in year one.",
-   "y": "A current Indian benchmark for how airport media is priced, with a per-passenger floor that rises with traffic."
+   "y": "A current Indian benchmark for how airport media is priced, with a per-passenger floor that rises with traffic.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "ohare",
@@ -1159,6 +1998,7 @@
    "src": "TRBusiness",
    "when": "1 Dec, 20:25",
    "ap": "ORD",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Chicago-ORD-Concourse-D.jpg",
    "tags": [
     "retail/Tenders & new terminals",
     "fnb/Tenders & new terminals",
@@ -1166,7 +2006,7 @@
    ],
    "w": "O'Hare is seeking operators for 26 F&B and retail units in its new Concourses D and L at Terminal 3. Bids are due 29 January 2027.",
    "y": "A live example of how a big hub packages units and builds local-culture and small-business goals into a tender.",
-   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/Chicago-ORD-Concourse-D.jpg"
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "blrfti",
@@ -1181,7 +2021,8 @@
     "meet/VIP & concierge"
    ],
    "w": "The FTI-TTP enrolment counter at T2, opposite Departure Gate 3, handles document checks, photos and biometrics so eligible Indians and OCI holders can use the e-gates.",
-   "y": "Faster immigration frees time for shopping and dining; also a talking point for meet-and-assist packages aimed at frequent international flyers."
+   "y": "Faster immigration frees time for shopping and dining; also a talking point for meet-and-assist packages aimed at frequent international flyers.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "yyzsuites",
@@ -1197,7 +2038,8 @@
     "peers/Americas"
    ],
    "w": "Canada's first Wait N' Rest suites in Terminal 3 offer a bed, desk and shower by the hour or overnight. More are planned for Terminal 1.",
-   "y": "Hourly private rooms sit between a lounge and a hotel; a possible add-on for transit and early-morning passengers."
+   "y": "Hourly private rooms sit between a lounge and a hotel; a possible add-on for transit and early-morning passengers.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "blr080",
@@ -1211,7 +2053,8 @@
     "lounges/Airport & independent lounges"
    ],
    "w": "In the Condé Nast Traveller India readers' awards, BLR's 080 International Lounge topped the lounge category and the airport ranked third among favourite international airports, behind Changi and Doha.",
-   "y": "Our own lounge is now a reader-voted national benchmark, which is a useful proof point in partner and brand conversations."
+   "y": "Our own lounge is now a reader-voted national benchmark, which is a useful proof point in partner and brand conversations.",
+   "ed": "Tuesday 8 December 2026"
   },
   {
    "id": "adanirewards",
@@ -1220,55 +2063,46 @@
    "src": "ET TravelWorld",
    "when": "~18 Nov",
    "india": true,
+   "img": "https://etimg.etb2bimg.com/thumb/msid-135955657,imgsize-1487875,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/domestic/adani-airport-holdings-launches-revamped-rewards-programme-across-eight-airports-offers-benefits-worth-up-to-inr-65000.jpg",
    "tags": [
     "meet/Memberships & bundles",
     "peers/India"
    ],
    "w": "Adani has relaunched Adani Rewards across Mumbai, Navi Mumbai, Ahmedabad, Lucknow, Jaipur, Guwahati, Mangaluru and Thiruvananthapuram. The tiered membership, worth up to ₹65,000 a year, bundles Pranaam meet-and-greet, lounge access, priority security, parking and dining, retail and duty-free offers, all bookable in the Adani OneApp. The first version signed up 7 million members.",
    "y": "Our nearest competitor is bundling meet & assist with lounges, parking and retail into one membership to lift spend per passenger. A direct benchmark for any BLR bundle or loyalty offer.",
-   "img": "https://etimg.etb2bimg.com/thumb/msid-135955657,imgsize-1487875,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/domestic/adani-airport-holdings-launches-revamped-rewards-programme-across-eight-airports-offers-benefits-worth-up-to-inr-65000.jpg"
+   "ed": "Tuesday 8 December 2026"
   }
  ],
  "TOP": [
-  "chanelblr",
-  "blrmetrot2",
-  "sjauditor",
-  "indigointl",
-  "avoltascan"
+  "sspfy",
+  "blrhanoi",
+  "spjhalt",
+  "wsididi",
+  "diorchangi"
  ],
  "SIXTY": [
   [
-   "Chanel opens a duty-free boutique at BLR.",
-   "Its first at the airport, in T2, with the Les Extraits fragrances sold nowhere else in Bengaluru."
+   "SSP grows sales and profit; its CEO is leaving.",
+   "The travel food giant's FY26 revenue rose about 5%; Patrick Coveney steps down from 26 January."
   ],
   [
-   "The airport Metro will run straight into T2.",
-   "T1 passengers will use a foot-over bridge with travelators; BMRCL and BIAL reviewed station progress."
+   "IndiGo adds a daily Bengaluru–Hanoi flight.",
+   "Starts 21 December, giving BLR a new Southeast Asia departure."
   ],
   [
-   "SpiceJet's auditor has resigned.",
-   "It said it could not get evidence on the airline's survival plan, debts or its ₹5,500 crore fund-raise."
+   "SpiceJet stays grounded until at least 10 Dec.",
+   "The government has given it time to regroup; it hopes to restart on 11 Dec after a ₹5,500 crore fund-raise."
   ],
   [
-   "IndiGo has pulled back from long-haul.",
-   "Ten overseas destinations cut, its 787 leases ended and A350s not due until 2028."
+   "Western Sydney sells DiDi its own pickup zone.",
+   "160 m from the terminal, the app's first dedicated airport zone in Australia or New Zealand."
   ],
   [
-   "Avolta tests checkout-free shopping.",
-   "Scan items with the loyalty app, pay on the phone and walk out, in selected North American stores."
+   "Dior's gingerbread train lands at Changi.",
+   "A festive beauty pop-up with Shilla Duty Free and travel-exclusive gift sets."
   ]
  ],
  "WATCH": [
-  [
-   "5–10 Dec",
-   "SpiceJet scheduled flights paused",
-   "DGCA caps it at 20 daily flights; restart planned 11 Dec if funded"
-  ],
-  [
-   "8 Dec",
-   "Mangaluru taxi and tourist-vehicle shutdown",
-   "Airport-trip boycott planned from 9 Dec over pickup fees"
-  ],
   [
    "9 Dec",
    "Qantas's new Sydney international lounge opens",
@@ -1278,6 +2112,16 @@
    "11 Dec",
    "Kittilä Airport's first lounge opens",
    "Lapland Lounge by Airpro, Finland"
+  ],
+  [
+   "11 Dec",
+   "SpiceJet aims to restart flights",
+   "Smaller schedule, if its fund-raise comes through"
+  ],
+  [
+   "11 Dec",
+   "Plaza Premium's New Chitose lounge opens",
+   "172 seats, Sapporo international departures"
   ],
   [
    "14 Dec",
@@ -1305,9 +2149,19 @@
    "Watch for knock-on delays"
   ],
   [
+   "21 Dec",
+   "IndiGo Bengaluru–Hanoi begins",
+   "Daily nonstop"
+  ],
+  [
    "24 Dec",
    "Long Thanh, Vietnam: planned opening",
    "Airlines want a delay"
+  ],
+  [
+   "27 Dec",
+   "Frankfurt's star-chef food campaign ends",
+   "'The Grand Taste' in T1 and T3"
   ],
   [
    "Late Dec",
@@ -1345,6 +2199,26 @@
    "Up to 25% faster arrivals"
   ],
   [
+   "1 Jan 2027",
+   "Berlin taxis lose the BER rank",
+   "Only local Schönefeld cabs may wait; others must be pre-booked"
+  ],
+  [
+   "1 Jan 2027",
+   "Charleston airport parking rates rise",
+   "$15–35 a day across four tiers"
+  ],
+  [
+   "4 Jan 2027",
+   "Extime–Dior Christmas trail at CDG ends",
+   "'Time Among Stars'"
+  ],
+  [
+   "4 Jan 2027",
+   "BA ends lounge access for Royal Jordanian Gold",
+   "Treated as oneworld Ruby"
+  ],
+  [
    "6 Jan 2027",
    "Priority Pass paid lounge visits rise to £28",
    "From £24"
@@ -1363,6 +2237,11 @@
    "20 Jan 2027",
    "SpiceJet's slots and Dubai rights return",
    "Lent to other Indian airlines until then"
+  ],
+  [
+   "26 Jan 2027",
+   "SSP chief executive steps down",
+   "Successor search under way"
   ],
   [
    "29 Jan 2027",
@@ -1388,6 +2267,11 @@
    "Mar 2027",
    "Watershed opens at BWI Terminal A",
    "85 seats, Maryland seafood"
+  ],
+  [
+   "31 Mar 2027",
+   "Nagpur's interim user-fee order lapses",
+   "₹782 per departing passenger until then"
   ],
   [
    "Apr 2027",
@@ -1452,6 +2336,24 @@
  ],
  "READS": [
   [
+   "How SpiceJet came to a halt, and why Indian airlines keep failing",
+   "https://www.moneycontrol.com/news/business/companies/how-spicejet-came-to-a-grinding-halt-and-why-indian-airlines-keep-failing-14097285.html",
+   "Moneycontrol",
+   "How the airline burned through fresh money, posted a big FY26 loss, and why Indian carriers keep running short of cash despite rising demand."
+  ],
+  [
+   "From open skies to a two-player sky",
+   "https://www.firstpost.com/opinion/from-open-skies-to-a-two-player-sky-spicejet-crisis-demands-a-regulatory-overhaul-14065293.html",
+   "Firstpost",
+   "An opinion piece arguing that India's IndiGo–Air India duopoly calls for a stronger regulator, lower fuel taxes and fairer airport access for new airlines."
+  ],
+  [
+   "International travel holds up as global airport traffic falters",
+   "https://www.dfnionline.com/latest-news/dfni-x-air4casts-traffic-tracker-international-travel-holds-up-as-global-airport-traffic-falters-07-12-2026/",
+   "DFNI",
+   "October data: global airport traffic down 1.5%, the Middle East down sharply and India among the decliners, while China's international traffic grew."
+  ],
+  [
    "Grounded aircraft, mounting debts: can SpiceJet fly again?",
    "https://www.bbc.com/news/articles/c57427wxm38go",
    "BBC News",
@@ -1492,142 +2394,94 @@
    "https://moodiedavittreport.com/yilin-watch-what-do-chinese-travellers-find-when-they-look-you-up-on-xiaohongshu/",
    "Moodie Davitt Report",
    "Yilin Wang on how Xiaohongshu tips and WeChat reviews set Chinese travellers' expectations before they reach a shop or restaurant. Practical for any airport courting Chinese spend."
-  ],
-  [
-   "How the Middle East conflict changed the airport shelf",
-   "https://www.gtrmag.com/blog/beyond-passenger-numbers-how-has-the-middle-east-conflict-changed-the-airport-shelf",
-   "Global Travel Retail Magazine",
-   "Shelf-audit data from Gulf airports shows liquor ranges widening while permanent shelf space shrinks, confectionery ranges thinning on supply problems and promotions pulled back. A data-led look at how retailers manage space when traffic is shaky."
-  ],
-  [
-   "Why Bengaluru airport's cab queues keep growing",
-   "https://the-ken.com/tradetricks/ubers-love-for-airport-rides-is-hurting-you/",
-   "The Ken (subscribers)",
-   "Uber has become the price benchmark for airport rides at BLR. Rival apps try to undercut it, and drivers wait in the lots for higher fares, so passengers queue despite more competition."
-  ],
-  [
-   "Why spend per passenger hasn't come back",
-   "https://moodiedavittreport.com/guest-article-the-line-that-didnt-come-back/",
-   "Moodie Davitt Report",
-   "James Prescott uses 15 years of data to explain why traffic has recovered but spending hasn't: the end of daigou beauty buying, changing Chinese shoppers and Gen Z habits."
   ]
  ],
  "MDRDAY": [
   [
-   "French luxury: Chanel unveils first duty-free boutique at Bengaluru International Airport",
-   "https://moodiedavittreport.com/french-luxury-chanel-unveils-first-duty-free-boutique-at-bengaluru-international-airport/",
-   "Luxury",
-   "Chanel's T2 boutique at BLR, with the Les Extraits collection."
+   "Western Sydney Airport and DiDi join forces in pioneering ground transport deal",
+   "https://moodiedavittreport.com/western-sydney-airport-and-didi-join-forces-in-pioneering-ground-transport-breakthrough/",
+   "Ground transport",
+   "A dedicated DiDi pickup zone 160 m from the WSI terminal."
   ],
   [
-   "Avolta digitally connects shopping and loyalty with Scan, Pay & Travel pilot at North American airports",
-   "https://moodiedavittreport.com/avolta-connects-shopping-and-loyalty-with-scan-pay-travel-pilot-at-north-american-airports/",
-   "Digital",
-   "Scan, pay on the phone and leave with a QR receipt."
-  ],
-  [
-   "Cleared for takeoff: Five brands ink three-year deals for JCDecaux's Western Sydney media network",
-   "https://moodiedavittreport.com/cleared-for-takeoff-five-brands-ink-three-year-deals-for-jcdecauxs-western-sydney-airport-media-network/",
-   "Advertising",
-   "Amex, ANZ, AGL, NRMA and Vodafone are the launch partners."
-  ],
-  [
-   "Heathrow Bears come out of hibernation for Christmas campaign with retail focus",
-   "https://moodiedavittreport.com/heathrow-bears-come-out-of-hibernation-for-ai-created-christmas-campaign-with-retail-focus/",
-   "Brand activation",
-   "Doris and Edward return in a festive film that plugs Reserve & Collect."
-  ],
-  [
-   "International tourist arrivals rise +1.3% in first nine months of 2026 despite geopolitical headwinds",
-   "https://moodiedavittreport.com/international-tourist-arrivals-rise-1-3-in-first-nine-months-of-2026-despite-geopolitical-headwinds/",
-   "Traffic",
-   "1.2 billion trips; Africa and Europe lead, the Middle East falls."
-  ],
-  [
-   "Opinion: Rituals' Lotte Rozemuller on bringing wellbeing to the entire traveller journey",
-   "https://moodiedavittreport.com/opinion-rituals-lotte-rozemuller-on-bringing-wellbeing-to-the-entire-traveller-journey/",
-   "Opinion",
-   "Self-care at every stage of the trip as the brand's 2027 wish."
-  ],
-  [
-   "The road to Antalya: FAB Awards and FAB Superstars Awards 2027 open for entries with 10 March deadline",
-   "https://moodiedavittreport.com/the-road-to-antalya-fab-awards-and-fab-superstars-awards-2027-open-for-entries-with-10-march-deadline/",
-   "Awards",
-   "Airport F&B and hospitality awards, held 3–4 June in Antalya."
-  ],
-  [
-   "Beluga Vodka captures Dubai skyline with travel retail-exclusive Noble Voyage edition",
-   "https://moodiedavittreport.com/beluga-vodka-launches-dubai-duty-free-exclusive-brings-transatlantic-racing-to-vienna-with-gebr-heinemann/",
-   "Liquor",
-   "A Dubai Duty Free exclusive backed by a Diwali promotion."
-  ],
-  [
-   "From cashier to Super Star: ARI honours Travel Retail Sales and Services Abu Dhabi's Juanito Ulanday",
-   "https://moodiedavittreport.com/from-cashier-to-super-star-ari-honours-trss-abu-dhabis-juanito-ulanday/",
-   "People",
-   "An ARI award for a data analyst's work on sales decisions."
-  ],
-  [
-   "Airport Dimensions secures exclusive lounge rights at 12 Peruvian regional airports",
-   "https://moodiedavittreport.com/airport-dimensions-secures-exclusive-lounge-rights-at-12-peruvian-regional-airports/",
-   "Lounges",
-   "Ten existing lounges move into 'The Club' brand."
-  ],
-  [
-   "Interview: How KIX is adapting to a fast-changing passenger mix",
-   "https://moodiedavittreport.com/interview-how-kix-is-adapting-to-a-fast-changing-passenger-mix/",
-   "Airports",
-   "Kansai's commercial chief on life after the T1 renovation."
-  ],
-  [
-   "2026 Recap: Lotte Duty Free rounds up online bestsellers for festive shopping push",
-   "https://moodiedavittreport.com/2026-recap-lotte-duty-free-rounds-up-online-bestsellers-for-festive-shopping-push/",
-   "Duty free",
-   "Bestseller data drives a year-end sale of up to 70% off."
-  ],
-  [
-   "Organico Travel Retail expands regional buyer access to its full portfolio through new website",
-   "https://moodiedavittreport.com/organico-travel-retail-expands-regional-buyer-access-to-its-full-portfolio-through-new-website/",
-   "Liquor",
-   "'The Hive' puts its spirits and cigar brands in one B2B portal for Middle East and Africa retailers."
-  ],
-  [
-   "Bacardi Cocktail Trends Report: Gen Z reinvention, flavour innovation and experience-led drinks culture",
-   "https://moodiedavittreport.com/bacardi-cocktail-trends-report-gen-z-reinvention-flavour-innovation-and-experience-led-drinks-culture/",
-   "Liquor",
-   "Five drinks trends for 2027, now including travel retail."
-  ],
-  [
-   "Changi Airport and 1-Group break ground on landmark three-storey dining and lifestyle destination",
-   "https://moodiedavittreport.com/changi-airport-and-1-group-break-ground-on-landmark-three-storey-dining-and-lifestyle-destination/",
+   "SSP Group delivers full-year sales and earnings growth amid market headwinds; CEO Patrick Coveney to step down",
+   "https://moodiedavittreport.com/ssp-group-delivers-full-year-sales-and-earnings-growth-amid-market-headwinds-ceo-patrick-coveney-to-step-down/",
    "F&B",
-   "A 1,648 sq m glasshouse with up to ten venues, opening Q3 2028."
+   "FY26 revenue up about 5%; a CEO search is under way."
+  ],
+  [
+   "Chivas Regal races to F1 grand finale at DXB and Abu Dhabi Airport with Dubai Duty Free and Lagardère",
+   "https://moodiedavittreport.com/chivas-regal-races-to-formula-1-grand-finale-at-dxb-and-abu-dhabi-airport-with-dubai-duty-free-and-lagardere/",
+   "Liquor",
+   "Twin F1-themed whisky promotions in the Gulf."
+  ],
+  [
+   "SkinCeuticals brings 'Clinical Futurism' to Haitang Bay with China Duty Free Group",
+   "https://moodiedavittreport.com/skinceuticals-brings-clinical-futurism-to-haitang-bay-with-china-duty-free-group/",
+   "Beauty",
+   "First concept store, with skin scans and in-store treatments."
+  ],
+  [
+   "'Time Among Stars' – Extime partners with Dior for immersive seasonal journey at Paris Charles de Gaulle Airport",
+   "https://moodiedavittreport.com/time-among-stars-extime-partners-with-dior-for-immersive-seasonal-journey-at-paris-charles-de-gaulle-airport/",
+   "Brand activation",
+   "A Dior festive trail across CDG's terminals until 4 Jan."
+  ],
+  [
+   "Lotte Duty Free brings sense of place to VIP branding and earns recognition at Korea Design Award",
+   "https://moodiedavittreport.com/lotte-duty-free-brings-a-sense-of-place-to-vip-branding-and-earns-recognition-at-korea-design-award-2026/",
+   "Duty free",
+   "A VIP identity drawn from traditional Korean wooden architecture."
+  ],
+  [
+   "A Voyage of Dreams: Dior and The Shilla Duty Free sparkle in Changi with 'Sweet Atelier' holiday campaign",
+   "https://moodiedavittreport.com/dior-and-the-shilla-duty-free-sparkle-in-changi-with-sweet-atelier-holiday-campaign/",
+   "Beauty",
+   "A gingerbread-train holiday pop-up with gift sets."
+  ],
+  [
+   "Championing Emirati culinary heritage: Emirates Leisure Retail opens Home Bakery at Dubai Airport",
+   "https://moodiedavittreport.com/championing-emirati-culinary-heritage-emirates-leisure-retail-launches-home-bakery-at-dubai-airport/",
+   "F&B",
+   "A beloved local café's first franchise, at DXB."
+  ],
+  [
+   "Shinsegae Duty Free, DealMe and Visa extend cross-border instalment payment service to Incheon Airport",
+   "https://moodiedavittreport.com/shinsegae-duty-free-visa-and-dealme-extend-cross-border-instalment-payment-service-to-incheon-airport/",
+   "Digital",
+   "Pay-in-instalments for Vietnamese Visa cardholders."
+  ],
+  [
+   "Heinemann Oceania reveals new Victoria's Secret boutique at Sydney Airport T1",
+   "https://moodiedavittreport.com/heinemann-oceania-reveals-new-victorias-secret-boutique-at-sydney-airport-t1/",
+   "Fashion",
+   "A 120 sq m store in the international terminal."
   ]
  ],
  "MDR": [
   [
-   "Chanel at BLR",
-   "https://moodiedavittreport.com/french-luxury-chanel-unveils-first-duty-free-boutique-at-bengaluru-international-airport/"
+   "SSP results; CEO to go",
+   "https://moodiedavittreport.com/ssp-group-delivers-full-year-sales-and-earnings-growth-amid-market-headwinds-ceo-patrick-coveney-to-step-down/"
   ],
   [
-   "Avolta Scan, Pay & Travel",
-   "https://moodiedavittreport.com/avolta-connects-shopping-and-loyalty-with-scan-pay-travel-pilot-at-north-american-airports/"
+   "Western Sydney × DiDi",
+   "https://moodiedavittreport.com/western-sydney-airport-and-didi-join-forces-in-pioneering-ground-transport-breakthrough/"
   ],
   [
-   "JCDecaux at Western Sydney",
-   "https://moodiedavittreport.com/cleared-for-takeoff-five-brands-ink-three-year-deals-for-jcdecauxs-western-sydney-airport-media-network/"
+   "Dior at Changi",
+   "https://moodiedavittreport.com/dior-and-the-shilla-duty-free-sparkle-in-changi-with-sweet-atelier-holiday-campaign/"
   ],
   [
-   "Heathrow Bears",
-   "https://moodiedavittreport.com/heathrow-bears-come-out-of-hibernation-for-ai-created-christmas-campaign-with-retail-focus/"
+   "SkinCeuticals in Hainan",
+   "https://moodiedavittreport.com/skinceuticals-brings-clinical-futurism-to-haitang-bay-with-china-duty-free-group/"
   ],
   [
-   "Tourist arrivals +1.3%",
-   "https://moodiedavittreport.com/international-tourist-arrivals-rise-1-3-in-first-nine-months-of-2026-despite-geopolitical-headwinds/"
+   "Shinsegae instalments",
+   "https://moodiedavittreport.com/shinsegae-duty-free-visa-and-dealme-extend-cross-border-instalment-payment-service-to-incheon-airport/"
   ],
   [
-   "FAB Awards 2027 open",
-   "https://moodiedavittreport.com/the-road-to-antalya-fab-awards-and-fab-superstars-awards-2027-open-for-entries-with-10-march-deadline/"
+   "Home Bakery at DXB",
+   "https://moodiedavittreport.com/championing-emirati-culinary-heritage-emirates-leisure-retail-launches-home-bakery-at-dubai-airport/"
   ]
  ],
  "MORE": [
@@ -1649,10 +2503,10 @@
   ]
  ],
  "strip": {
-  "date": "Tuesday 8 December 2026",
-  "updated": "05:52 IST"
+  "date": "Wednesday 9 December 2026",
+  "updated": "05:53 IST"
  },
- "stamp": "2026-12-08T05:52",
- "mdrWhen": "4–7 Dec",
- "readsWhen": "2–7 Dec"
+ "stamp": "2026-12-09T05:53",
+ "mdrWhen": "8–9 Dec",
+ "readsWhen": "2–8 Dec"
 }
