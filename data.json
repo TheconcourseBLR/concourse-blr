@@ -108,6 +108,69 @@
  ],
  "ITEMS": [
   {
+   "id": "blrt2fs",
+   "t": "BLR lays T2 Phase 2 foundation on 15 Dec and starts parallel departures",
+   "u": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-airport-to-begin-t2-expansion-simultaneous-runway-operations-on-december-15-4251159",
+   "src": "Deccan Herald",
+   "when": "11 Dec, 22:31",
+   "ap": "BLR",
+   "india": true,
+   "img": "https://media.assettype.com/deccanherald%2F2026-11-02%2Froa9qj9g%2Ffile83loq7tz33c17zgd6cky.jpg?rect=0%2C143%2C3799%2C1994&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "tags": [
+    "retail/Tenders & new terminals",
+    "fnb/Tenders & new terminals",
+    "aviation/Operations"
+   ],
+   "w": "Kempegowda airport lays the foundation stone for Terminal 2 Phase 2 on 15 December: a ₹6,030 crore, L&T-built project adding about 2.4 lakh sq m and lifting T2 from 25 million to 45 million passengers a year. The same day, semi-mixed parallel runway operations begin, raising capacity from 60 to 85 aircraft movements an hour.",
+   "y": "Phase 2 is where BLR's next block of retail, F&B, lounge and media space will sit, and more runway capacity means bigger peak-hour crowds airside, so concept and layout planning can start now."
+  },
+  {
+   "id": "blrfog3",
+   "t": "Fog delays 73 flights at BLR on Saturday, a third disrupted morning in a row",
+   "u": "https://www.deccanherald.com/india/karnataka/bengaluru/seventy-three-flights-delayed-at-bengalurus-kempegowda-international-airport-on-saturday-due-to-low-visibility-4251940",
+   "src": "Deccan Herald",
+   "when": "12 Dec, 19:18",
+   "ap": "BLR",
+   "india": true,
+   "img": "https://media.assettype.com/deccanherald%2F2026-12-12%2Fomrh3jhz%2Ffile83loq51thhh19unymodf.jpg?rect=0%2C45%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "tags": [
+    "aviation/Operations"
+   ],
+   "w": "Visibility fell to 50 m at Kempegowda on Saturday 12 Dec, delaying 73 flights (57 departures, 16 arrivals) and diverting two. Over three days, 206 flights were delayed, 20 cancelled and three diverted.",
+   "y": "Foggy mornings are now a pattern, so early-wave dwell times are stretching; plan morning staffing and stock at cafés, shops and lounges, and kerbside cab supply, around delays."
+  },
+  {
+   "id": "aifog",
+   "t": "DGCA sets 15 Dec–15 Feb fog window; Air India offers free rebooking and refunds",
+   "u": "https://travel.economictimes.indiatimes.com/news/aviation/domestic/air-india-rolls-out-fog-care-initiative-offers-free-rescheduling-and-full-refunds-during-winter-fog-season/136673565",
+   "src": "ET TravelWorld",
+   "when": "12 Dec",
+   "india": true,
+   "img": "https://etimg.etb2bimg.com/thumb/msid-136673565,imgsize-61272,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/domestic/air-india-rolls-out-fog-care-initiative-offers-free-rescheduling-and-full-refunds-during-winter-fog-season.jpg",
+   "tags": [
+    "aviation/Rules & policy",
+    "aviation/Airlines & traffic"
+   ],
+   "w": "The regulator has declared 15 December to 15 February as this season's official fog window. Air India's 'Fog Care' scheme gives penalty-free rescheduling or full refunds on fog-hit flights, backed by CAT III B aircraft and specially trained crews.",
+   "y": "Expect more rebookings and longer waits through the window; lounges, F&B and meet-and-assist teams can prepare for delayed passengers, especially on Delhi-linked flights."
+  },
+  {
+   "id": "dgcait",
+   "t": "DGCA tells airlines to keep manual check-in ready for IT outages",
+   "u": "https://www.tribuneindia.com/news/india/dgca-puts-airlines-on-alert-over-it-outages-seeks-backup-plans-to-prevent-flight-disruptions/",
+   "src": "The Tribune",
+   "when": "12 Dec, 18:43",
+   "india": true,
+   "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWJjYWQ5MGUwLWY2M2YtMTFmMS1iZjgyLTViMTFiMDUyNWMyNy5qcGc=",
+   "tags": [
+    "aviation/Rules & policy",
+    "aviation/Operations",
+    "digital/Passenger tech & experience"
+   ],
+   "w": "After a run of outages at third-party IT providers, the regulator wants airlines to keep manual check-in, boarding and baggage processes ready, report major system failures within two hours and file a full root-cause report within seven days.",
+   "y": "An IT outage can hold passengers airside for hours, so outlets and lounges benefit from a plan for sudden crowd surges and offline payments."
+  },
+  {
    "t": "Hershey's and Ospree turn a Mumbai T2 gate area into a cabin-themed chocolate experience",
    "u": "https://moodiedavittreport.com/hersheys-and-ospree-duty-free-give-mumbai-travellers-a-sweet-send-off/",
    "src": "Moodie Davitt Report",
@@ -125,18 +188,168 @@
    "id": "hersheybom"
   },
   {
-   "t": "Fog hits BLR for a second morning: 66 flights delayed, one diverted",
-   "u": "https://www.moneycontrol.com/news/india/fog-delays-66-flights-at-bengaluru-airport-one-diverted-for-second-consecutive-day-14101784.html",
-   "src": "Moneycontrol",
-   "when": "11 Dec, 14:38",
-   "ap": "BLR",
+   "id": "dxbrecov",
+   "t": "Dubai airport back to 83% of pre-crisis traffic; 100m passengers possible in 2027",
+   "u": "https://www.corriere.it/economia/trasporti/aerei/26_dicembre_12/dubai-airport-chief-memories-are-short-as-travelers-return-after-iran-war-218e783b-fc19-4671-8cbe-35ea98b68xlk.shtml",
+   "src": "Corriere della Sera",
+   "when": "12 Dec, 06:30",
+   "ap": "DXB",
+   "tags": [
+    "peers/Middle East",
+    "aviation/Airlines & traffic"
+   ],
+   "w": "Dubai Airports' chief says DXB has recovered to 83% of pre-conflict volumes, expects about 71 million passengers in 2026 and could get back to 100 million next year. He says the conflict hit traffic for about eight weeks.",
+   "y": "A quick Gulf rebound pulls Indian transfer traffic back through Dubai, competing with BLR's own long-haul growth and the duty-free spend that comes with it."
+  },
+  {
+   "id": "miabeer",
+   "t": "A $19 beer at Miami airport prompts calls for a price-gouging probe",
+   "u": "https://www.sun-sentinel.com/2026/12/10/a-19-beer-at-miami-airport-now-thats-a-ripoff-editorial/",
+   "src": "Sun Sentinel",
+   "when": "10 Dec, 17:30",
+   "ap": "MIA",
+   "img": "https://www.sun-sentinel.com/wp-content/uploads/2026/10/Turbulence_Injuries__9229.jpg?w=2000&h=1333",
+   "tags": [
+    "fnb/Sales & performance",
+    "fnb/Bars & pubs",
+    "peers/Americas"
+   ],
+   "w": "A Miami Herald editorial points to a $19 bottle of beer and a $24.99 Cuban sandwich at MIA, where concessions may charge up to 15% over street prices, and asks the authorities to check whether pricing breaks consumer-protection law.",
+   "y": "Airport pricing complaints go viral fast; regular street-price checks on BLR's F&B menus help avoid the same headlines."
+  },
+  {
+   "id": "krillmat",
+   "t": "Areas turns orange peel from its juice bars into compostable cutlery in Italy",
+   "u": "https://moodiedavittreport.com/areas-mychef-partners-with-krillmat-to-transform-orange-peel-waste-into-foodservice-cutlery/",
+   "src": "Moodie Davitt Report",
+   "when": "11 Dec, 13:41",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Orange-cutlery-Areas-10.12.26-1-thumb.png",
+   "tags": [
+    "fnb/Operators & contracts",
+    "fnb/Quick service & food to go",
+    "peers/Europe"
+   ],
+   "w": "Areas-MyChef has teamed up with Krillmat to make cutlery from citrus waste, now used across 60 outlets in Italy's travel network and exhibition centres.",
+   "y": "A circular-packaging idea BLR's F&B operators could pilot, especially at juice and fresh-food counters that produce peel waste."
+  },
+  {
+   "id": "gauprix",
+   "t": "Guwahati's Terminal 2 wins a Prix Versailles world prize for interior design",
+   "u": "https://www.sentinelassam.com/cities/guwahati-city/guwahati-airports-terminal-2-wins-world-special-prize-for-interior-design-at-prix-versailles-2026",
+   "src": "The Sentinel",
+   "when": "12 Dec",
+   "ap": "GAU",
+   "india": true,
+   "img": "https://media.assettype.com/sentinelassam-english%2F2026-12-12%2Fu94q8icy%2FScreenshot-2026-12-12-101639.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "tags": [
+    "peers/India"
+   ],
+   "w": "Adani-run Guwahati airport's T2, built with about 140 tonnes of local bamboo and design cues from Assam's culture, won the World Special Prize for Interior Design at the 2026 Prix Versailles. It is built for 13.1 million passengers a year.",
+   "y": "Local-craft terminal design is becoming a shared selling point among Indian airports, one that retail and F&B concepts at BLR's T2 can also lean into."
+  },
+  {
+   "id": "nmiconn",
+   "t": "Adani says Navi Mumbai airport's growth hinges on Metro and road links due by 2030",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/navi-mumbai-airport-to-get-metro-and-road-connectivity-by-2030-says-jeet-adani/articleshow/136682556.cms",
+   "src": "The Economic Times",
+   "when": "12 Dec, 19:40",
+   "ap": "NMI",
    "india": true,
    "tags": [
-    "aviation/Operations"
+    "peers/India",
+    "cabs/Cabs & pickups"
    ],
-   "w": "Dense fog and low visibility disrupted Kempegowda airport again on Friday 11 Dec, delaying 66 flights and forcing one diversion, a day after Thursday's fog caused 78 delays and cancellations.",
-   "y": "Back-to-back foggy mornings mean longer airside waits for the early departure wave, so morning staffing and stock at retail, F&B and lounges, and kerbside cab flows, need planning while the spell lasts.",
-   "id": "blrfog2"
+   "w": "Jeet Adani said access is the key to an airport's success and that Metro and road connections to Navi Mumbai airport should be in place by 2030.",
+   "y": "Ground access shapes catchment and dwell time; BLR's coming Metro link into T2 is an edge worth highlighting to brands and advertisers."
+  },
+  {
+   "id": "madurai",
+   "t": "Madurai airport brings in new parking charges from 15 Dec; drop-offs stay free",
+   "u": "https://www.thehindu.com/news/cities/Madurai/new-parking-tariff-for-vehicles-to-come-into-effect-from-dec-15-at-madurai-international-airport/article71807708.ece",
+   "src": "The Hindu",
+   "when": "12 Dec, 18:29",
+   "ap": "IXM",
+   "india": true,
+   "tags": [
+    "cabs/Car parking"
+   ],
+   "w": "AAI's new tariff at Madurai charges ₹40 for a private car and ₹15 for a two-wheeler for the first 30 minutes, keeps the dedicated drop-off lane free and offers monthly passes at ₹900 for cars. A lost ticket costs ₹300.",
+   "y": "A handy benchmark for BLR's short-stay and pass pricing, and for keeping free drop-off lanes separate from paid parking."
+  },
+  {
+   "id": "migate",
+   "t": "Michigan bill would let flyers carry bar drinks to the gate; Delta objects",
+   "u": "https://www.crainsdetroit.com/politics-policy/cdb-michigan-airports-alcohol-gates-20261211/",
+   "src": "Crain's Detroit Business",
+   "when": "12 Dec, 00:19",
+   "img": "https://www.crainsdetroit.com/resizer/v2/F5T35FAAQRDK3M72AREXUVU63Q.jpg?auth=67d500ce70373006b27c82b4f12aa16b68944f68a596f324eef13bc2d5d0fcd3&width=1200",
+   "tags": [
+    "fnb/Bars & pubs",
+    "aviation/Rules & policy",
+    "peers/Americas"
+   ],
+   "w": "Michigan's Senate has overwhelmingly passed a bill giving airports the option to let travellers take drinks bought at terminal bars and restaurants to their gates. It now awaits a House vote, and Delta opposes it.",
+   "y": "Walk-around drinks rules change bar sales and seating needs; a model to keep in mind if airside liquor rules in India ever loosen."
+  },
+  {
+   "id": "lcylounge",
+   "t": "London City's first lounge, 09:LDN Suite, opens in March for £64.99",
+   "u": "https://karlobag.eu/en/travel/london-city-airport-to-open-its-first-passenger-lounge-in-2027-09-ldn-prices-and-bhmph/",
+   "src": "KarloBag.eu",
+   "when": "12 Dec",
+   "ap": "LCY",
+   "img": "https://karlobag.eu/images/upload/4ch31.jpg",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "peers/Europe"
+   ],
+   "w": "London City airport will open its first passenger lounge, run by Aspire, on 22 March 2027. Any traveller can book in for £64.99 (£44.99 for children) for runway views, a restaurant, bar and work areas.",
+   "y": "A pay-in, airline-agnostic lounge at a business-heavy airport shows demand for paid premium space, relevant to BLR's independent lounge mix."
+  },
+  {
+   "id": "corkt",
+   "t": "Cork airport opens a new security floor and an arrivals hall with shops and cafés",
+   "u": "https://www.hotelnews.ie/articles/2026/corkairport/cork_airport_unveils_major_terminal_transformation_as_taoiseach_officially_opens_new_facilities",
+   "src": "Hotelnews.ie",
+   "when": "12 Dec",
+   "ap": "ORK",
+   "img": "https://www.hotelnews.ie/resources/updates/industry/corkairport/images/new_security_sm.jpg",
+   "tags": [
+    "retail/Tenders & new terminals",
+    "digital/Passenger tech & experience",
+    "peers/Europe"
+   ],
+   "w": "Ireland's Taoiseach opened Cork's new security mezzanine and revamped arrivals area, part of a €200m programme to handle more than 5 million passengers a year. The arrivals area adds shops and cafés.",
+   "y": "Arrivals-side retail and F&B is an easy line to overlook; Cork's upgrade is a small-airport example to compare with BLR's arrivals offer."
+  },
+  {
+   "id": "gvapeak",
+   "t": "Geneva expects 80,000-plus passengers on each of three holiday Saturdays",
+   "u": "https://deeparrival.com/news/geneva-airport-80000-travelers-christmas-new-year-2026/",
+   "src": "Deep Arrival",
+   "when": "12 Dec, 20:00",
+   "ap": "GVA",
+   "img": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-b083594b026e8f7ee051cec35f1d74f6c98f3917380d3184139765c1b93ab321-0851e348eea81b1c.jpg",
+   "tags": [
+    "cabs/Car parking",
+    "meet/VIP & concierge",
+    "peers/Europe"
+   ],
+   "w": "Geneva airport forecasts more than 80,000 travellers on 19 Dec, 26 Dec and 2 Jan and asks flyers to arrive three hours early, pre-book parking and consider a paid Priority Lane pass for security.",
+   "y": "Geneva uses peak-day warnings to sell pre-booked parking and paid fast-track, a tactic BLR could copy for its year-end rush."
+  },
+  {
+   "id": "tsacmap",
+   "t": "TSA finishes face-scan crew access at 112 US airports",
+   "u": "https://www.insideflyer.com/posts/tsa-completes-biometric-access-rollout-for-airline-crews/",
+   "src": "InsideFlyer",
+   "when": "12 Dec, 18:48",
+   "tags": [
+    "digital/Biometrics & fast processing",
+    "peers/Americas"
+   ],
+   "w": "The TSA's Crewmember Access Point, which lets pilots and flight attendants skip standard screening after a face match, is now live at 112 airports, replacing Known Crew Member. Airlines will pay $19 per crew member a year from 1 January.",
+   "y": "Moving crew to separate biometric lanes frees regular lanes for passengers, the kind of processing gain that adds airside dwell time."
   },
   {
    "t": "Zurich airport's airside shop and dining sales up 6.9% to November; Noida ramp-up to weigh on 2027",
@@ -328,20 +541,6 @@
    "y": "The contest ties festive footfall to spend and app sign-ups, so track entries and basket sizes as a benchmark for the next campaign."
   },
   {
-   "id": "spjrelief",
-   "t": "SpiceJet seeks up to $195m in state-backed help; flights grounded until 17 Dec",
-   "u": "https://www.reuters.com/world/india/crisis-hit-spicejets-chair-pushes-government-195-million-tax-refunds-loans-2026-12-10/",
-   "src": "Reuters",
-   "when": "10 Dec, 13:57",
-   "india": true,
-   "img": "https://www.reuters.com/resizer/v2/FR5DW6C53VMF3GU5Y35LPPCYRI.jpg?auth=5f7a5db2cf68d4bc2e9dda581d33638848d94788f95201bfee524255fc6b7d5a&height=1005&width=1920&quality=80&smart=true",
-   "tags": [
-    "aviation/Airlines & traffic"
-   ],
-   "w": "SpiceJet's chairman has asked the government for up to $195 million in emergency loans and tax refunds, and the airline has extended its suspension of scheduled flights to 17 December. Its market share has fallen from 15% in 2019 to about 1%, and it is appealing a stock-exchange trading suspension.",
-   "y": "The restart date has slipped again, so keep SpiceJet-linked footfall out of December forecasts and watch who picks up its routes."
-  },
-  {
    "id": "dxb7m",
    "t": "Dubai airport expects 7 million passengers in December, 262,000 on the 19th",
    "u": "https://www.thenationalnews.com/news/uae/2026/12/10/dubai-airport-expects-seven-million-passengers-this-month-in-christmas-holiday-rush/",
@@ -355,20 +554,6 @@
    ],
    "w": "DXB forecasts seven million passengers this month, with 19 December the busiest day at about 262,000. It aims for 70 million in 2026, down from a record 95.2 million in 2025 after the regional conflict disrupted flights.",
    "y": "Gulf hubs are recovering into the holidays; expect more BLR–Gulf travellers through international departures in late December."
-  },
-  {
-   "id": "blrcitylab",
-   "t": "Saint-Gobain and Bengaluru Airport City to set up a sustainable-building lab",
-   "u": "https://www.thehindu.com/news/cities/bangalore/french-firm-saint-gobain-bengaluru-airport-city-to-open-a-lab-for-sustainable-urbanism/article71801099.ece",
-   "src": "The Hindu",
-   "when": "10 Dec, 23:37",
-   "ap": "BLR",
-   "india": true,
-   "tags": [
-    "peers/India"
-   ],
-   "w": "Saint-Gobain India and Bengaluru Airport City Ltd will create 'City Labs', a centre testing energy-efficient construction, acoustics and AI-based building simulations, working with IIT Madras. A knowledge centre will showcase new building technologies.",
-   "y": "Airport City is the landside estate around BLR; a working lab there adds visitors and partners who are potential retail, F&B and parking customers."
   },
   {
    "id": "blrmetrot2",
@@ -449,50 +634,6 @@
    "id": "karmannbom"
   },
   {
-   "id": "oagroutes",
-   "t": "OAG 2026: Asia Pacific holds nine of the ten busiest routes; Heathrow–Gulf seats slump",
-   "u": "https://moodiedavittreport.com/oag-2026-rankings-asia-pacific-tightens-grip-on-busiest-air-routes-as-heathrow-gulf-capacity-slumps/",
-   "src": "Moodie Davitt Report",
-   "when": "10 Dec, 21:20",
-   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Cathay-Pacific-thumb-10.12.26.jpg",
-   "tags": [
-    "aviation/Airlines & traffic"
-   ],
-   "w": "OAG's 2026 rankings keep Hong Kong–Taipei as the busiest international route and Jeju–Seoul Gimpo as the busiest overall, with Asia Pacific taking nine of the top ten. Korea–Japan routes grew strongly, while Middle East routes, including Heathrow–Gulf, lost capacity.",
-   "y": "Useful context for duty-free brand talks: Asian short-haul is where seat growth is, and BLR's Gulf-heavy international mix felt this year's capacity cuts."
-  },
-  {
-   "id": "m1ndapac",
-   "t": "m1nd-set: Asia Pacific to add 70 million international departures in 2027",
-   "u": "https://www.trbusiness.com/regional-news/international/m1nd-set-identifies-asia-pacific-as-key-growth-market-for-2027/286549",
-   "src": "TRBusiness",
-   "when": "10 Dec, 17:29",
-   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/m1nd-set-Global-aviation-outlook-2027.jpg",
-   "tags": [
-    "aviation/Airlines & traffic",
-    "retail/Sales & performance"
-   ],
-   "w": "The research firm forecasts 2.6 billion international departures worldwide in 2027, with Asia Pacific up 12%. South Asia stands out, with international traffic up about 20% and domestic up 18%, led by India.",
-   "y": "A third-party forecast to quote when setting 2027 retail and F&B budgets or negotiating minimum guarantees with concessionaires."
-  },
-  {
-   "id": "aiblrlhr",
-   "t": "Air India adds Premium Economy on every Bengaluru–Heathrow flight from 1 January",
-   "u": "https://travel.economictimes.indiatimes.com/news/aviation/international/air-india-to-introduce-premium-economy-on-bengaluru-london-route-from-january-2027/136411476",
-   "src": "ET TravelWorld",
-   "when": "3 Dec, ~15:45",
-   "ap": "BLR",
-   "india": true,
-   "img": "https://etimg.etb2bimg.com/thumb/msid-136411476,imgsize-133512,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/international/air-india-to-introduce-premium-economy-on-bengaluru-london-route-from-january-2027.jpg",
-   "tags": [
-    "aviation/Airlines & traffic",
-    "lounges/Airline lounges",
-    "retail/Duty free"
-   ],
-   "w": "All seven weekly BLR–LHR flights move to a retrofitted 787-8 with 20 business suites, 25 Premium Economy seats and 205 economy seats. It means all 49 weekly Air India flights from Delhi, Mumbai and Bengaluru to Heathrow get new or upgraded cabins.",
-   "y": "More premium-cabin passengers on our London flight are a natural audience for international lounges, fast-track and luxury duty free in the evening departure bank."
-  },
-  {
    "id": "blrhanoi",
    "t": "IndiGo to start daily Bengaluru–Hanoi flights from 21 December",
    "u": "https://www.routesonline.com/airports/12607/airports-corporation-of-vietnam/news/299667404/new-hanoi-bengaluru-route-to-strengthen-air-connectivity-between-vietnam-and-india/",
@@ -506,22 +647,6 @@
    ],
    "w": "Hanoi's Noi Bai airport expects IndiGo's first nonstop from Bengaluru on 21 Dec, running daily. It will be IndiGo's fourth route from Hanoi, taking it to 28 weekly return flights there.",
    "y": "A new daily Southeast Asia link adds an international departure at BLR; worth briefing duty free, F&B and lounge teams on its timing and passenger mix."
-  },
-  {
-   "id": "blrmlcp",
-   "t": "BLR plans a new multilevel car park near P7, linked to the terminals by an elevated road",
-   "u": "https://timesofindia.indiatimes.com/city/bengaluru/kempegowda-international-airport-of-bengaluru-wins-national-award-for-accessible-infrastructure-inclusive-travel/articleshow/136459465.cms",
-   "src": "The Times of India",
-   "when": "4 Dec, 21:21",
-   "ap": "BLR",
-   "india": true,
-   "img": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
-   "tags": [
-    "cabs/Car parking",
-    "cabs/Cabs & pickups"
-   ],
-   "w": "An expression-of-interest document shows BIAL planning a southern multilevel car park beside the P7 lot, with an elevated recirculation road back to both terminals because the site is far from them. P7's taxi parking layout and its entry and exit are also being redone.",
-   "y": "New parking capacity and a reworked taxi area at P7 will change car-park pricing, kerb flows and where cab pickups happen, so the parking and cabs team should follow the tender closely."
   },
   {
    "id": "glendronach",
@@ -598,20 +723,6 @@
    "y": "If Gulf carriers cannot keep Mumbai slots, some may seek extra frequencies at other Indian metros, including BLR."
   },
   {
-   "id": "udan100",
-   "t": "India plans 100 more airports in ten years, says aviation minister",
-   "u": "https://ddnews.gov.in/en/100-new-airports-to-be-built-in-india-over-next-10-years-aviation-minister-naidu/",
-   "src": "DD News",
-   "when": "~10 Dec",
-   "india": true,
-   "tags": [
-    "aviation/Rules & policy",
-    "peers/India"
-   ],
-   "w": "Civil Aviation Minister K Rammohan Naidu said about ₹30,000 crore will go into 100 new airports under the UDAN regional scheme. India has 166 airports, up from 74 in 2014, and the plan leans on a hub-and-spoke model.",
-   "y": "More tier-2 and tier-3 feeder airports would push more connecting passengers through hubs like BLR."
-  },
-  {
    "id": "changibreach",
    "t": "Hackers steal passport data of 1.7 million Changi passengers",
    "u": "https://www.reuters.com/world/singapores-changi-airport-says-data-17-million-passengers-stolen-cyberattack-2026-12-10/",
@@ -682,20 +793,6 @@
    ],
    "w": "A&W Food Services of Canada, which holds Pret's Canadian rights, opened the shop near gate B41 in T3 on 7 December. It follows Pret openings at Vancouver airport.",
    "y": "Shows how a franchise partner can roll a global café brand across a country's airports, relevant to BLR's brand-partner talks."
-  },
-  {
-   "id": "faresblr",
-   "t": "Bengaluru routes lead India's fare surge, with one up 281% this year",
-   "u": "https://thesouthfirst.com/beyond-south/this-is-awful-airfares-on-major-domestic-routes-jump-up-to-281-in-2026/",
-   "src": "The South First",
-   "when": "8 Dec, 16:10",
-   "india": true,
-   "img": "https://static.thesouthfirst.com/wp-content/uploads/2024/07/Indigo-flight.jpg",
-   "tags": [
-    "aviation/Airlines & traffic"
-   ],
-   "w": "Fares on Bengaluru–Thiruvananthapuram rose by up to 281% in 2026 and Bengaluru–Chennai more than doubled; the cheapest Bengaluru–Delhi one-way fare went from ₹5,550 to ₹9,306. India's year-on-year fare rise of 43.2% is the highest among comparable countries, prompting calls for fare caps.",
-   "y": "Pricier tickets can squeeze passengers' spending at the airport, so watch dwell-time spend on BLR's domestic piers through the holidays."
   },
   {
    "id": "sevenper",
@@ -778,21 +875,6 @@
    "y": "A cheap, playful template for a time-limited confectionery pop-up that mixes personalised gifting with a sense of place, worth borrowing for festive or Karnataka-themed activations."
   },
   {
-   "id": "apaoliquor",
-   "t": "Private airports ask the Budget to raise the duty-free liquor limit from two bottles to four",
-   "u": "https://aabkaritimes.com/2026/12/fy28-budget-private-airport-operators-seek-increase-in-duty-free-liquor/",
-   "src": "Aabkari Times",
-   "when": "2 Dec, 10:00",
-   "india": true,
-   "tags": [
-    "retail/Liquor",
-    "retail/Duty free",
-    "aviation/Rules & policy"
-   ],
-   "w": "The Association of Private Airport Operators wants the 2027–28 Budget to double the duty-free liquor allowance for arriving international passengers, saying it would lift retail sales and help airports compete. It is also seeking GST input credits on airport construction.",
-   "y": "If granted, a four-bottle limit would directly raise the ceiling on BLR's arrivals liquor sales, one of duty free's biggest categories."
-  },
-  {
    "id": "lhmedia",
    "t": "Lufthansa Group launches an ad network across 50 lounges, apps and inflight screens",
    "u": "https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/",
@@ -836,34 +918,6 @@
    ],
    "w": "Mumbai airport's 42-counter hybrid bag drop at Terminal 2, launched in February 2026, has handled over a million passengers. Each counter switches between self-service and staffed modes, and self-service can process up to 120 passengers an hour.",
    "y": "Faster check-in frees time airside, a useful case for how processing upgrades can lift dwell time in BLR's shops and restaurants."
-  },
-  {
-   "id": "gesfowalk",
-   "t": "US Global Entry goes walk-through at SFO and Philadelphia, with 30 airports planned",
-   "u": "https://www.thetravel.com/us-customs-and-border-protections-new-passport-free-process-at-a-major-airport-is-changing-global-entry-travelers-arrivals/",
-   "src": "TheTravel",
-   "when": "8 Dec, 16:35",
-   "tags": [
-    "digital/Biometrics & fast processing",
-    "peers/Americas"
-   ],
-   "w": "US Customs and Border Protection now lets Global Entry members at SFO walk through a camera zone without a passport or kiosk; tested since April 2026, it has reached Philadelphia and is planned for 38 terminals at 30 US airports.",
-   "y": "Walk-through arrivals cut time in the hall, so BLR's arrivals retail and meet-and-greet desks may need to catch passengers earlier in a faster flow."
-  },
-  {
-   "id": "airbusin",
-   "t": "Airbus says India will need 3,480 new jets over 20 years as traffic grows 8.2% a year",
-   "u": "https://www.reuters.com/world/india/indias-air-traffic-outgrow-all-major-economies-needing-3480-new-planes-airbus-2026-12-09/",
-   "src": "Reuters",
-   "when": "9 Dec, 17:22",
-   "india": true,
-   "img": "https://www.reuters.com/resizer/v2/Y2FMTEPGBVNCTDL5N3FXLD3SOA.jpg?auth=ddc8f93c1b316e7240be833749731717a2d73233705131d359e70a2ed13ef2ce&height=1005&width=1920&quality=80&smart=true",
-   "tags": [
-    "aviation/Airlines & traffic",
-    "peers/India"
-   ],
-   "w": "Airbus's latest India forecast sees traffic growing 8.2% a year, faster than any other major economy, requiring 3,180 narrowbodies and at least 300 widebodies by 2045. It also expects about 600 million more travellers and some 200 new regional airports.",
-   "y": "Long-run demand of this scale supports planning for more retail, F&B and parking capacity as BLR's terminals expand."
   },
   {
    "id": "bwiatlas",
@@ -973,21 +1027,6 @@
    "y": "Regional airport groups are handing lounges to one specialist operator; a reference for any lounge tender across smaller South Indian airports."
   },
   {
-   "id": "ppgcts",
-   "t": "Plaza Premium opens a 172-seat lounge at Sapporo New Chitose in December",
-   "u": "https://www.ttgindia.travel/2026/11/16/plaza-premium-group-to-unveil-lounge-at-new-chitose-airport/",
-   "src": "TTG India",
-   "when": "~16 Nov",
-   "ap": "CTS",
-   "img": "https://ttgindia.2017.ttgasia.com/wp-content/uploads/sites/6/2026/11/PPG-Chitose-reception640.jpg",
-   "tags": [
-    "lounges/Airport & independent lounges",
-    "peers/Asia Pacific"
-   ],
-   "w": "Plaza Premium's 814 m², 172-seat lounge in New Chitose's international departures area opens in December, with Hokkaido dishes on the menu and hours of 07:30–21:00, as new direct flights to North America start.",
-   "y": "An independent operator opening a lounge to match new long-haul routes is a cue to line up lounge capacity before BLR's new international services begin."
-  },
-  {
    "id": "adpvip",
    "t": "Paris airports sell VIP services and private Seine cruises to Japanese luxury travellers",
    "u": "https://www.travelvoice.jp/english/20261202-160740",
@@ -1059,36 +1098,6 @@
    "y": "Kerbside fees are now a steady revenue line in the UK, but the public backlash shows why BLR should pair any forecourt charge with a clear free alternative."
   },
   {
-   "id": "lthdelay",
-   "t": "Vietnam's operator proposes delaying Long Thanh airport to the 2027–28 winter season",
-   "u": "https://en.vneconomy.vn/acv-proposes-delay-for-long-thanh-airport-launch-shift-in-aviation-transition.htm",
-   "src": "VnEconomy",
-   "when": "9 Dec, 20:30",
-   "img": "https://premedia.vneconomy.vn/files/uploads/2026/12/09/2f6ddaf0892541b5af9d21127d3a17d1-142414.jpg?w=1200&h=630&mode=crop",
-   "tags": [
-    "peers/Asia Pacific",
-    "aviation/Operations"
-   ],
-   "w": "Airports Corporation of Vietnam wants Long Thanh, Ho Chi Minh City's new hub, to start domestic flights only from the 2027–28 winter schedule, with international services moving later. An opening on 24 December had been planned, but terminal and cargo systems are not ready.",
-   "y": "Shows how a phased, delayed terminal opening can unsettle concessionaires and airlines, a point to keep in mind for BLR's own Terminal 2 phasing."
-  },
-  {
-   "t": "Haneda opens Tokyo Banana sweets shop and relaunches Café Nenrinya beside the gates",
-   "u": "https://www.haveagood-holiday.com/en/articles/sweets-gate-tokyo-banana-nenrinya-haneda-terminal-2",
-   "src": "Have a Good Holiday",
-   "when": "24 Nov",
-   "ap": "HND",
-   "img": "https://assets.hldycdn.com/e049ddbd-4153-4527-96a5-da4645ce069a.jpeg",
-   "tags": [
-    "fnb/Cafés & coffee",
-    "retail/Confectionery & gifts",
-    "peers/Asia Pacific"
-   ],
-   "w": "On 10 December, Haneda T2 opened SWEETS GATE by Tokyo Banana near Gate 53 and reopened CAFÉ Nenrinya after a refit. The shop sells Tokyo souvenir sweets and in-flight snacks; the café, now in its 20th year, brings back its baumkuchen sandwiches with new desserts. Both are airside only.",
-   "y": "Haneda puts a gift-sweets shop next to a café at the gates, which BLR could copy by pairing Karnataka sweets and gift boxes with a café near its busiest gates.",
-   "id": "hndsweets"
-  },
-  {
    "t": "Evolvending adds automated food machines at Dulles and Florida airports; ~70 more coming",
    "u": "https://www.airportxnews.com/evolvending-further-expands-u-s-airport-presence/",
    "src": "Airport Experience News",
@@ -1135,21 +1144,6 @@
    "id": "vytalin"
   },
   {
-   "t": "SSP plans more Hong Kong airport restaurants, starting with a Yung Kee quick-service spin-off",
-   "u": "https://scmp.com/business/article/3375779/guaranteed-traffic-ssp-group-set-expand-hong-kong-airport-catering-services",
-   "src": "South China Morning Post",
-   "when": "26 Nov, 04:30",
-   "ap": "HKG",
-   "tags": [
-    "fnb/Operators & contracts",
-    "fnb/Local & regional cuisine",
-    "peers/Asia Pacific"
-   ],
-   "w": "SSP says it will add restaurants at Hong Kong airport. It is soft-launching Yung Kee Pop, a quick-service version of the Central restaurant known for roast goose. The group runs 15 dining concepts and two lounges in Hong Kong.",
-   "y": "SSP is turning a famous local restaurant into a fast airport format, the same approach BLR already takes with well-known Bengaluru eateries.",
-   "id": "sspyungkee"
-  },
-  {
    "t": "Priority Pass drops Asiana's Incheon lounge as three others close for refits",
    "u": "https://www.insideflyer.com/posts/four-airport-lounges-see-access-and-renovation-changes/",
    "src": "InsideFlyer",
@@ -1166,6 +1160,255 @@
   }
  ],
  "PAST": [
+  {
+   "id": "blrfog2",
+   "t": "Fog hits BLR for a second morning: 66 flights delayed, one diverted",
+   "u": "https://www.moneycontrol.com/news/india/fog-delays-66-flights-at-bengaluru-airport-one-diverted-for-second-consecutive-day-14101784.html",
+   "src": "Moneycontrol",
+   "when": "11 Dec, 14:38",
+   "ap": "BLR",
+   "india": true,
+   "tags": [
+    "aviation/Operations"
+   ],
+   "w": "Dense fog and low visibility disrupted Kempegowda airport again on Friday 11 Dec, delaying 66 flights and forcing one diversion, a day after Thursday's fog caused 78 delays and cancellations.",
+   "y": "Back-to-back foggy mornings mean longer airside waits for the early departure wave, so morning staffing and stock at retail, F&B and lounges, and kerbside cab flows, need planning while the spell lasts.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "spjrelief",
+   "t": "SpiceJet seeks up to $195m in state-backed help; flights grounded until 17 Dec",
+   "u": "https://www.reuters.com/world/india/crisis-hit-spicejets-chair-pushes-government-195-million-tax-refunds-loans-2026-12-10/",
+   "src": "Reuters",
+   "when": "10 Dec, 13:57",
+   "india": true,
+   "img": "https://www.reuters.com/resizer/v2/FR5DW6C53VMF3GU5Y35LPPCYRI.jpg?auth=5f7a5db2cf68d4bc2e9dda581d33638848d94788f95201bfee524255fc6b7d5a&height=1005&width=1920&quality=80&smart=true",
+   "tags": [
+    "aviation/Airlines & traffic"
+   ],
+   "w": "SpiceJet's chairman has asked the government for up to $195 million in emergency loans and tax refunds, and the airline has extended its suspension of scheduled flights to 17 December. Its market share has fallen from 15% in 2019 to about 1%, and it is appealing a stock-exchange trading suspension.",
+   "y": "The restart date has slipped again, so keep SpiceJet-linked footfall out of December forecasts and watch who picks up its routes.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "blrcitylab",
+   "t": "Saint-Gobain and Bengaluru Airport City to set up a sustainable-building lab",
+   "u": "https://www.thehindu.com/news/cities/bangalore/french-firm-saint-gobain-bengaluru-airport-city-to-open-a-lab-for-sustainable-urbanism/article71801099.ece",
+   "src": "The Hindu",
+   "when": "10 Dec, 23:37",
+   "ap": "BLR",
+   "india": true,
+   "tags": [
+    "peers/India"
+   ],
+   "w": "Saint-Gobain India and Bengaluru Airport City Ltd will create 'City Labs', a centre testing energy-efficient construction, acoustics and AI-based building simulations, working with IIT Madras. A knowledge centre will showcase new building technologies.",
+   "y": "Airport City is the landside estate around BLR; a working lab there adds visitors and partners who are potential retail, F&B and parking customers.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "oagroutes",
+   "t": "OAG 2026: Asia Pacific holds nine of the ten busiest routes; Heathrow–Gulf seats slump",
+   "u": "https://moodiedavittreport.com/oag-2026-rankings-asia-pacific-tightens-grip-on-busiest-air-routes-as-heathrow-gulf-capacity-slumps/",
+   "src": "Moodie Davitt Report",
+   "when": "10 Dec, 21:20",
+   "img": "https://moodiedavittreport.com/wp-content/uploads/2026/12/Cathay-Pacific-thumb-10.12.26.jpg",
+   "tags": [
+    "aviation/Airlines & traffic"
+   ],
+   "w": "OAG's 2026 rankings keep Hong Kong–Taipei as the busiest international route and Jeju–Seoul Gimpo as the busiest overall, with Asia Pacific taking nine of the top ten. Korea–Japan routes grew strongly, while Middle East routes, including Heathrow–Gulf, lost capacity.",
+   "y": "Useful context for duty-free brand talks: Asian short-haul is where seat growth is, and BLR's Gulf-heavy international mix felt this year's capacity cuts.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "m1ndapac",
+   "t": "m1nd-set: Asia Pacific to add 70 million international departures in 2027",
+   "u": "https://www.trbusiness.com/regional-news/international/m1nd-set-identifies-asia-pacific-as-key-growth-market-for-2027/286549",
+   "src": "TRBusiness",
+   "when": "10 Dec, 17:29",
+   "img": "https://d24chjhol3kq77.cloudfront.net/trbusiness.com/wp-content/uploads/2026/12/m1nd-set-Global-aviation-outlook-2027.jpg",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "retail/Sales & performance"
+   ],
+   "w": "The research firm forecasts 2.6 billion international departures worldwide in 2027, with Asia Pacific up 12%. South Asia stands out, with international traffic up about 20% and domestic up 18%, led by India.",
+   "y": "A third-party forecast to quote when setting 2027 retail and F&B budgets or negotiating minimum guarantees with concessionaires.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "aiblrlhr",
+   "t": "Air India adds Premium Economy on every Bengaluru–Heathrow flight from 1 January",
+   "u": "https://travel.economictimes.indiatimes.com/news/aviation/international/air-india-to-introduce-premium-economy-on-bengaluru-london-route-from-january-2027/136411476",
+   "src": "ET TravelWorld",
+   "when": "3 Dec, ~15:45",
+   "ap": "BLR",
+   "india": true,
+   "img": "https://etimg.etb2bimg.com/thumb/msid-136411476,imgsize-133512,width-1200,height=627,overlay-ettravel,resizemode-75/aviation/international/air-india-to-introduce-premium-economy-on-bengaluru-london-route-from-january-2027.jpg",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "lounges/Airline lounges",
+    "retail/Duty free"
+   ],
+   "w": "All seven weekly BLR–LHR flights move to a retrofitted 787-8 with 20 business suites, 25 Premium Economy seats and 205 economy seats. It means all 49 weekly Air India flights from Delhi, Mumbai and Bengaluru to Heathrow get new or upgraded cabins.",
+   "y": "More premium-cabin passengers on our London flight are a natural audience for international lounges, fast-track and luxury duty free in the evening departure bank.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "blrmlcp",
+   "t": "BLR plans a new multilevel car park near P7, linked to the terminals by an elevated road",
+   "u": "https://timesofindia.indiatimes.com/city/bengaluru/kempegowda-international-airport-of-bengaluru-wins-national-award-for-accessible-infrastructure-inclusive-travel/articleshow/136459465.cms",
+   "src": "The Times of India",
+   "when": "4 Dec, 21:21",
+   "ap": "BLR",
+   "india": true,
+   "img": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
+   "tags": [
+    "cabs/Car parking",
+    "cabs/Cabs & pickups"
+   ],
+   "w": "An expression-of-interest document shows BIAL planning a southern multilevel car park beside the P7 lot, with an elevated recirculation road back to both terminals because the site is far from them. P7's taxi parking layout and its entry and exit are also being redone.",
+   "y": "New parking capacity and a reworked taxi area at P7 will change car-park pricing, kerb flows and where cab pickups happen, so the parking and cabs team should follow the tender closely.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "udan100",
+   "t": "India plans 100 more airports in ten years, says aviation minister",
+   "u": "https://ddnews.gov.in/en/100-new-airports-to-be-built-in-india-over-next-10-years-aviation-minister-naidu/",
+   "src": "DD News",
+   "when": "~10 Dec",
+   "india": true,
+   "tags": [
+    "aviation/Rules & policy",
+    "peers/India"
+   ],
+   "w": "Civil Aviation Minister K Rammohan Naidu said about ₹30,000 crore will go into 100 new airports under the UDAN regional scheme. India has 166 airports, up from 74 in 2014, and the plan leans on a hub-and-spoke model.",
+   "y": "More tier-2 and tier-3 feeder airports would push more connecting passengers through hubs like BLR.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "faresblr",
+   "t": "Bengaluru routes lead India's fare surge, with one up 281% this year",
+   "u": "https://thesouthfirst.com/beyond-south/this-is-awful-airfares-on-major-domestic-routes-jump-up-to-281-in-2026/",
+   "src": "The South First",
+   "when": "8 Dec, 16:10",
+   "india": true,
+   "img": "https://static.thesouthfirst.com/wp-content/uploads/2024/07/Indigo-flight.jpg",
+   "tags": [
+    "aviation/Airlines & traffic"
+   ],
+   "w": "Fares on Bengaluru–Thiruvananthapuram rose by up to 281% in 2026 and Bengaluru–Chennai more than doubled; the cheapest Bengaluru–Delhi one-way fare went from ₹5,550 to ₹9,306. India's year-on-year fare rise of 43.2% is the highest among comparable countries, prompting calls for fare caps.",
+   "y": "Pricier tickets can squeeze passengers' spending at the airport, so watch dwell-time spend on BLR's domestic piers through the holidays.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "apaoliquor",
+   "t": "Private airports ask the Budget to raise the duty-free liquor limit from two bottles to four",
+   "u": "https://aabkaritimes.com/2026/12/fy28-budget-private-airport-operators-seek-increase-in-duty-free-liquor/",
+   "src": "Aabkari Times",
+   "when": "2 Dec, 10:00",
+   "india": true,
+   "tags": [
+    "retail/Liquor",
+    "retail/Duty free",
+    "aviation/Rules & policy"
+   ],
+   "w": "The Association of Private Airport Operators wants the 2027–28 Budget to double the duty-free liquor allowance for arriving international passengers, saying it would lift retail sales and help airports compete. It is also seeking GST input credits on airport construction.",
+   "y": "If granted, a four-bottle limit would directly raise the ceiling on BLR's arrivals liquor sales, one of duty free's biggest categories.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "gesfowalk",
+   "t": "US Global Entry goes walk-through at SFO and Philadelphia, with 30 airports planned",
+   "u": "https://www.thetravel.com/us-customs-and-border-protections-new-passport-free-process-at-a-major-airport-is-changing-global-entry-travelers-arrivals/",
+   "src": "TheTravel",
+   "when": "8 Dec, 16:35",
+   "tags": [
+    "digital/Biometrics & fast processing",
+    "peers/Americas"
+   ],
+   "w": "US Customs and Border Protection now lets Global Entry members at SFO walk through a camera zone without a passport or kiosk; tested since April 2026, it has reached Philadelphia and is planned for 38 terminals at 30 US airports.",
+   "y": "Walk-through arrivals cut time in the hall, so BLR's arrivals retail and meet-and-greet desks may need to catch passengers earlier in a faster flow.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "airbusin",
+   "t": "Airbus says India will need 3,480 new jets over 20 years as traffic grows 8.2% a year",
+   "u": "https://www.reuters.com/world/india/indias-air-traffic-outgrow-all-major-economies-needing-3480-new-planes-airbus-2026-12-09/",
+   "src": "Reuters",
+   "when": "9 Dec, 17:22",
+   "india": true,
+   "img": "https://www.reuters.com/resizer/v2/Y2FMTEPGBVNCTDL5N3FXLD3SOA.jpg?auth=ddc8f93c1b316e7240be833749731717a2d73233705131d359e70a2ed13ef2ce&height=1005&width=1920&quality=80&smart=true",
+   "tags": [
+    "aviation/Airlines & traffic",
+    "peers/India"
+   ],
+   "w": "Airbus's latest India forecast sees traffic growing 8.2% a year, faster than any other major economy, requiring 3,180 narrowbodies and at least 300 widebodies by 2045. It also expects about 600 million more travellers and some 200 new regional airports.",
+   "y": "Long-run demand of this scale supports planning for more retail, F&B and parking capacity as BLR's terminals expand.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "ppgcts",
+   "t": "Plaza Premium opens a 172-seat lounge at Sapporo New Chitose in December",
+   "u": "https://www.ttgindia.travel/2026/11/16/plaza-premium-group-to-unveil-lounge-at-new-chitose-airport/",
+   "src": "TTG India",
+   "when": "~16 Nov",
+   "ap": "CTS",
+   "img": "https://ttgindia.2017.ttgasia.com/wp-content/uploads/sites/6/2026/11/PPG-Chitose-reception640.jpg",
+   "tags": [
+    "lounges/Airport & independent lounges",
+    "peers/Asia Pacific"
+   ],
+   "w": "Plaza Premium's 814 m², 172-seat lounge in New Chitose's international departures area opens in December, with Hokkaido dishes on the menu and hours of 07:30–21:00, as new direct flights to North America start.",
+   "y": "An independent operator opening a lounge to match new long-haul routes is a cue to line up lounge capacity before BLR's new international services begin.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "lthdelay",
+   "t": "Vietnam's operator proposes delaying Long Thanh airport to the 2027–28 winter season",
+   "u": "https://en.vneconomy.vn/acv-proposes-delay-for-long-thanh-airport-launch-shift-in-aviation-transition.htm",
+   "src": "VnEconomy",
+   "when": "9 Dec, 20:30",
+   "img": "https://premedia.vneconomy.vn/files/uploads/2026/12/09/2f6ddaf0892541b5af9d21127d3a17d1-142414.jpg?w=1200&h=630&mode=crop",
+   "tags": [
+    "peers/Asia Pacific",
+    "aviation/Operations"
+   ],
+   "w": "Airports Corporation of Vietnam wants Long Thanh, Ho Chi Minh City's new hub, to start domestic flights only from the 2027–28 winter schedule, with international services moving later. An opening on 24 December had been planned, but terminal and cargo systems are not ready.",
+   "y": "Shows how a phased, delayed terminal opening can unsettle concessionaires and airlines, a point to keep in mind for BLR's own Terminal 2 phasing.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "hndsweets",
+   "t": "Haneda opens Tokyo Banana sweets shop and relaunches Café Nenrinya beside the gates",
+   "u": "https://www.haveagood-holiday.com/en/articles/sweets-gate-tokyo-banana-nenrinya-haneda-terminal-2",
+   "src": "Have a Good Holiday",
+   "when": "24 Nov",
+   "ap": "HND",
+   "img": "https://assets.hldycdn.com/e049ddbd-4153-4527-96a5-da4645ce069a.jpeg",
+   "tags": [
+    "fnb/Cafés & coffee",
+    "retail/Confectionery & gifts",
+    "peers/Asia Pacific"
+   ],
+   "w": "On 10 December, Haneda T2 opened SWEETS GATE by Tokyo Banana near Gate 53 and reopened CAFÉ Nenrinya after a refit. The shop sells Tokyo souvenir sweets and in-flight snacks; the café, now in its 20th year, brings back its baumkuchen sandwiches with new desserts. Both are airside only.",
+   "y": "Haneda puts a gift-sweets shop next to a café at the gates, which BLR could copy by pairing Karnataka sweets and gift boxes with a café near its busiest gates.",
+   "ed": "Saturday 12 December 2026"
+  },
+  {
+   "id": "sspyungkee",
+   "t": "SSP plans more Hong Kong airport restaurants, starting with a Yung Kee quick-service spin-off",
+   "u": "https://scmp.com/business/article/3375779/guaranteed-traffic-ssp-group-set-expand-hong-kong-airport-catering-services",
+   "src": "South China Morning Post",
+   "when": "26 Nov, 04:30",
+   "ap": "HKG",
+   "tags": [
+    "fnb/Operators & contracts",
+    "fnb/Local & regional cuisine",
+    "peers/Asia Pacific"
+   ],
+   "w": "SSP says it will add restaurants at Hong Kong airport. It is soft-launching Yung Kee Pop, a quick-service version of the Central restaurant known for roast goose. The group runs 15 dining concepts and two lounges in Hong Kong.",
+   "y": "SSP is turning a famous local restaurant into a fast airport format, the same approach BLR already takes with well-known Bengaluru eateries.",
+   "ed": "Saturday 12 December 2026"
+  },
   {
    "id": "blrfog",
    "t": "Dense fog hits 78 flights at BLR; IndiGo cancels 20",
@@ -3718,39 +3961,49 @@
   }
  ],
  "TOP": [
+  "blrt2fs",
+  "blrfog3",
   "hersheybom",
-  "blrfog2",
-  "zrhsales",
-  "chanelblr",
-  "mcofnb"
+  "miabeer",
+  "dxbrecov"
  ],
  "SIXTY": [
+  [
+   "BLR's T2 Phase 2 breaks ground on 15 Dec.",
+   "₹6,030 crore takes T2 to 45m a year; parallel departures start too."
+  ],
+  [
+   "Fog hits BLR for a third morning.",
+   "73 delays and two diversions on Saturday."
+  ],
   [
    "Hershey's takes over a Mumbai T2 gate.",
    "Ospree turns the Gate 78 area into a mock cabin with samples and shows."
   ],
   [
-   "Fog hits BLR for a second morning.",
-   "66 flights delayed and one diverted on Friday."
+   "Miami's $19 beer sparks a pricing row.",
+   "An editorial asks for a consumer-law check on airport markups."
   ],
   [
-   "Zurich airside sales up 6.9%.",
-   "Spend beats traffic; Noida's slow start weighs on 2027."
-  ],
-  [
-   "Chanel's first duty-free boutique is at BLR.",
-   "Terminal 2, luxury and beauty under one roof."
-  ],
-  [
-   "Orlando opens nine food units at once.",
-   "Local brands lead, ahead of the holiday rush."
+   "Dubai is back to 83% of pre-crisis traffic.",
+   "Its chief sees 100m passengers again in 2027."
   ]
  ],
  "WATCH": [
   [
-   "Dec–Feb",
-   "North India fog season",
-   "Watch for knock-on delays"
+   "15 Dec",
+   "BLR T2 Phase 2 foundation stone",
+   "Semi-mixed parallel runway operations start the same day"
+  ],
+  [
+   "15 Dec",
+   "Madurai airport's new parking tariff",
+   "Free drop-off lane; ₹40 for 30 min by car"
+  ],
+  [
+   "15 Dec–15 Feb",
+   "DGCA's official fog window",
+   "Air India 'Fog Care' rebooking and refunds"
   ],
   [
    "14 Dec",
@@ -3791,6 +4044,11 @@
    "19 Dec",
    "DXB's busiest day of December",
    "About 262,000 passengers"
+  ],
+  [
+   "19 Dec, 26 Dec, 2 Jan",
+   "Geneva's busiest holiday Saturdays",
+   "80,000+ passengers a day"
   ],
   [
    "21 Dec",
@@ -3958,6 +4216,11 @@
    "Airport F&B and hospitality awards"
   ],
   [
+   "22 Mar 2027",
+   "London City's 09:LDN Suite opens",
+   "First lounge, £64.99 entry"
+  ],
+  [
    "Mar 2027",
    "PDL Coffee Co. opens at Dubai T3",
    "Concourse C, with Avolta"
@@ -4059,6 +4322,11 @@
   ],
   [
    "2029",
+   "BLR capacity to reach 80m a year",
+   "From 51.5m today, with T2 Phase 2"
+  ],
+  [
+   "2029",
    "Amex Centurion Lounge at Nashville",
    "20,600 sq ft"
   ],
@@ -4084,6 +4352,12 @@
   ]
  ],
  "READS": [
+  [
+   "Don't kill the airline retail boutique yet",
+   "https://moodiedavittreport.com/the-moodie-dialogues-dont-kill-the-airline-retail-boutique-before-its-dead-says-jean-marcel-rouff/",
+   "Moodie Davitt Report",
+   "Inflight retail pioneer Jean-Marcel Rouff on why onboard shopping can still work if airlines rethink ranges, crew engagement and partners."
+  ],
   [
    "Champagne Lanson on value before volume",
    "https://moodiedavittreport.com/in-conversation-champagne-lansons-francois-van-aal-on-putting-value-before-volume-in-travel-retail/",
@@ -4137,50 +4411,20 @@
    "https://www.internationalairportreview.com/the-state-of-the-airport-industry-in-latin-america-and-the-caribbean/2137174.article",
    "International Airport Review",
    "Flat traffic, a $178bn investment need and how rigid concession contracts can hold back capacity and commercial growth."
-  ],
-  [
-   "International travel holds up as global airport traffic falters",
-   "https://www.dfnionline.com/latest-news/dfni-x-air4casts-traffic-tracker-international-travel-holds-up-as-global-airport-traffic-falters-07-12-2026/",
-   "DFNI",
-   "October data: global airport traffic down 1.5%, the Middle East down sharply and India among the decliners, while China's international traffic grew."
   ]
  ],
  "MDRDAY": [
+  [
+   "The Moodie Dialogues: Don’t kill the airline retail boutique before it’s dead says Jean-Marcel Rouff",
+   "https://moodiedavittreport.com/the-moodie-dialogues-dont-kill-the-airline-retail-boutique-before-its-dead-says-jean-marcel-rouff/",
+   "Interview",
+   "Part two of a frank look at inflight retail's past and future: better ranges, engaged crews and smarter concession partners."
+  ],
   [
    "Hershey’s and Ospree Duty Free give Mumbai travellers a sweet send-off",
    "https://moodiedavittreport.com/hersheys-and-ospree-duty-free-give-mumbai-travellers-a-sweet-send-off/",
    "Confectionery",
    "Mumbai T2's Gate 78 area becomes a cabin-themed Hershey's experience with samples, shows and Polaroid keepsakes."
-  ],
-  [
-   "Zurich Airport airside sales maintain growth momentum through November",
-   "https://moodiedavittreport.com/zurich-airport-airside-sales-maintain-growth-momentum-through-november/",
-   "Sales",
-   "Airside sales up 6.9% in 11 months against 3.4% traffic growth; slow Noida ramp-up to dent 2027 profits."
-  ],
-  [
-   "London Gatwick to expand commercial space under £7 billion transformation programme",
-   "https://moodiedavittreport.com/london-gatwick-to-expand-commercial-space-under-7-billion-transformation-programme/",
-   "Expansion",
-   "15-year plan towards 80.2m passengers brings more shops, dining and lounges, with first terminal expansion in 2031/32."
-  ],
-  [
-   "Parfums Christian Dior and Avolta bring fresh luxury appeal to São Paulo with New Look concept",
-   "https://moodiedavittreport.com/parfums-christian-dior-and-avolta-bring-fresh-luxury-appeal-to-sao-paulo-airport-with-new-look-concept/",
-   "Beauty",
-   "Dior's new boutique design debuts in the Americas at Guarulhos, with consultation and personalisation zones."
-  ],
-  [
-   "Avelines goes on a ‘Grand Voyage’ with TREX launch at Geneva Airport with Lagardère",
-   "https://moodiedavittreport.com/avelines-goes-on-a-grand-voyage-with-trex-launch-at-geneva-airport-with-lagardere/",
-   "Confectionery",
-   "Swiss pralines in suitcase-shaped, travel-exclusive gift boxes, with a tasting bar in Geneva departures."
-  ],
-  [
-   "Nyetimber pairs tastings with festive gifting in Heathrow Terminal 2",
-   "https://moodiedavittreport.com/nyetimber-pairs-tastings-with-festive-gifting-in-heathrow-terminal-2/",
-   "Liquor",
-   "English sparkling wine pop-up with four-wine tastings and a free bauble on selected bottles, running to 2 Feb."
   ],
   [
    "The Sweet Atelier of Dreams: Extime and Dior unveil gingerbread-inspired pop-ups at Paris Charles de Gaulle",
@@ -4193,12 +4437,48 @@
    "https://moodiedavittreport.com/areas-mychef-partners-with-krillmat-to-transform-orange-peel-waste-into-foodservice-cutlery/",
    "F&B",
    "Compostable cutlery made from its own juice-bar orange peel is rolled out across 60 Italian travel outlets."
+  ],
+  [
+   "Images of the Day: Leaning into the festive spirit at London Heathrow",
+   "https://moodiedavittreport.com/images-of-the-day-leaning-into-the-festive-spirit-at-london-heathrow/",
+   "Liquor",
+   "Festive gin, vodka and whisky promotions and an English wine showcase across Terminal 2."
+  ],
+  [
+   "EVERRICH advances sustainable travel retail agenda with latest ESG report assurance",
+   "https://moodiedavittreport.com/everrich-advances-sustainable-travel-retail-agenda-with-latest-esg-report-assurance/",
+   "Retailers",
+   "The Taiwanese retailer's independently assured ESG report and its push to give local brands airport shelf space."
+  ],
+  [
+   "Zurich Airport airside sales maintain growth momentum through November",
+   "https://moodiedavittreport.com/zurich-airport-airside-sales-maintain-growth-momentum-through-november/",
+   "Sales",
+   "Airside sales up 6.9% in 11 months against 3.4% traffic growth; slow Noida ramp-up to dent 2027 profits."
+  ],
+  [
+   "London Gatwick to expand commercial space under £7 billion transformation programme",
+   "https://moodiedavittreport.com/london-gatwick-to-expand-commercial-space-under-7-billion-transformation-programme/",
+   "Expansion",
+   "15-year plan towards 80.2m passengers brings more shops, dining and lounges, with first terminal expansion in 2031/32."
   ]
  ],
  "MDR": [
   [
+   "Rouff: inflight retail isn't dead",
+   "https://moodiedavittreport.com/the-moodie-dialogues-dont-kill-the-airline-retail-boutique-before-its-dead-says-jean-marcel-rouff/"
+  ],
+  [
    "Hershey's gate takeover, BOM",
    "https://moodiedavittreport.com/hersheys-and-ospree-duty-free-give-mumbai-travellers-a-sweet-send-off/"
+  ],
+  [
+   "Dior gingerbread pop-ups, CDG",
+   "https://moodiedavittreport.com/the-sweet-atelier-of-dreams-dior-and-extime-unveil-gingerbread-inspired-pop-ups-at-paris-charles-de-gaulle/"
+  ],
+  [
+   "Orange-peel cutlery, Areas",
+   "https://moodiedavittreport.com/areas-mychef-partners-with-krillmat-to-transform-orange-peel-waste-into-foodservice-cutlery/"
   ],
   [
    "Zurich airside sales +6.9%",
@@ -4207,18 +4487,6 @@
   [
    "Gatwick's £7bn expansion",
    "https://moodiedavittreport.com/london-gatwick-to-expand-commercial-space-under-7-billion-transformation-programme/"
-  ],
-  [
-   "Dior New Look at São Paulo",
-   "https://moodiedavittreport.com/parfums-christian-dior-and-avolta-bring-fresh-luxury-appeal-to-sao-paulo-airport-with-new-look-concept/"
-  ],
-  [
-   "Avelines gift boxes, Geneva",
-   "https://moodiedavittreport.com/avelines-goes-on-a-grand-voyage-with-trex-launch-at-geneva-airport-with-lagardere/"
-  ],
-  [
-   "Nyetimber tastings at LHR T2",
-   "https://moodiedavittreport.com/nyetimber-pairs-tastings-with-festive-gifting-in-heathrow-terminal-2/"
   ]
  ],
  "MORE": [
@@ -4240,10 +4508,10 @@
   ]
  ],
  "strip": {
-  "date": "Saturday 12 December 2026",
-  "updated": "06:02 IST"
+  "date": "Sunday 13 December 2026",
+  "updated": "05:49 IST"
  },
- "stamp": "2026-12-12T06:02",
- "mdrWhen": "11 Dec",
- "readsWhen": "3–10 Dec"
+ "stamp": "2026-12-13T05:49",
+ "mdrWhen": "11–13 Dec",
+ "readsWhen": "3–13 Dec"
 }
